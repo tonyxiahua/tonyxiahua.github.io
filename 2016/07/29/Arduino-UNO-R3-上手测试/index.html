@@ -1,300 +1,79 @@
-<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>Arduino UNO R3 上手测试 | Xia Hua's Tech Blog</title><meta name="author" content="Xia Hua"><meta name="copyright" content="Xia Hua"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="简介Arduino 作为一款偏向硬件控制的单片机，相比Raspberry Pi 3，我当时购入的Starter kit 有很多有趣的控，比如NFC卡，JoyStick，Speaker，一堆我都不知道怎么玩的东西qwq。感觉就是一个很强大的控制模块。经过几天的捣鼓，暂时知道了一些基本的玩法，现在向大家介绍一下。 安装硬件首先我寄来的时候是一堆乱七八糟的零件包，如果是小白的话估计也被弄晕，我之前没有接">
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>打开 Arduino 套件，先让一盏灯闪起来 · Xia Hua</title>
+<meta name="description" content="NFC 卡、摇杆、喇叭堆了一桌子。把它们先放回袋子里，只留一块 UNO R3 和一根 USB 线。">
+<meta name="author" content="Xia Hua">
+<meta name="theme-color" content="#f8f7f2">
+<link rel="canonical" href="https://tonyxiahua.github.io/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Arduino UNO R3 上手测试">
-<meta property="og:url" content="https://tonyxiahua.github.io/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/index.html">
+<meta property="og:title" content="打开 Arduino 套件，先让一盏灯闪起来">
+<meta property="og:description" content="NFC 卡、摇杆、喇叭堆了一桌子。把它们先放回袋子里，只留一块 UNO R3 和一根 USB 线。">
+<meta property="og:url" content="https://tonyxiahua.github.io/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/">
 <meta property="og:site_name" content="Xia Hua&#39;s Tech Blog">
-<meta property="og:description" content="简介Arduino 作为一款偏向硬件控制的单片机，相比Raspberry Pi 3，我当时购入的Starter kit 有很多有趣的控，比如NFC卡，JoyStick，Speaker，一堆我都不知道怎么玩的东西qwq。感觉就是一个很强大的控制模块。经过几天的捣鼓，暂时知道了一些基本的玩法，现在向大家介绍一下。 安装硬件首先我寄来的时候是一堆乱七八糟的零件包，如果是小白的话估计也被弄晕，我之前没有接">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://tonyxiahua.github.io/images/icon.jpg">
-<meta property="article:published_time" content="2016-07-30T04:59:10.000Z">
-<meta property="article:modified_time" content="2026-08-12T22:41:42.941Z">
-<meta property="article:author" content="Xia Hua">
-<meta property="article:tag" content="单片机">
-<meta property="article:tag" content="技术">
-<meta property="article:tag" content="研究">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://tonyxiahua.github.io/images/icon.jpg"><script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Arduino UNO R3 上手测试",
-  "url": "https://tonyxiahua.github.io/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/",
-  "image": "https://tonyxiahua.github.io/images/icon.jpg",
-  "datePublished": "2016-07-30T04:59:10.000Z",
-  "dateModified": "2026-08-12T22:41:42.941Z",
-  "author": [
-    {
-      "@type": "Person",
-      "name": "Xia Hua",
-      "url": "https://tonyxiahua.github.io"
-    }
-  ]
-}</script><link rel="shortcut icon" href="/images/favicon.png"><link rel="canonical" href="https://tonyxiahua.github.io/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.0"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
-    (() => {
-      
-    const saveToLocal = {
-      set: (key, value, ttl) => {
-        const data = { value }
+<meta property="article:published_time" content="2016-07-30T04:59:10.000Z"><meta property="article:modified_time" content="2026-12-20T20:00:00.000Z">
+<link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/folio/style.css">
+<script defer src="/folio/entries.js"></script>
+<script defer src="/folio/read.js"></script>
+<meta name="generator" content="Hexo 8.1.2"></head>
+<body id="top">
+<a href="#main" class="skip">跳到正文</a>
+<header class="mast wrap">
+  <a class="logo" href="/" aria-label="Xia Hua 首页"><img src="/folio/flower.svg" width="35" height="35" alt="">Xia Hua</a>
+  <nav id="menu" aria-label="主导航">
+    <a href="/" >首页</a>
+    <a href="/archives/" >归档</a>
+    <a href="/tags/" >标签</a>
+    <a href="/about/" >关于</a>
+    <a href="/friends/" >友链</a>
+  </nav>
+  <button class="search" aria-label="搜索文章" aria-keyshortcuts="/" data-find><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.3"/><path d="m15.5 15.5 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+  <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+<main class="wrap" id="main">
+<article class="story">
+  <header class="opening">
+    <div class="eyebrow"><a href="/categories/%E6%8A%80%E6%9C%AF/"><strong>技术</strong></a><i></i><time datetime="2016-07-29">2016.07.29</time></div>
+    <h1 lang="zh-CN"><span>打开 Arduino 套件，</span><span>先让一盏灯闪起来</span></h1>
+    <p>NFC 卡、摇杆、喇叭堆了一桌子。把它们先放回袋子里，只留一块 UNO R3 和一根 USB 线。</p>
+  </header>
+  <div class="spread">
+    <aside><div class="margin">
+      <a href="/#entries">← 文章目录</a>
+      <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%88%E5%88%86%E6%B8%85%E4%B8%A4%E7%9B%8F%E7%81%AF"><span class="toc-text">先分清两盏灯</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%8A%8A-Blink-%E6%94%B9%E5%BE%97%E4%B8%80%E7%9C%BC%E5%B0%B1%E8%AE%A4%E5%BE%97%E5%87%BA%E6%9D%A5"><span class="toc-text">把 Blink 改得一眼就认得出来</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%8D%E6%89%93%E5%BC%80%E7%AC%AC%E4%BA%8C%E4%B8%AA%E8%A2%8B%E5%AD%90"><span class="toc-text">再打开第二个袋子</span></a></li></ol></nav>
+      <span>原载于 2016.07.29<br>修订于 2026.12.20</span>
+    </div></aside>
+    <div>
+      <div class="body" lang="zh-CN"><p>收到 Starter Kit 的时候，连怎么开机都没弄明白。NFC 卡认识，摇杆也认识，剩下好些小袋子，光看外形完全猜不出是干什么用的。翻出一根方口 USB-B 线，顺着插头找，才找到这次的主角。</p>
+<p>之前玩树莓派，习惯了给它接屏幕、键盘，等它进桌面。对着 UNO R3 等，等多久也等不来一个桌面。</p>
+<h2 id="先分清两盏灯"><a href="#先分清两盏灯" class="headerlink" title="先分清两盏灯"></a>先分清两盏灯</h2><p>接上 USB，电源灯亮，只能说明板子得了电。旁边标着 L 的那一盏才好玩，它能告诉你刚才写的程序有没有真的跑起来。</p>
+<p>我当年用的是 OS X El Capitan 10.11.5，旧文大半篇都在和驱动较劲。今天再看，先拿一根能传数据的线，在 Arduino IDE 里选择 Arduino Uno 和对应端口。拔掉板子看哪个端口消失，再插上看哪个回来。别为了装一份来路不明的旧驱动去关系统保护。</p>
+<h2 id="把-Blink-改得一眼就认得出来"><a href="#把-Blink-改得一眼就认得出来" class="headerlink" title="把 Blink 改得一眼就认得出来"></a>把 Blink 改得一眼就认得出来</h2><p>打开 IDE 的示例，找到 Basics 里的 Blink。先别忙着上传。板子上原本就可能有个会闪的程序，原样再传一次，怎么知道闪的是哪一份？</p>
+<p>把亮灯的时间缩短，熄灯的时间拉长，改成下面这样。</p>
+<figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="function"><span class="type">void</span> <span class="title">setup</span><span class="params">()</span> </span>{</span><br><span class="line">  <span class="built_in">pinMode</span>(LED_BUILTIN, OUTPUT);</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">loop</span><span class="params">()</span> </span>{</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, HIGH);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">100</span>);</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, LOW);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">900</span>);</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
 
-        if (ttl != null) {
-          data.expiry = Date.now() + ttl * 86400000
-        }
-
-        localStorage.setItem(key, JSON.stringify(data))
-      },
-      get: key => {
-        const itemStr = localStorage.getItem(key)
-        if (!itemStr) return
-
-        try {
-          const data = JSON.parse(itemStr)
-
-          if (data.expiry && Date.now() > data.expiry) {
-            localStorage.removeItem(key)
-            return
-          }
-
-          return data.value
-        } catch {
-          localStorage.removeItem(key)
-        }
-      }
-    }
-
-    const scriptCache = new Map()
-    const cssCache = new Map()
-    window.btf = {
-      saveToLocal,
-      getScript: (url, attr = {}) => {
-        if (scriptCache.has(url)) {
-          return scriptCache.get(url)
-        }
-
-        const promise = new Promise((resolve, reject) => {
-          const script = document.createElement('script')
-
-          script.src = url
-          script.async = true
-
-          for (const key in attr) {
-            script.setAttribute(key, attr[key])
-          }
-
-          script.onload = resolve
-          script.onerror = reject
-
-          document.head.appendChild(script)
-        })
-
-        scriptCache.set(url, promise)
-
-        return promise
-      },
-      getCSS: (url, id) => {
-        if (cssCache.has(url)) {
-          return cssCache.get(url)
-        }
-
-        const promise = new Promise((resolve, reject) => {
-          const link = document.createElement('link')
-
-          link.rel = 'stylesheet'
-          link.href = url
-
-          if (id) {
-            link.id = id
-          }
-
-          link.onload = resolve
-          link.onerror = reject
-
-          document.head.appendChild(link)
-        })
-
-        cssCache.set(url, promise)
-
-        return promise
-      },
-      addGlobalFn: (key, fn, name = false, parent = window) => {
-        if (!false && key.startsWith('pjax')) return
-        const globalFn = parent.globalFn || {}
-        globalFn[key] = globalFn[key] || {}
-        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
-        parent.globalFn = globalFn
-      }
-    }
-  
-      
-      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
-      const activateDarkMode = () => {
-        document.documentElement.dataset.theme = 'dark'
-        if (metaThemeColor !== null) {
-          metaThemeColor.setAttribute('content', '#0d0d0d')
-        }
-      }
-      const activateLightMode = () => {
-        document.documentElement.dataset.theme = 'light'
-        if (metaThemeColor !== null) {
-          metaThemeColor.setAttribute('content', '#ffffff')
-        }
-      }
-
-      btf.activateDarkMode = activateDarkMode
-      btf.activateLightMode = activateLightMode
-
-      const theme = saveToLocal.get('theme')
-    
-          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
-        
-      
-      const asideStatus = saveToLocal.get('aside-status')
-      if (asideStatus !== undefined) {
-        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
-      }
-    
-      
-    const detectApple = () => {
-      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
-        document.documentElement.classList.add('apple')
-      }
-    }
-    detectApple()
-  
-    })()
-  </script><script>const GLOBAL_CONFIG = {
-  root: '/',
-  algolia: undefined,
-  localSearch: {"path":"/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
-  translate: undefined,
-  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
-  copy: {
-    success: '复制成功',
-    error: '复制失败',
-    noSupport: '浏览器不支持'
-  },
-  relativeDate: {
-    homepage: false,
-    post: false
-  },
-  runtime: '',
-  dateSuffix: {
-    just: '刚刚',
-    min: '分钟前',
-    hour: '小时前',
-    day: '天前',
-    month: '个月前'
-  },
-  copyright: undefined,
-  lightbox: 'null',
-  Snackbar: undefined,
-  infinitegrid: {
-    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
-    buttonText: '加载更多'
-  },
-  isPhotoFigcaption: false,
-  islazyloadPlugin: false,
-  isAnchor: false,
-  percent: {
-    toc: true,
-    rightside: false,
-  },
-  autoDarkmode: false
-}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
-  title: 'Arduino UNO R3 上手测试',
-  isHighlightShrink: false,
-  isToc: true,
-  pageType: 'post'
-}</script><meta name="generator" content="Hexo 8.1.2"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/images/icon.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">31</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">45</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">4</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div><div class="menus_item"><a class="site-page" href="/friends/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(/images/banner.svg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">Xia Hua's Tech Blog</span></a><a class="nav-page-title" href="/"><span class="site-name">Arduino UNO R3 上手测试</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div><div class="menus_item"><a class="site-page" href="/friends/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">Arduino UNO R3 上手测试</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2016-07-30T04:59:10.000Z" title="发表于 2016-07-29 21:59:10">2016-07-29</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-08-12T22:41:42.941Z" title="更新于 2026-08-12 15:41:42">2026-08-12</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E6%8A%80%E6%9C%AF/">技术</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><h3 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h3><p>Arduino 作为一款偏向硬件控制的单片机，相比Raspberry Pi 3，我当时购入的Starter kit 有很多有趣的控，比如NFC卡，JoyStick，Speaker，一堆我都不知道怎么玩的东西qwq。感觉就是一个很强大的控制模块。经过几天的捣鼓，暂时知道了一些基本的玩法，现在向大家介绍一下。</p>
-<h3 id="安装"><a href="#安装" class="headerlink" title="安装"></a>安装</h3><h5 id="硬件"><a href="#硬件" class="headerlink" title="硬件"></a>硬件</h5><p>首先我寄来的时候是一堆乱七八糟的零件包，如果是小白的话估计也被弄晕，我之前没有接触过Arduino，当时到手的时候连开机都不知道如何开启…（图）（图）  </p>
-<span id="more"></span>
-<p>当然，我发现了一条USB-B的连接线，这大概就是主板的编程线了，所以顺着这个逻辑很快就找到了主板module ，之后的一天都在捣鼓配件的安装和主板上的接口调查。</p>
-<p>（图片）</p>
-<h3 id="编译"><a href="#编译" class="headerlink" title="编译"></a>编译</h3><h5 id="Macbook-OS-X-EI-Capitan-10-11-5"><a href="#Macbook-OS-X-EI-Capitan-10-11-5" class="headerlink" title="Macbook OS X EI Capitan 10.11.5"></a>Macbook OS X EI Capitan 10.11.5</h5><p>由于我用的是Macbook，驱动方面首先就是没有的，需要自行添加。这里有一个地址，是我在网站上面找到的。我现在会上传到本站下载，同时这是一个本站资源下载测试的项目。</p>
-<p>关于更多的信息，如果你的EI Captain 系统没有关闭csrutil机制，这样驱动是无法安装成功的。</p>
-<blockquote>
-<p>在OSX 10.11下是无法直接安装第三方驱动的，因为苹果的Rootless新机制（几个系统目录连root用户也没有权限读写），现在只需要关了就可以了。</p>
-</blockquote>
-<p>实现方法：</p>
-<ol>
-<li>重启，开机按住Command + R</li>
-<li>进入Mac的RecoveryHD（图形界面）</li>
-<li>用Terminal(终端) 执行： csrutil disable</li>
-<li>重启</li>
-</ol>
-<p>这样一来就可以安装驱动了。</p>
-<h3 id="测试"><a href="#测试" class="headerlink" title="测试"></a>测试</h3><h5 id="IDE"><a href="#IDE" class="headerlink" title="IDE"></a>IDE</h5><p>现在驱动的方面都准备好了，接下来就是对编程语言和硬件适配的练习了。</p>
-<h3 id="第一个Ardunio-程序"><a href="#第一个Ardunio-程序" class="headerlink" title="第一个Ardunio 程序"></a>第一个Ardunio 程序</h3><p>在这里我发现Ardunio 需要很多自己的库文件（Library），大部分外设都要先装好对应的Library才能用，IDE里自带一个Library Manager，搜索一下型号基本都能找到。第一个程序照例是从最经典的Blink开始，选择好板子型号和端口，把示例代码烧录进去，看到板子上的LED开始闪，就说明整个环境已经跑通了。之后的玩法就是慢慢加外设，一步一步来。</p>
-</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://tonyxiahua.github.io">Xia Hua</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://tonyxiahua.github.io/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/">https://tonyxiahua.github.io/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://tonyxiahua.github.io" target="_blank">Xia Hua's Tech Blog</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E5%8D%95%E7%89%87%E6%9C%BA/">单片机</a><a class="post-meta__tags" href="/tags/%E7%A0%94%E7%A9%B6/">研究</a><a class="post-meta__tags" href="/tags/%E6%8A%80%E6%9C%AF/">技术</a></div><div class="post-share"><div class="social-share" data-image="/images/icon.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related" href="/2016/09/15/%E4%BD%BF%E7%94%A8%E7%8E%B0%E6%9C%89%E6%97%A0%E7%BA%BF%E7%BD%91%E7%BB%9C%E8%BF%9B%E8%A1%8CWi-Fi%E4%BA%8C%E7%BA%A7%E4%B8%AD%E7%BB%A7%E6%96%B9%E6%A1%88/" title="使用现有无线网络进行Wi-Fi二级中继方案"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">使用现有无线网络进行Wi-Fi二级中继方案</div></div><div class="info-2"><div class="info-item-1">引语这是我的一个突发奇想，在一次旅途中，我的Macbook连接上了某个有条件才能连接的Wi-Fi，怎么样才能够使用我的Macbook（PC），让我所有的电子设备（Android ＋ iOS）都能够限制特定设备享用的Wifi呢？ 或许大家会感到束手无策，但是只要使用了PC平台，和一个USB的Wi-Fi 网卡，这个问题就能够迎刃而解。 使用的实例 某美国航班可以在飞机上使用Wi-Fi，而这个连接的要求是需要T-Mobile的手机用户才能够获得无线连接，使用PC作为接入设备，能够让飞机上的游客享受免费的Wi-Fi。 Xfinity Wi-Fi 有免费一小时的网络连接，但是每月对MAC地址的限制，如何使用有限的电子设备，来享用全设备接入的Wi-Fi服务？ 某些校园网络只对学生开放网络连接，如何让拜访你学区的家人，使用学校的互联网呢？    实战好了，问题就提到这里。现在是实际操作的时间。 我现在有一台Macbook，一个无线网卡。电脑里面已经装好了Windows 10 的VirtualBox虚拟机。 现在我的思路是，让Windows虚拟机连接USB 网卡，建立Windows 下的无线网络...</div></div></div></a><a class="pagination-related" href="/2016/06/09/BiliBili-live-Danmu-on-Mac-OS-X/" title="BiliBili live Danmu on Mac (OS X)"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">BiliBili live Danmu on Mac (OS X)</div></div><div class="info-2"><div class="info-item-1">Start upBiliBili live streaming has been booming lately, and plenty of people are getting into broadcast tools like OBS and CopyLiu’s Danmu client for Windows. The catch: those tools only really target Windows. Users on a Macbook or Linux box are stuck with an unfriendly, mostly Windows-first software ecosystem — so we don’t get the same Danmu experience out of the box. I’m one of those Mac users, and after a few days of digging I found a workaround. Octavian’s project uses Python to build a ...</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/2016/10/26/Arduino-Basic-Connections/" title="Arduino Basic Connections"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2016-10-26</div><div class="info-item-2">Arduino Basic Connections</div></div><div class="info-2"><div class="info-item-1">这里分享一下来自 www.pighixxx.com 的 Arduino 基础接线图（ABC，Arduino Basic Connections），希望对大家有用。      </div></div></div></a></div></div><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="disqus_thread"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/images/icon.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">Xia Hua</div><div class="author-info-description">Notes on hardware tinkering, cars, and living abroad.</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">31</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">45</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">4</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/tonyxiahua" target="_blank" title="GitHub"><i class="fab fa-github" style="color: #24292e;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AE%80%E4%BB%8B"><span class="toc-number">1.</span> <span class="toc-text">简介</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85"><span class="toc-number">2.</span> <span class="toc-text">安装</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E7%A1%AC%E4%BB%B6"><span class="toc-number">2.1.</span> <span class="toc-text">硬件</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BC%96%E8%AF%91"><span class="toc-number">3.</span> <span class="toc-text">编译</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#Macbook-OS-X-EI-Capitan-10-11-5"><span class="toc-number">3.1.</span> <span class="toc-text">Macbook OS X EI Capitan 10.11.5</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%B5%8B%E8%AF%95"><span class="toc-number">4.</span> <span class="toc-text">测试</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#IDE"><span class="toc-number">4.1.</span> <span class="toc-text">IDE</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC%E4%B8%80%E4%B8%AAArdunio-%E7%A8%8B%E5%BA%8F"><span class="toc-number">5.</span> <span class="toc-text">第一个Ardunio 程序</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2018/08/14/interstate5/" title="加州五号高速公路驾驶手册">加州五号高速公路驾驶手册</a><time datetime="2018-08-14T09:43:03.000Z" title="发表于 2018-08-14 02:43:03">2018-08-14</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2018/08/07/LA%E7%94%9F%E6%B4%BB%E6%8C%87%E5%8D%97/" title="洛杉矶生活指南">洛杉矶生活指南</a><time datetime="2018-08-07T20:08:37.000Z" title="发表于 2018-08-07 13:08:37">2018-08-07</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2018/08/07/%E6%96%B0%E7%9A%84%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98/" title="新的博客主题">新的博客主题</a><time datetime="2018-08-07T19:20:27.000Z" title="发表于 2018-08-07 12:20:27">2018-08-07</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2017/01/13/ShadowSocks-on-Chromebook/" title="ShadowSocks on Chromebook">ShadowSocks on Chromebook</a><time datetime="2017-01-14T04:10:57.000Z" title="发表于 2017-01-13 20:10:57">2017-01-13</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2017/01/06/Chromebook-Pixel-2013-Lightbar-Switch/" title="Chromebook Pixel 2013 Lightbar Switch">Chromebook Pixel 2013 Lightbar Switch</a><time datetime="2017-01-06T17:54:13.000Z" title="发表于 2017-01-06 09:54:13">2017-01-06</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By Xia Hua</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.0</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.0"></script><script src="/js/main.js?v=5.7.0"></script><div class="js-pjax"><script>(() => {
-  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
-
-  const disqusReset = conf => {
-    window.DISQUS && window.DISQUS.reset({
-      reload: true,
-      config: conf
-    })
-  }
-
-  const loadDisqus = (el, path) => {
-    if (isShuoshuo) {
-      window.shuoshuoComment.destroyDisqus = () => {
-        if (el.children.length) {
-          el.innerHTML = ''
-          el.classList.add('no-comment')
-        }
-      }
-    }
-
-    window.disqus_identifier = isShuoshuo ? path : '/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/'
-    window.disqus_url = isShuoshuo ? location.origin + path : 'https://tonyxiahua.github.io/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/'
-
-    const disqus_config = function () {
-      this.page.url = disqus_url
-      this.page.identifier = disqus_identifier
-      this.page.title = 'Arduino UNO R3 上手测试'
-    }
-
-    if (window.DISQUS) disqusReset(disqus_config)
-    else {
-      const script = document.createElement('script')
-      script.src = 'https://rednikxyz.disqus.com/embed.js'
-      script.setAttribute('data-timestamp', +new Date())
-      document.head.appendChild(script)
-    }
-
-    btf.addGlobalFn('themeChange', () => disqusReset(disqus_config), 'disqus')
-  }
-
-  const getCount = async() => {
-    try {
-      const eleGroup = document.querySelector('#post-meta .disqus-comment-count')
-      if (!eleGroup) return
-      const cleanedLinks = eleGroup.href.replace(/#post-comment$/, '')
-
-      const res = await fetch(`https://disqus.com/api/3.0/threads/set.json?forum=rednikxyz&api_key=&thread:link=${cleanedLinks}`,{
-        method: 'GET'
-      })
-      const result = await res.json()
-
-      const count = result.response.length ? result.response[0].posts : 0
-      eleGroup.textContent = count
-    } catch (err) {
-      console.error(err)
-    }
-  }
-
-  if (isShuoshuo) {
-    'Disqus' === 'Disqus'
-      ? window.shuoshuoComment = { loadComment: loadDisqus }
-      : window.loadOtherComment = loadDisqus
-    return
-  }
-
-  if ('Disqus' === 'Disqus' || !false) {
-    if (false) btf.loadComment(document.getElementById('disqus_thread'), loadDisqus)
-    else {
-      loadDisqus()
-      
-    }
-  } else {
-    window.loadOtherComment = loadDisqus
-  }
-})()</script></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js?v=5.7.0"></script></div></div></body></html>
+<p>选好端口，点上传。现在一秒钟里，灯只亮十分之一秒。再把 100 和 900 对调，它就变成偶尔眨一下眼。两段程序加起来只差两个数，站远一点也看得出区别。</p>
+<h2 id="再打开第二个袋子"><a href="#再打开第二个袋子" class="headerlink" title="再打开第二个袋子"></a>再打开第二个袋子</h2><p>接下来想试摇杆，可以先只读一个方向，把读到的数字送到串口监视器。推到左边，松手，推到右边，看三次读数。等数字真的跟着手走，再让它控制刚才那盏灯的快慢。</p>
+<p>这样一来，盒子里几十个零件，今天用两个就有得玩了。</p>
+<p><a target="_blank" rel="noopener" href="https://docs.arduino.cc/tutorials/uno-rev3/Blink">Arduino 官方 Blink 示例</a> · <a href="/2016/10/26/Arduino-Basic-Connections/">桌边的接线图册</a></p>
+</div>
+      <div class="end"><span>✳</span> Xia Hua <a href="/tags/%E5%8D%95%E7%89%87%E6%9C%BA/">#单片机</a><a href="/tags/%E7%A0%94%E7%A9%B6/">#研究</a><a href="/tags/%E6%8A%80%E6%9C%AF/">#技术</a></div>
+    </div>
+  </div>
+</article>
+<a class="continue" href="/2016/10/26/Arduino-Basic-Connections/"><span>继续阅读</span><b>Arduino 接线图，摊开来查</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+</a>
+</main>
+<footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>
+<dialog id="finder" aria-label="搜索文章">
+  <form method="dialog"><input type="search" placeholder="搜索标题、正文或标签" autofocus aria-label="关键词"><button>关闭</button></form>
+  <div class="match-info" aria-live="polite"></div><div class="matches"></div>
+</dialog>
+<dialog id="viewer" aria-label="照片与图纸"><div class="stage"><button class="close" aria-label="关闭图片">×</button><img alt=""><div><button data-step="-1" aria-label="上一张">←</button><span></span><button data-step="1" aria-label="下一张">→</button></div><a target="_blank" rel="noopener">查看原图 ↗</a></div></dialog>
+</body>
+</html>

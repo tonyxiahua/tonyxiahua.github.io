@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>Arduino Basic Connections</title>
+    <title>Arduino 接线图，摊开来查</title>
     <url>/2016/10/26/Arduino-Basic-Connections/</url>
-    <content><![CDATA[<p>这里分享一下来自 <a href="http://www.pighixxx.com/">www.pighixxx.com</a> 的 Arduino 基础接线图（ABC，Arduino Basic Connections），希望对大家有用。</p>
-<p><img src="/images/arduino_basic_connections/1.jpg" alt="1">  </p>
-<span id="more"></span>
-<p><img src="/images/arduino_basic_connections/2.jpg" alt="2"><br><img src="/images/arduino_basic_connections/3.jpg" alt="3"><br><img src="/images/arduino_basic_connections/4.jpg" alt="4"><br><img src="/images/arduino_basic_connections/5.jpg" alt="5"><br><img src="/images/arduino_basic_connections/6.jpg" alt="6"><br><img src="/images/arduino_basic_connections/7.jpg" alt="7"><br><img src="/images/arduino_basic_connections/8.jpg" alt="8"><br><img src="/images/arduino_basic_connections/9.jpg" alt="9"><br><img src="/images/arduino_basic_connections/10.jpg" alt="10"><br><img src="/images/arduino_basic_connections/11.jpg" alt="11"><br><img src="/images/arduino_basic_connections/12.jpg" alt="12"><br><img src="/images/arduino_basic_connections/13.jpg" alt="13"><br><img src="/images/arduino_basic_connections/14.jpg" alt="14"><br><img src="/images/arduino_basic_connections/15.jpg" alt="15"><br><img src="/images/arduino_basic_connections/16.jpg" alt="16"><br><img src="/images/arduino_basic_connections/17.jpg" alt="17"><br><img src="/images/arduino_basic_connections/18.jpg" alt="18"><br><img src="/images/arduino_basic_connections/19.jpg" alt="19"><br><img src="/images/arduino_basic_connections/20.jpg" alt="20"></p>
+    <content><![CDATA[<p>找一张数码管接线图的时候，最怕翻了十几屏，才发现自己找的是另外一种数码管。这里把 Pighixxx 的 <em>Arduino Basic Connections</em> 重新排了一遍。图上的浅灰色大字就是页码，点开任意一张都能看原图。</p>
+<h2 id="先找按钮，再看输出"><a href="#先找按钮，再看输出" class="headerlink" title="先找按钮，再看输出"></a>先找按钮，再看输出</h2><p>桌上要是只有按钮和一盏灯，从图 01 开始就够了。先用手指沿着线走一遍，按下和松开时，输入端各接到了哪里？再看下一张，换一个能感受光线的元件，读到的值会怎么变化？</p>
+<p><img src="/images/arduino_basic_connections/1.jpg" alt="封面 · Arduino Basic Connections"><br><img src="/images/arduino_basic_connections/2.jpg" alt="图 01 · 开关、按钮和电位器"><br><img src="/images/arduino_basic_connections/3.jpg" alt="图 02 · 光敏元件与输入电路"></p>
+<p>图 03 到 07 放在一起看，最有意思的是控制信号和负载各走哪条线。遇到继电器或电机，先认清型号、供电和驱动部分。旧图只用来读电路，入门实验留在低压范围内。</p>
+<p><img src="/images/arduino_basic_connections/4.jpg" alt="图 03 · 继电器和触点"><br><img src="/images/arduino_basic_connections/5.jpg" alt="图 04 · 扬声器与灯泡"><br><img src="/images/arduino_basic_connections/6.jpg" alt="图 05 · 电机与开关电路"><br><img src="/images/arduino_basic_connections/7.jpg" alt="图 06 · 驱动与保护器件"><br><img src="/images/arduino_basic_connections/8.jpg" alt="图 07 · 蜂鸣器"></p>
+<h2 id="数码管和液晶屏"><a href="#数码管和液晶屏" class="headerlink" title="数码管和液晶屏"></a>数码管和液晶屏</h2><p>这几张原来在文件夹里的顺序有点乱。先看单个数字怎么亮，再看四个数字怎么轮流亮，最后才轮到驱动芯片。到了字符屏，可以对比图 11 和 12，数一数从开发板那边过来的信号线少了几根。</p>
+<p><img src="/images/arduino_basic_connections/11.jpg" alt="图 08 · 单个数码管的段位"><br><img src="/images/arduino_basic_connections/12.jpg" alt="图 09 · 四位数码管与按键矩阵"><br><img src="/images/arduino_basic_connections/9.jpg" alt="图 10 · 数码管驱动芯片"><br><img src="/images/arduino_basic_connections/10.jpg" alt="图 11 · 字符液晶屏并行接线"><br><img src="/images/arduino_basic_connections/13.jpg" alt="图 12 · 字符屏与移位寄存器"><br><img src="/images/arduino_basic_connections/14.jpg" alt="图 13 · 两种显示模块的引脚"></p>
+<h2 id="从转动到通信"><a href="#从转动到通信" class="headerlink" title="从转动到通信"></a>从转动到通信</h2><p>剩下这几张要和手里的器件对照着看。外形很像的插座，第一脚的位置未必相同。把插座开口朝向和图上的标记对齐，再开始数脚位。</p>
+<p><img src="/images/arduino_basic_connections/15.jpg" alt="图 14 · 步进电机驱动"><br><img src="/images/arduino_basic_connections/16.jpg" alt="图 15 · 图形液晶屏"><br><img src="/images/arduino_basic_connections/17.jpg" alt="图 16 · 定时和脉冲电路"><br><img src="/images/arduino_basic_connections/18.jpg" alt="图 17 · 存储卡接口"><br><img src="/images/arduino_basic_connections/19.jpg" alt="图 18 · 串行通信接口"></p>
+<h2 id="最值得单独印的一页"><a href="#最值得单独印的一页" class="headerlink" title="最值得单独印的一页"></a>最值得单独印的一页</h2><p>电阻混到一个袋子里，迟早要翻这一张。拿常见的四色环举例，棕、黑、红、金，前两位合起来是 10，红色表示乘 100，算下来就是 1 kΩ。最后的金色标的是允许偏差。</p>
+<p><img src="/images/arduino_basic_connections/20.jpg" alt="附页 · 电阻色环速查"></p>
+<p>全套插图来自 <a href="https://www.pighixxx.com/">Pighixxx</a>，原图上的署名和标记都保留着。刚拆开套件的话，可以先从 <a href="/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/">UNO R3 上那盏小灯</a>玩起。</p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -17,51 +25,20 @@
       </tags>
   </entry>
   <entry>
-    <title>Audi B6 A4 刹车液报警：只在冷天出现</title>
-    <url>/2016/12/08/Audi-B6-A4-Break-Fluid-Warning-on-cold-days/</url>
-    <content><![CDATA[<p>冬天一冷，车就开始出毛病。这次是刹车系统报警——嘀嘀响、手刹灯闪三下——但只在天冷的时候出现，暖和了就正常，运气不好还会持续报个不停。上网一查，发现不少车友都遇到过同样的问题。</p>
-<span id="more"></span>
-
-<p>翻了一圈车友论坛，大家给出的可能原因主要集中在这几个方向：</p>
-<ul>
-<li><strong>卡钳泄漏</strong>：某个卡钳的放气阀（bleeder screw）密封不好，转弯时因为离心力，刹车液被甩到某一侧导致液位报警，换掉那个卡钳就能解决。</li>
-<li><strong>传感器故障</strong>：也有车友是每次启动车子就报警、开起来却完全正常，怀疑是液位传感器接触不良，跟真实液位没关系。</li>
-<li><strong>和 ESP 联动</strong>：ABS&#x2F;ESP 属于同一套系统，如果 ESP 故障灯也一起亮，说明可能是 ALB 模块或传感器的问题，建议用 VAG-COM 读一下故障码，能更精确定位问题出在哪。</li>
-</ul>
-<p>对我来说，因为刹车片、刹车盘、刹车液这些部件本来就快到了该换的里程，所以没有再深挖具体故障点，先把这件事放一放。</p>
-<p><strong>更新</strong>：后来确认就是刹车片磨损导致刹车液面下降，触发了报警。冲洗了整套刹车系统、换上新液体之后，报警就再也没出现过。</p>
-]]></content>
-      <categories>
-        <category>汽车</category>
-      </categories>
-      <tags>
-        <tag>Audi</tag>
-        <tag>A4</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Arduino UNO R3 上手测试</title>
+    <title>打开 Arduino 套件，先让一盏灯闪起来</title>
     <url>/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/</url>
-    <content><![CDATA[<h3 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h3><p>Arduino 作为一款偏向硬件控制的单片机，相比Raspberry Pi 3，我当时购入的Starter kit 有很多有趣的控，比如NFC卡，JoyStick，Speaker，一堆我都不知道怎么玩的东西qwq。感觉就是一个很强大的控制模块。经过几天的捣鼓，暂时知道了一些基本的玩法，现在向大家介绍一下。</p>
-<h3 id="安装"><a href="#安装" class="headerlink" title="安装"></a>安装</h3><h5 id="硬件"><a href="#硬件" class="headerlink" title="硬件"></a>硬件</h5><p>首先我寄来的时候是一堆乱七八糟的零件包，如果是小白的话估计也被弄晕，我之前没有接触过Arduino，当时到手的时候连开机都不知道如何开启…（图）（图）  </p>
-<span id="more"></span>
-<p>当然，我发现了一条USB-B的连接线，这大概就是主板的编程线了，所以顺着这个逻辑很快就找到了主板module ，之后的一天都在捣鼓配件的安装和主板上的接口调查。</p>
-<p>（图片）</p>
-<h3 id="编译"><a href="#编译" class="headerlink" title="编译"></a>编译</h3><h5 id="Macbook-OS-X-EI-Capitan-10-11-5"><a href="#Macbook-OS-X-EI-Capitan-10-11-5" class="headerlink" title="Macbook OS X EI Capitan 10.11.5"></a>Macbook OS X EI Capitan 10.11.5</h5><p>由于我用的是Macbook，驱动方面首先就是没有的，需要自行添加。这里有一个地址，是我在网站上面找到的。我现在会上传到本站下载，同时这是一个本站资源下载测试的项目。</p>
-<p>关于更多的信息，如果你的EI Captain 系统没有关闭csrutil机制，这样驱动是无法安装成功的。</p>
-<blockquote>
-<p>在OSX 10.11下是无法直接安装第三方驱动的，因为苹果的Rootless新机制（几个系统目录连root用户也没有权限读写），现在只需要关了就可以了。</p>
-</blockquote>
-<p>实现方法：</p>
-<ol>
-<li>重启，开机按住Command + R</li>
-<li>进入Mac的RecoveryHD（图形界面）</li>
-<li>用Terminal(终端) 执行： csrutil disable</li>
-<li>重启</li>
-</ol>
-<p>这样一来就可以安装驱动了。</p>
-<h3 id="测试"><a href="#测试" class="headerlink" title="测试"></a>测试</h3><h5 id="IDE"><a href="#IDE" class="headerlink" title="IDE"></a>IDE</h5><p>现在驱动的方面都准备好了，接下来就是对编程语言和硬件适配的练习了。</p>
-<h3 id="第一个Ardunio-程序"><a href="#第一个Ardunio-程序" class="headerlink" title="第一个Ardunio 程序"></a>第一个Ardunio 程序</h3><p>在这里我发现Ardunio 需要很多自己的库文件（Library），大部分外设都要先装好对应的Library才能用，IDE里自带一个Library Manager，搜索一下型号基本都能找到。第一个程序照例是从最经典的Blink开始，选择好板子型号和端口，把示例代码烧录进去，看到板子上的LED开始闪，就说明整个环境已经跑通了。之后的玩法就是慢慢加外设，一步一步来。</p>
+    <content><![CDATA[<p>收到 Starter Kit 的时候，连怎么开机都没弄明白。NFC 卡认识，摇杆也认识，剩下好些小袋子，光看外形完全猜不出是干什么用的。翻出一根方口 USB-B 线，顺着插头找，才找到这次的主角。</p>
+<p>之前玩树莓派，习惯了给它接屏幕、键盘，等它进桌面。对着 UNO R3 等，等多久也等不来一个桌面。</p>
+<h2 id="先分清两盏灯"><a href="#先分清两盏灯" class="headerlink" title="先分清两盏灯"></a>先分清两盏灯</h2><p>接上 USB，电源灯亮，只能说明板子得了电。旁边标着 L 的那一盏才好玩，它能告诉你刚才写的程序有没有真的跑起来。</p>
+<p>我当年用的是 OS X El Capitan 10.11.5，旧文大半篇都在和驱动较劲。今天再看，先拿一根能传数据的线，在 Arduino IDE 里选择 Arduino Uno 和对应端口。拔掉板子看哪个端口消失，再插上看哪个回来。别为了装一份来路不明的旧驱动去关系统保护。</p>
+<h2 id="把-Blink-改得一眼就认得出来"><a href="#把-Blink-改得一眼就认得出来" class="headerlink" title="把 Blink 改得一眼就认得出来"></a>把 Blink 改得一眼就认得出来</h2><p>打开 IDE 的示例，找到 Basics 里的 Blink。先别忙着上传。板子上原本就可能有个会闪的程序，原样再传一次，怎么知道闪的是哪一份？</p>
+<p>把亮灯的时间缩短，熄灯的时间拉长，改成下面这样。</p>
+<figure class="highlight cpp"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="type">void</span> <span class="title">setup</span><span class="params">()</span> </span>&#123;</span><br><span class="line">  <span class="built_in">pinMode</span>(LED_BUILTIN, OUTPUT);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">loop</span><span class="params">()</span> </span>&#123;</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, HIGH);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">100</span>);</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, LOW);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">900</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<p>选好端口，点上传。现在一秒钟里，灯只亮十分之一秒。再把 100 和 900 对调，它就变成偶尔眨一下眼。两段程序加起来只差两个数，站远一点也看得出区别。</p>
+<h2 id="再打开第二个袋子"><a href="#再打开第二个袋子" class="headerlink" title="再打开第二个袋子"></a>再打开第二个袋子</h2><p>接下来想试摇杆，可以先只读一个方向，把读到的数字送到串口监视器。推到左边，松手，推到右边，看三次读数。等数字真的跟着手走，再让它控制刚才那盏灯的快慢。</p>
+<p>这样一来，盒子里几十个零件，今天用两个就有得玩了。</p>
+<p><a href="https://docs.arduino.cc/tutorials/uno-rev3/Blink">Arduino 官方 Blink 示例</a> · <a href="/2016/10/26/Arduino-Basic-Connections/">桌边的接线图册</a></p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -73,17 +50,39 @@
       </tags>
   </entry>
   <entry>
-    <title>Audi B6 A4 DIY 教程网站</title>
+    <title>天一冷，A4 的刹车灯就闪三下</title>
+    <url>/2016/12/08/Audi-B6-A4-Break-Fluid-Warning-on-cold-days/</url>
+    <content><![CDATA[<p>嘀、嘀、嘀。手刹灯跟着闪三下。</p>
+<p>冬天一到，我这辆 B6 A4 开始报刹车系统警告。有时响完就停，运气不好的时候一直报。最叫人摸不着头脑的是，天气一暖和，它又安静了。</p>
+<blockquote>
+<p>如果驻车制动已经释放，红色制动警告仍然亮起或闪烁，应尽快安全停车，停止驾驶，联系道路救援并由专业人员检查。具体警示含义请查<a href="https://maintenance.audiusa.com/">对应车辆的手册</a>。</p>
+</blockquote>
+<h2 id="论坛里也有人听见这三声"><a href="#论坛里也有人听见这三声" class="headerlink" title="论坛里也有人听见这三声"></a>论坛里也有人听见这三声</h2><p>搜英文的 Brake Fluid Warning on Cold Days，能翻到和我形容得几乎一样的帖子。有人提到卡钳附近的漏液，有人最后查的是液位传感器，还有人说自己车上的 ESP 灯也跟着亮。</p>
+<p>读这种帖子有个麻烦。楼主写开头的时候，恨不得把车子那几声响都拼出来。等到下面有人问“最后怎么修好的”，帖子往往就停在这里了。</p>
+<p>我的旧记录里能确定的是冷天、提示音和闪灯。另一篇<a href="/2016/11/16/Audi-B6-A4-Fault-Code-%E6%95%85%E9%9A%9C%E4%BB%A3%E7%A0%81%E5%BE%85%E7%BB%B4%E4%BF%AE/">全车扫描</a>里的 00526 指向制动灯开关，单凭那个号码解释不了这次的液位报警。</p>
+<h2 id="补上这一辆车的结尾"><a href="#补上这一辆车的结尾" class="headerlink" title="补上这一辆车的结尾"></a>补上这一辆车的结尾</h2><p>当时刹车片、刹车盘和刹车液都已经临近保养。后来记下的判断是，刹车片磨损，刹车液液面随之下降，触发了警告。那次冲洗制动系统、换入新液之后，直到写下更新，没再听见那三声。</p>
+<p>回头看，原笔记少了两项很有用的数，维修前的实际液位和刹车片剩余厚度。没有这两个数，也就没法从这里推算另一辆车离报警还差多少。把结果补回来，至少下一个搜到同样英文标题的人能读到结尾。</p>
+]]></content>
+      <categories>
+        <category>汽车</category>
+      </categories>
+      <tags>
+        <tag>Audi</tag>
+        <tag>A4</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>修一辆老 A4，先找十年前的帖子</title>
     <url>/2016/11/30/Audi-B6-A4-DIY-%E6%95%99%E7%A8%8B%E7%BD%91%E7%AB%99/</url>
-    <content><![CDATA[<p>有几个非常有用的Audi B6 A4 网站，想到在2016 年的今天还能找到这些2005 年的修复网站实在是非常不容易。我刚刚好打印下载了这些文章，以供大家以后的参考。如果大家想要更多的修复资料，我这里还有一些。  </p>
-<span id="more"></span>
-<p><a href="http://www.audiworld.com/tech-articles/">Tech Articles</a></p>
-<p><a href="http://www.audizine.com/forum/showthread.php/59749-B6-A4-S4-Symphony-II-to-RNS-E-(OEM-DVD-based-Navigation)">B6 A4&#x2F;S4 - Symphony II to RNS-E (OEM DVD based Navigation)</a></p>
-<p><a href="http://www.audidiy.com/b6a4.php">Audi DIY</a></p>
-<p><a href="http://www.audizine.com/forum/showthread.php/146166-B6-A4-1-8T-Timing-Belt-and-Water-Pump-DIY">B6 A4 1.8T: Timing Belt and Water Pump DIY</a></p>
-<p><a href="http://www.audiworld.com/tech/elec3.shtml">把最后的数字调整一下可以获得意想不到的教程</a></p>
-<p><a href="http://www.audiworld.com/tech/elec177.shtml">Self adding Heated Seat</a></p>
-<p><a href="http://www.audiworld.com/tech/eng117.shtml">Coolant Temperature Sensor replacement ‘02 S6</a></p>
+    <content><![CDATA[<p>2016 年还能找到 2005 年写的修车教程，实在不容易。趁着文字和图片都还在，我先下载了一份，又打印了一份。</p>
+<p>修车的时候，平常看着很啰嗦的一句话会突然变得特别有用。比如“图里这颗螺丝在另一边也有一颗”。纸上画个圈，翻过去接着看，手脏了也不用碰屏幕。</p>
+<h2 id="先认清楚是哪一辆车"><a href="#先认清楚是哪一辆车" class="headerlink" title="先认清楚是哪一辆车"></a>先认清楚是哪一辆车</h2><p>我会先翻 <a href="https://www.audiworld.com/tech-articles/">AudiWorld 技术文章目录</a>。当年还常翻 Audi DIY 的 B6 A4 索引，旧地址已经转到别处，这里只留站名。搜到一篇，先看年份、底盘、发动机，再看照片里的插头和面板。只对上一个 A4，范围还是太大。</p>
+<h2 id="车里那几样电器"><a href="#车里那几样电器" class="headerlink" title="车里那几样电器"></a>车里那几样电器</h2><ul>
+<li><a href="https://audizine.com/threads/b6-a4-s4-symphony-ii-to-rns-e-oem-dvd-based-navigation.59749/">Symphony II 换成 RNS-E</a> 讲的是原厂 DVD 导航改装。先拿原车主机的型号对照，再往下看线束。</li>
+<li><a href="https://www.audiworld.com/tech/elec177.shtml">加装座椅加热</a> 可以和 <a href="https://www.audiworld.com/tech/elec3.shtml">AudiWorld 电器旧文</a> 一起翻。老站把编号直接写进了文件名，存书签时顺手改个看得懂的标题，省事很多。</li>
+</ul>
+<h2 id="两篇容易放错文件夹的文章"><a href="#两篇容易放错文件夹的文章" class="headerlink" title="两篇容易放错文件夹的文章"></a>两篇容易放错文件夹的文章</h2><p><a href="https://www.audizine.com/threads/b6-a4-1-8t-timing-belt-and-water-pump-diy.146166/">正时皮带和水泵</a> 那篇标题里最值得划线的是 <strong>1.8T</strong>。另一篇<a href="https://www.audiworld.com/tech/eng117.shtml">冷却液温度传感器</a> 的主角是 <strong>2002 年的 S6</strong>，收进来做对照，不能照搬到 B6 上。</p>
+<p>十多年过去，老论坛里的图片和链接可能已经搬家。所以上面尽量把原来的型号和零件名写全。哪天链接只剩下一个 404，这一页还能当作一张搜索清单。</p>
 ]]></content>
       <categories>
         <category>汽车</category>
@@ -93,22 +92,78 @@
       </tags>
   </entry>
   <entry>
-    <title>给塑料充电器喷漆</title>
+    <title>A4 扫描记录里的四组故障</title>
+    <url>/2016/11/16/Audi-B6-A4-Fault-Code-%E6%95%85%E9%9A%9C%E4%BB%A3%E7%A0%81%E5%BE%85%E7%BB%B4%E4%BF%AE/</url>
+    <content><![CDATA[<p>2016 年 11 月 8 日晚上 11 点 35 分，给车做了一次扫描。写这篇的时候已经过了一星期。好在 VAS-5053 比我的记性强，连秒数都留下来了。</p>
+<p>再看那份长得不得了的报告，最显眼的倒是一排排“未找到故障码”。跳过这些，剩下四个有记录的地址。</p>
+<h2 id="一张表收下六条记录"><a href="#一张表收下六条记录" class="headerlink" title="一张表收下六条记录"></a>一张表收下六条记录</h2><p>车是 A4，扫描器选的底盘类型为 8E。第一列按报告原样保留，里面有个 0F，别把它看成了数字 06。</p>
+<table>
+<thead>
+<tr>
+<th>地址与系统</th>
+<th>故障码</th>
+<th>当晚的记录</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>03 制动</td>
+<td>00526</td>
+<td>制动灯开关 F，间歇开路</td>
+</tr>
+<tr>
+<td>0F 音响</td>
+<td>02635</td>
+<td>调谐器启动或激活异常</td>
+</tr>
+<tr>
+<td>46 中央便利</td>
+<td>01561</td>
+<td>左后门间歇不能解锁</td>
+</tr>
+<tr>
+<td>46 中央便利</td>
+<td>01562</td>
+<td>右后门间歇不能解锁</td>
+</tr>
+<tr>
+<td>56 收音机</td>
+<td>00858</td>
+<td>天线放大器连接，间歇对地短路</td>
+</tr>
+<tr>
+<td>56 收音机</td>
+<td>00858</td>
+<td>同一连接，开路</td>
+</tr>
+</tbody></table>
+<h2 id="两个车门，一个收音机"><a href="#两个车门，一个收音机" class="headerlink" title="两个车门，一个收音机"></a>两个车门，一个收音机</h2><p>后门那两行读起来很舒服，左边 61，右边 62，连着编号。下回遇到打不开门，起码知道要记哪一边，是用遥控器还是车里的按钮，两扇门有没有同时出问题。</p>
+<p>收音机就麻烦一点。两次都是 00858，只存号码的话，第二行肯定会被当成重复项划掉。原始记录往下还有两行小字，一次写的是 29-10，一次是 36-00。哪天再扫，拿这两行对照才有意思。</p>
+<h2 id="还有一条要单独看"><a href="#还有一条要单独看" class="headerlink" title="还有一条要单独看"></a>还有一条要单独看</h2><p>03 记的是制动灯开关。后来天冷时遇到的<a href="/2016/12/08/Audi-B6-A4-Break-Fluid-Warning-on-cold-days/">刹车液报警</a>也带着“制动”两个字，两份记录却没给出能把它们连在一起的证据。</p>
+<p>把扫描时间和现象放在这儿，维修结果先留空。光看这张表，还开不出一张靠谱的零件采购单。</p>
+]]></content>
+      <categories>
+        <category>汽车</category>
+      </categories>
+      <tags>
+        <tag>Audi</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>给 A4 车里的充电器换个颜色</title>
     <url>/2016/10/25/Audi-B6-A4-Spary-car-charger/</url>
-    <content><![CDATA[<p>或许你在发愁没有找到合适颜色的商品，或许你在烦恼不同颜色的不搭调。没有问题！现在你只需要一罐喷漆，就能马上转换你的心情。</p>
-<span id="more"></span>
-
-<p>其实我上个月就开始研究喷漆了，起因是一辆古老的变速单车——车主舍不得丢，纠结之下我揽下了改装计划，只是目前还停留在拆卸状态，得等周末才能继续推进。平时没空动手，就先练练喷漆手感：想让上色均匀持久，怎么也得攒够 100 小时的基本功、1000 小时的熟练度才敢说入门。</p>
-<p>刚好手头有一个红色的车载充电器插头，越看越不顺眼——红得太艳，和车内黑色内饰完全不搭，蓝色指示灯还能忍，但这个红色实在受不了了，于是一气之下就拿它练手。</p>
-<p>这是 Amazon 上当时的购买图片：<br><img src="/images/spary_carcharger/1.jpg" alt="Vinsic® USB Type C Car Charger "><br><img src="/images/spary_carcharger/2.jpg" alt="Vinsic® USB Type C Car Charger "></p>
-<p>看上去确实太鲜艳了，动手的理由更充分了。</p>
-<p>于是我拿起喷漆开工了。喷漆这东西最讲究耐心，一次上色基本不可能成功，尤其是这种带塑料保护膜的表面——必须先用砂纸把外层保护漆打磨掉。第一次喷要均匀，喷完视情况晾 15–30 分钟，等干透了再上第二遍，同样要喷均匀、同样要等。不满意的话可以喷第三遍，不过我觉得两遍基本就够了。</p>
-<p><img src="/images/spary_carcharger/3.jpg" alt="coating 3"><br><img src="/images/spary_carcharger/4.jpg" alt="coating after"><br><img src="/images/spary_carcharger/5.jpg" alt="coating done"></p>
-<p>这样就算完工了，成品看上去还不错，起码原来那个刺眼的红色被盖得干干净净。</p>
-<p><img src="/images/spary_carcharger/6.jpg" alt="fullview1"><br><img src="/images/spary_carcharger/7.jpg" alt="fullview2"></p>
-<p>装回车上看效果，和黑色内饰终于搭调了，这次的小研究就算完成了。</p>
-<p><img src="/images/spary_carcharger/8.jpg" alt="fullview3"><br><img src="/images/spary_carcharger/9.jpg" alt="fullview4"></p>
-<p>以上就是这次喷漆的全部过程，感谢看到这里。</p>
+    <content><![CDATA[<p>蓝色的指示灯我可以忍，外面那一圈红的实在不行。</p>
+<p>买的时候光顾着看接口了。放在 Amazon 的白底图里，红配黑还挺精神。插进 A4 那一片黑色的内饰里，整辆车好像就剩下这么个东西。</p>
+<p><img src="/images/spary_carcharger/1.jpg" alt="商品图里的红色面板和黑色外壳"><br><img src="/images/spary_carcharger/2.jpg" alt="从正面看，两个接口占的地方其实很小"></p>
+<h2 id="本来要喷的是一辆单车"><a href="#本来要喷的是一辆单车" class="headerlink" title="本来要喷的是一辆单车"></a>本来要喷的是一辆单车</h2><p>上个月揽了个活儿，朋友有辆老变速单车，舍不得丢，打算翻新一下。车拆到一半，得等周末才能接着弄。喷漆这门手艺总得先找点什么练练，刚好，它每天都在我眼皮底下。</p>
+<p>面板拿下来，才发现要改颜色的地方比一枚硬币大不了多少。整个充电器，费事的就是最上面这么薄薄一片。</p>
+<p><img src="/images/spary_carcharger/3.jpg" alt="喷黑后的面板正面，两个开口之间留着指示灯的小孔"><br><img src="/images/spary_carcharger/4.jpg" alt="翻到背面，看得到固定面板的卡扣"><br><img src="/images/spary_carcharger/5.jpg" alt="面板装回充电器"></p>
+<h2 id="两遍漆，中间全是等"><a href="#两遍漆，中间全是等" class="headerlink" title="两遍漆，中间全是等"></a>两遍漆，中间全是等</h2><p>原来的塑料表面有层亮亮的保护漆。那次先用砂纸打磨，第一遍把颜色铺匀，停下来等。印象里等了十五到三十分钟，才接着上第二遍。这个时间是当时那罐漆的记录，换一种漆还得看罐子上的说明。</p>
+<p>一块这么小的东西，最难的居然是忍住别去碰。总想拿起来转一圈，看看边上还有没有漏出一点红。真留下一个指纹，可就有第三遍了。</p>
+<p><img src="/images/spary_carcharger/6.jpg" alt="拿在手里看面板和外壳交界的一圈"><br><img src="/images/spary_carcharger/7.jpg" alt="侧面还能看见原来的 Vinsic 字样"></p>
+<h2 id="最后要看远一点"><a href="#最后要看远一点" class="headerlink" title="最后要看远一点"></a>最后要看远一点</h2><p>单独放在桌上看，改完也就是一个平平无奇的黑色插头。拍到第八张，放回车里，才知道前面那点功夫有没有白费。</p>
+<p><img src="/images/spary_carcharger/8.jpg" alt="装车近景，插座底部还露着一圈很细的红色"><br><img src="/images/spary_carcharger/9.jpg" alt="退远一点，充电器和旁边的黑色内饰"></p>
+<p>最后这张把手也拍进去了，正好有个大小对照。往回看第一张，再看这张，一眼找不到充电器在哪儿了。很好，要的就是这个效果。</p>
+<p>至于那辆单车，这回还没轮到它。</p>
 ]]></content>
       <categories>
         <category>汽车</category>
@@ -120,34 +175,14 @@
       </tags>
   </entry>
   <entry>
-    <title>Audi B6 A4 故障码扫描记录：待维修</title>
-    <url>/2016/11/16/Audi-B6-A4-Fault-Code-%E6%95%85%E9%9A%9C%E4%BB%A3%E7%A0%81%E5%BE%85%E7%BB%B4%E4%BF%AE/</url>
-    <content><![CDATA[<p>用 VAS-5053 对车子（底盘 8E，Audi A4 B6&#x2F;B7）做了一次全模块扫描，一共扫了 20 个控制单元，记一下真正有问题的几个，留着以后修的时候对照。</p>
-<span id="more"></span>
-
-<p>扫描结果里绝大部分模块（发动机、变速箱、暖风空调、安全气囊、组合仪表等）都是”未找到故障码”，正常。真正有故障的只有这三处：</p>
-<ul>
-<li><strong>地址 03（ABS制动）</strong>：00526 制动灯开关故障，间歇性开路。</li>
-<li><strong>地址 0F（数码音响）</strong>：02635 调谐器启动&#x2F;激活异常。</li>
-<li><strong>地址 46（中央便利系统）</strong>：左右后车门（01561 &#x2F; 01562）都报”不能解锁 - 间歇”，大概率是车门锁执行器或者线路接触的问题。</li>
-<li><strong>地址 56（收音机）</strong>：00858 收音机中频输出与天线放大器之间的连接，报了对地短路和开路两种间歇故障，估计是天线放大器那段线束老化了。</li>
-</ul>
-<p>后视这几个故障点，两组车门锁和收音机天线放大器的线路问题看起来是同一类”老车线束接触不良”的毛病，下次一起修可能更划算。</p>
-]]></content>
-      <categories>
-        <category>汽车</category>
-      </categories>
-      <tags>
-        <tag>Audi</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Audi B6 A4 切换温度单位</title>
+    <title>A4 空调面板上的摄氏和华氏</title>
     <url>/2016/11/02/Audi-B6-A4-%E5%88%87%E6%8D%A2%E6%B8%A9%E5%BA%A6%E5%8D%95%E4%BD%8D/</url>
-    <content><![CDATA[<p>美规车的仪表和空调面板默认显示华氏度，看惯了摄氏度的人开着会有点别扭，其实 Audi B6 A4 以及同平台的车型都藏了一个隐藏开关，不用进 4S 店也能自己切换显示单位。</p>
-<span id="more"></span>
-
-<p>方法很简单：打开空调，同时按住内循环键以及温度减少键三秒。松手之后观察显示台控制中心，就能看到已经切换为摄氏度显示方式了。如果想切回华氏度，同样的操作再做一遍就行，两种单位来回切换没有次数限制。</p>
+    <content><![CDATA[<p>习惯了摄氏度，坐进美规 A4，空调上一个大大的 68。明知道是华氏度，脑子里还是得停一下，算算它到底有多热。</p>
+<p>68°F 正好是 20°C。记住这一对数字，切换完很容易看出面板刚才改了什么。</p>
+<h2 id="内循环键旁边的加减号"><a href="#内循环键旁边的加减号" class="headerlink" title="内循环键旁边的加减号"></a>内循环键旁边的加减号</h2><p>2016 年的笔记写的是按住内循环和降温键三秒。整理旧文时重新查了 <a href="https://mr-fix.info/audi-a4-b6-b7-temperature-units-change-climatronic/">B6、B7 的 Climatronic 面板说明</a>，那里配的却是驾驶席的<strong>升温键</strong>。旧文没有留下当时的面板照片，两个方向不能混着写。</p>
+<p>按这份图解，停车后接通点火开关，打开空调，同时按住内循环和驾驶席温度加号键，观察温度旁边的单位。面板不同，先核对随车说明书。</p>
+<h2 id="从-68-回到-20"><a href="#从-68-回到-20" class="headerlink" title="从 68 回到 20"></a>从 68 回到 20</h2><p>切完以后，先看数字旁边那个小小的 °C 或 °F，再看仪表里的车外温度。要是只从 68 变成了 69，单位没变，刚才调高的就是设定温度。把它调回去就好。</p>
+<p>原本只想记一个快捷键，结果整篇里最有用的，可能还是开头那两个数。</p>
 ]]></content>
       <categories>
         <category>汽车</category>
@@ -157,18 +192,15 @@
       </tags>
   </entry>
   <entry>
-    <title>Audi B6 A4 彩色中控屏幕</title>
+    <title>给老 A4 换一块彩色仪表屏？</title>
     <url>/2016/10/29/Audi-B6-A4-%E5%BD%A9%E8%89%B2%E4%B8%AD%E6%8E%A7%E5%B1%8F%E5%B9%95/</url>
-    <content><![CDATA[<p>在YouTube上看到了一个战斗民族的开发者，给老款的B6 A4 添加了一个彩色的新款中控屏幕，还加了很多自检功能，做得相当专业，十分想要这个套装。可惜在eBay上翻了一圈都没找到卖家，看起来得去战斗民族的老窝里面寻找一下了。</p>
-<span id="more"></span>
-
-<div class="video-container"><iframe allowfullscreen="" frameborder="0" src="//www.youtube.com/embed/x4rM9b3M8FY"></iframe></div>
-
-<p><a href="https://www.youtube.com/watch?v=x4rM9b3M8FY">视频可能有点小，点我去YouTube上看</a></p>
-<p>还有它们的研发网站：</p>
-<p><a href="https://vk.com/colormfa">Color MFA Autopilot</a></p>
-<p>这个是它们的博客，我看了一下AutoPilot 这个公司，貌似给不少汽车厂提供中控屏幕方案，看来不只是个人作品那么简单。<br><a href="https://www.drive2.ru/o/MultiMFA">Color MFA Blog</a></p>
-<p>暂时先搜集到这些资料，等真的淘到货了再更新装车体验。</p>
+    <content><![CDATA[<p>在 YouTube 看见一辆老款 B6 A4，仪表中间那块小屏幕变成了彩色，还多了几页自检信息。第一反应很简单，我也想要一个。打开 eBay 翻了一圈，没找到。</p>
+<h2 id="先看方向盘后面"><a href="#先看方向盘后面" class="headerlink" title="先看方向盘后面"></a>先看方向盘后面</h2><p>最初把这篇叫作“彩色中控屏幕”。真拿这几个字去搜，很容易翻出一大堆导航主机。视频里让我停下来看的那一块，在转速表和速度表之间。</p>
+<p><a href="https://www.youtube.com/watch?v=x4rM9b3M8FY">看当年收藏的 Color MFA 演示 ↗</a></p>
+<p>再看一遍，可以先不管颜色，留意一下显示顺序。刚通电时出现什么，哪些信息一直留在屏幕边上，切到下一页时又有哪些数字跟着变。这几秒钟比一张亮着屏幕的商品图讲得多。</p>
+<h2 id="留下两个找得到它的名字"><a href="#留下两个找得到它的名字" class="headerlink" title="留下两个找得到它的名字"></a>留下两个找得到它的名字</h2><p>一个是 AutoPilot 的 ColorMFA，另一个是 Drive2 上的 MultiMFA。当时是顺着这两个名字找下去的。旧主页已经不容易打开，补一份能看清仪表背面的 <a href="https://www.colormfa.ru/download/A48E_ColorMFA_Install_Guide.pdf">A4 8E 图解资料（PDF）</a>。</p>
+<p>要真有一套摆在面前，我最想先看的是背面。原车仪表的编号对不对，插头怎么接，原来的警告信息还能不能完整显示。卖家把正面拍得越漂亮，越容易忘了问这几件事。</p>
+<p>手里留下来的只有视频和这两个名字。等哪天有了自己的装车照片，再把问号拿掉。</p>
 ]]></content>
       <categories>
         <category>汽车</category>
@@ -180,52 +212,18 @@
       </tags>
   </entry>
   <entry>
-    <title>Audi B6 A4 重置保养周期 Service Light Reset</title>
-    <url>/2016/11/09/Audi-B6-A4-%E9%87%8D%E7%BD%AE%E4%BF%9D%E5%85%BB%E5%91%A8%E6%9C%9F/</url>
-    <content><![CDATA[<p>A4 开着开着就到了 100000 mile 了，车龄不小了，这种老车去 4S 店保养肯定会被坑一笔手续费。问题是每次启动保养灯都会跳出来提醒，看着心烦，于是上网查了下怎么自己清零，发现方法很简单，在这里分享一下。</p>
-<span id="more"></span>
-
-<h3 id="步骤-Steps"><a href="#步骤-Steps" class="headerlink" title="步骤 Steps"></a>步骤 Steps</h3><ol>
-<li>把钥匙插进去打开汽车但不需要点火</li>
-<li>长按维修保养按钮</li>
-<li>当屏幕出现维修信息的时候按下0.0 （清零里程）按钮</li>
-<li>如果屏幕出现—，说明重置完成。</li>
-<li>关上汽车，清零完成。</li>
-<li>新的保养周期可能需要等待几天才会出现。</li>
-</ol>
-<h3 id="English-Manual"><a href="#English-Manual" class="headerlink" title="English Manual"></a>English Manual</h3><ol>
-<li>Turn ignition on while holding wrench button.</li>
-<li>Release button when service information appears.</li>
-<li>Press 0.0 button.</li>
-<li>If — appears on your screen, reset is complete.</li>
-<li>Turn ignition off and reset done.</li>
-<li>New service cycle might take couple days to show up.</li>
-</ol>
-<p>本文章出自于Rednik Tech。转载请注明出处。</p>
-]]></content>
-      <categories>
-        <category>汽车</category>
-      </categories>
-      <tags>
-        <tag>Audi</tag>
-        <tag>A4</tag>
-        <tag>保养</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Audition 消除伴奏获取人声的办法</title>
+    <title>在 Audition 里，听一听正中间</title>
     <url>/2016/10/21/AuditionTakeVoice/</url>
-    <content><![CDATA[<p>很多时候网上根本找不到一首歌的伴奏或者清唱人声版本，与其到处找资源，不如用 Adobe Audition 自己动手把人声从完整的歌曲里分离出来——原理是利用左右声道的相位差，把居中的人声单独抠出来，虽然效果比不上专业分轨，但日常使用完全够了。</p>
-<span id="more"></span>
-
-<h3 id="步骤"><a href="#步骤" class="headerlink" title="步骤"></a>步骤</h3><ol>
-<li>使用Audition 打开你的歌曲</li>
-<li>在Effects里面找到 Stereo Imagery</li>
-<li>选择 Center Channel Extractor</li>
-<li>之后在里面的弹出的窗口第二个Tab里拉下选项，里面有你想要保留的项目，例如男声，女声，bass，还有noise。</li>
-<li>最后按Apply</li>
+    <content><![CDATA[<p>找不到清唱版，手里偏偏只有一首已经混好的立体声。打开 Adobe Audition，先别急着把整首歌扔进去处理。挑十秒钟，最好前半句只有主唱，后半句鼓和伴唱一起进来。</p>
+<h2 id="人声站在哪里"><a href="#人声站在哪里" class="headerlink" title="人声站在哪里"></a>人声站在哪里</h2><p>戴上耳机听原曲。主唱像是站在正中间，两把吉他一左一右。Audition 的 Center Channel Extractor 能根据左右声道的关系，突出听起来在中间的部分。问题在于，乐队里想站中间的可不只主唱。</p>
+<h2 id="同一段听三次"><a href="#同一段听三次" class="headerlink" title="同一段听三次"></a>同一段听三次</h2><ol>
+<li><strong>先听原曲。</strong> 留意一句歌词结尾的气声，再找一个很清楚的鼓点。把这两个小地方记住。</li>
+<li><strong>打开效果。</strong> 在 Effects 里进入 Stereo Imagery，选择 Center Channel Extractor。选择提取人声的预设，打开预览，听刚才那个鼓点还在不在。</li>
+<li><strong>来回切换。</strong> 一边调提取范围，一边旁通效果做对照。尽量把两边听起来的音量调近，别让更响的那个版本占便宜。</li>
 </ol>
-<h3 id="尾语"><a href="#尾语" class="headerlink" title="尾语"></a>尾语</h3><p>其实是自己稍微记录一下Audition的一些常用功能。希望对大家有用。</p>
+<h2 id="留一点伴奏也可以"><a href="#留一点伴奏也可以" class="headerlink" title="留一点伴奏也可以"></a>留一点伴奏也可以</h2><p>如果鼓声小下去了，歌词最后那个“丝”也没了，或者人声开始像隔着水说话，往回收一点。拿来听咬字，留一点贝斯也许没什么关系。要放进另一首曲子里，残留的鼓点可就会跟新节奏打架。</p>
+<p>满意后再把效果用到副本上，原曲留着。下次换一首歌，先找那十秒钟，往往比记住上一首歌的参数快。</p>
+<p><a href="https://helpx.adobe.com/audition/desktop/effects-reference/stereo-imagery-effects.html">Adobe 关于立体声声像效果的说明</a></p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -237,26 +235,18 @@
       </tags>
   </entry>
   <entry>
-    <title>BiliBili live Danmu on Mac (OS X)</title>
+    <title>Bilibili Danmu in a Mac Terminal</title>
     <url>/2016/06/09/BiliBili-live-Danmu-on-Mac-OS-X/</url>
-    <content><![CDATA[<h2 id="Start-up"><a href="#Start-up" class="headerlink" title="Start up"></a>Start up</h2><p>BiliBili live streaming has been booming lately, and plenty of people are getting into broadcast tools like OBS and CopyLiu’s Danmu client for Windows. The catch: those tools only really target Windows. Users on a Macbook or Linux box are stuck with an unfriendly, mostly Windows-first software ecosystem — so we don’t get the same Danmu experience out of the box.</p>
-<p>I’m one of those Mac users, and after a few days of digging I found a workaround. <a href="https://github.com/OctavianLee/Barrage">Octavian’s project</a> uses Python to build a command-line tool that shows the user message feed and live channel count right in your Terminal — basically a lightweight Danmu client that works anywhere Python runs.</p>
-<span id="more"></span>
+    <content><![CDATA[<p>I wanted to watch a Bilibili stream on my Mac and keep the comments somewhere I could actually read them. The video already had a window. For the comments, a few lines in Terminal would do.</p>
+<p>Back in 2016, a lot of the tools I found assumed a Windows desktop. Then I came across <a href="https://github.com/OctavianLee/Barrage">Octavian Lee’s Barrage project</a>. It was a Python program with a text menu. That menu was just about all the interface I needed.</p>
+<h2 id="A-room-number-and-two-choices"><a href="#A-room-number-and-two-choices" class="headerlink" title="A room number and two choices"></a>A room number and two choices</h2><p>The original setup notes fit on three lines. They belong to the version of the project I had at the time. Bilibili’s interfaces have changed since then, so I would check the project’s own instructions before trying a recent checkout.</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> path/to/Barrage</span><br><span class="line">python3 -m pip install -r requirements.txt</span><br><span class="line">python3 main.py</span><br></pre></td></tr></table></figure>
 
-<p>Here’s the installation tutorial:</p>
-<h3 id="Step-1"><a href="#Step-1" class="headerlink" title="Step 1"></a>Step 1</h3><p>Open your Terminal, Use the command to enter your unzip folder:  </p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> YOUR-FOLDER-LOCATION</span><br></pre></td></tr></table></figure>
-
-<h3 id="Step-2"><a href="#Step-2" class="headerlink" title="Step 2"></a>Step 2</h3><p>Then You have installed the latest Python. <a href="https://www.python.org/downloads/mac-osx">Go to the website download the Python for Mac.</a></p>
-<p><strong>Tips. I recommend download the Python 3.</strong></p>
-<h3 id="Step-3"><a href="#Step-3" class="headerlink" title="Step 3"></a>Step 3</h3><p>Use the pip command to build meet the requirement of the software.  </p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">pip install -r requirements.txt</span><br></pre></td></tr></table></figure>
-
-<h3 id="Step-4"><a href="#Step-4" class="headerlink" title="Step 4"></a>Step 4</h3><p>Run the python command line(NO GUI).  </p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">python main.py</span><br></pre></td></tr></table></figure>
-
-<h3 id="Summary"><a href="#Summary" class="headerlink" title="Summary"></a>Summary</h3><p>If you successfully run those commands above, you should see a selection menu on the screen. Type “1” to pick a room number and start receiving messages from that channel, or type “2” to log into Bilibili and send messages from your own account — though that second option hasn’t worked reliably for me, since BiliBili keeps changing their API.</p>
-<p>Once you’ve got it running, your Danmu Machine will sit in the Terminal refreshing the live channel watcher count every 5 seconds while streaming in the message feed. Nice day.</p>
+<p>Option 1 asked for a room number. Once the connection was up, comments appeared as people sent them. Every five seconds the client printed another viewer count.</p>
+<p>Option 2 tried to sign in and send comments. I had much less luck with that one. A working feed told me I could read the room. It told me very little about whether the sign-in code still worked.</p>
+<h2 id="The-quiet-room-problem"><a href="#The-quiet-room-problem" class="headerlink" title="The quiet room problem"></a>The quiet room problem</h2><p>Imagine testing the client in a room where nobody has anything to say. Ten seconds go by. The cursor sits there. Did the connection drop?</p>
+<p>This is where that slightly repetitive viewer count earns its line on the screen. Two updates have come in while you’ve been wondering. At least part of the client is still talking to the service. Try a busier room next, before spending an afternoon reinstalling Python.</p>
+<p>A terminal also gives you a small luxury that comments flying across a video don’t. Miss a joke and you can scroll back up.</p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -269,25 +259,41 @@
       </tags>
   </entry>
   <entry>
-    <title>Chromebook Pixel 2013 Developer Mode</title>
+    <title>五次数据结构作业，五种排队方法</title>
+    <url>/2016/10/24/CIS-22C-Labs/</url>
+    <content><![CDATA[<p>2016 年秋天，De Anza College，Delia 老师的 CIS 22C。最早这页把五次 Lab 的代码从头贴到了尾。想找一个函数，滚动条得小心翼翼地拖。</p>
+<p>把源文件收起来以后，倒可以换一种复习方法。拿张纸，画几个方框，先猜下一次操作做完，谁站在最前面。</p>
+<h2 id="01-把第一个城市删掉"><a href="#01-把第一个城市删掉" class="headerlink" title="01　把第一个城市删掉"></a>01　把第一个城市删掉</h2><p>CityList 里排着三个城市，A 指向 B，B 指向 C。删掉中间的 B，让 A 直接指到 C 就好。那要是删 A 呢？</p>
+<p>A 前面没有另一个城市。得改的是手里那根指向名单开头的指针。沿着这个问题再走一步，把只剩一个节点的名单也删空，看看头指针还指到哪里。</p>
+<h2 id="02-两门课同名怎么办"><a href="#02-两门课同名怎么办" class="headerlink" title="02　两门课同名怎么办"></a>02　两门课同名怎么办</h2><p>第二次把城市换成了课程，文件夹里多出 Class 和 ClassNode。一个存课程信息，另一个还得知道下一项在哪里。</p>
+<p>给自己加个小测试，同一门课开两个班，课程名相同，班号不同。按名字查应该找出几条？只退其中一个班呢？写到这里，才会认真想查找函数到底应该接收什么参数。</p>
+<h2 id="03-从两头读一个单词"><a href="#03-从两头读一个单词" class="headerlink" title="03　从两头读一个单词"></a>03　从两头读一个单词</h2><p>把 LEVEL 依次放进栈和队列。队列先交出第一个 L，栈先交出最后一个 L。接着是 E 和 E，再是 V 和 V。两个方向正好读出同一个词。</p>
+<p>光测 LEVEL 有个陷阱。假如误把两份容器都写成队列，它也会通过。再塞一个 LEVER 进去，第一轮就应该拿到 L 和 R。</p>
+<h2 id="04-名字排好序了，树长什么样"><a href="#04-名字排好序了，树长什么样" class="headerlink" title="04　名字排好序了，树长什么样"></a>04　名字排好序了，树长什么样</h2><p>这次是员工记录和二叉搜索树。先写下三个姓，Chen、Lee、Wong。让 Lee 先进树，再让另外两个人进。换张纸，照字母顺序插一次。</p>
+<p>两张纸中序遍历的结果相同，找 Wong 经过的节点数却不同。只留最后打印出来的员工名单，刚好看不出这道作业里最值得看的部分。</p>
+<h2 id="05-飞机上只剩一个座位"><a href="#05-飞机上只剩一个座位" class="headerlink" title="05　飞机上只剩一个座位"></a>05　飞机上只剩一个座位</h2><p>最后一次用堆实现优先队列，处理机票超售。好不容易空出一个座位，堆顶的旅客先走，末尾那个人暂时补上来，再一层一层调整。</p>
+<p>如果两个人优先级一样呢？希望先来的人先上，就得把到达顺序也纳入比较。只写一个优先级数字，不能指望堆替你记得谁先来的。</p>
+<p>从第一份作业看到最后，纸上都是那几个方框。变化最大的是每次伸手去拿一个元素之前，得先说清楚自己口中的“第一个”究竟是谁。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>C++</tag>
+        <tag>数据结构</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Developer Mode on the 2013 Chromebook Pixel</title>
     <url>/2016/12/04/Chromebook-Pixel-2013-Developer-Mode/</url>
-    <content><![CDATA[<h2 id="Why-should-I-write-this"><a href="#Why-should-I-write-this" class="headerlink" title="Why should I write this?"></a>Why should I write this?</h2><p>More and more people get stuck trying to gain superuser access to make changes on their computer.<br>Those functions are disabled by the OEM by default — we need root access to unlock full functionality.</p>
-<span id="more"></span>
-
-<h2 id="How-to-enable-Developer-Mode"><a href="#How-to-enable-Developer-Mode" class="headerlink" title="How to enable Developer Mode"></a>How to enable Developer Mode</h2><ol>
-<li>Power off the Chromebook.</li>
-<li>Hold <code>Esc</code> + <code>Refresh</code>（F3）, then press the power button — this boots into the recovery screen.</li>
-<li>Press <code>Ctrl</code> + <code>D</code>, then confirm when it asks to turn off OS verification.</li>
-<li>The device will wipe local data and re-provision itself. This takes a few minutes, don’t interrupt it.</li>
-<li>From now on, every boot shows an “OS verification is off” warning screen — press <code>Ctrl</code> + <code>D</code> (or just wait ~30s) to continue booting.</li>
-</ol>
-<p>Once you’re in Developer Mode, <code>Ctrl</code> + <code>Alt</code> + <code>T</code> opens Crosh, and typing <code>shell</code> drops you into a real Linux shell with root access via <code>sudo</code>. That’s the gate you need before doing anything below.</p>
-<h2 id="Resources-worth-checking-out"><a href="#Resources-worth-checking-out" class="headerlink" title="Resources worth checking out"></a>Resources worth checking out</h2><p>With root access unlocked, here’s what people are actually doing with it:</p>
-<ul>
-<li><a href="http://www.techulator.com/resources/13041-How-to-configure-3G-in-Chromebook-using-SIM-cards.aspx">Configuring 3G in Chromebook using SIM cards</a></li>
-<li><a href="https://productforums.google.com/forum/#!topic/chromebook-central/oCDcUz0XUx0">Chromebook 4G discussion thread</a></li>
-<li><a href="https://www.linux.com/learn/how-easily-install-ubuntu-chromebook-crouton%20">Crouton</a> — runs a full Ubuntu chroot alongside ChromeOS, probably the most useful one of the three.</li>
-</ul>
+    <content><![CDATA[<p>The first time you reach the recovery screen on the original Chromebook Pixel, the shortcut you’re looking for is missing. There’s no little line at the bottom telling you to press Ctrl + D. You have to know it’s there.</p>
+<p>The second time you use the very same shortcut, it does something different.</p>
+<h2 id="Before-touching-the-keyboard"><a href="#Before-touching-the-keyboard" class="headerlink" title="Before touching the keyboard"></a>Before touching the keyboard</h2><p>These notes belong to the 2013 Pixel, on a personal machine. Switching modes clears local user data and changes the protection provided by verified boot. Save anything you need elsewhere and check that the backup opens. If all you need is a browser extension or a web developer console, leave the machine in its normal mode.</p>
+<h2 id="The-first-Ctrl-D"><a href="#The-first-Ctrl-D" class="headerlink" title="The first Ctrl + D"></a>The first Ctrl + D</h2><p>Starting with the Pixel off, hold Esc and Refresh and press Power to reach Recovery. On this model Ctrl + D asks to switch to Developer Mode. Read the confirmation carefully. This is the point where the machine will clear local data if you proceed.</p>
+<p>After confirmation the Pixel takes some time to prepare itself. Leave it plugged in and let it finish. The warning on the next startup is easy to mistake for another trip back into Recovery.</p>
+<h2 id="The-next-Ctrl-D"><a href="#The-next-Ctrl-D" class="headerlink" title="The next Ctrl + D"></a>The next Ctrl + D</h2><p>Now the screen says OS verification is off. Ctrl + D continues the boot in the mode you already selected. On this Pixel, waiting about thirty seconds also lets it continue.</p>
+<p>Once signed in, Ctrl + Alt + T opens Crosh. The extra step I cared about was being able to type <code>shell</code> and get to a command prompt where I could work with the hardware. One particularly small example sits on the other side of the lid, <a href="/2017/01/06/Chromebook-Pixel-2013-Lightbar-Switch/">the lightbar</a>.</p>
+<p>I’d keep <a href="https://chromium.googlesource.com/playground/chromium-org-site/%2B/master/chromium-os/developer-information-for-chrome-os-devices/chromebook-pixel/index.md">the Chromium team’s notes for this exact Pixel</a> open on a second device. A bookmark on the computer you’re about to reset is a remarkably inconvenient reference.</p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -299,50 +305,17 @@
       </tags>
   </entry>
   <entry>
-    <title>Chromebook Pixel 2013 Lightbar Switch</title>
-    <url>/2017/01/06/Chromebook-Pixel-2013-Lightbar-Switch/</url>
-    <content><![CDATA[<p>Chromebook Pixel 2013 顶盖上有一条灯带（lightbar），开机、充电、干活的时候都会一闪一闪，设计感是有了，但晚上在暗处用电脑的时候真的挺刺眼。找了一下发现这条灯带其实是可以手动开关的，记录一下方法。</p>
-<span id="more"></span>
-
-<p>进入开发者模式之后，在 crosh（<code>Ctrl+Alt+T</code> 打开 Crosh，输入 <code>shell</code> 进入 Linux shell）里可以直接用 <code>ectool</code> 控制灯带：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">sudo ectool lightbar off   # 关闭灯带</span><br><span class="line">sudo ectool lightbar on    # 恢复默认显示</span><br></pre></td></tr></table></figure>
-
-<p>如果只是想在开会、看电影这种场合临时关一下，用这条命令比每次都进系统设置里翻半天方便多了。缺点是重启之后会恢复默认状态，想要开机自动关闭的话，得把这条命令写进启动脚本里。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>Pixel</tag>
-        <tag>ChromenOS</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>HP Veer + Project Fi?枯木逢春?</title>
-    <url>/2016/11/08/HP-Veer-Project-Fi-%E6%9E%AF%E6%9C%A8%E9%80%A2%E6%98%A5/</url>
-    <content><![CDATA[<p>HP Veer 是 2011 年 HP 收购 Palm 之后推出的一款迷你 webOS 手机，比巴掌大不了多少，算是 webOS 生态临死前最后的几款机器之一。HP 当年砍掉 Palm 部门之后，webOS 这条线基本就宣告死亡了，Veer 也跟着变成一台没有系统更新、没有像样App Store 的孤儿机。</p>
-<span id="more"></span>
-
-<p>前阵子论坛里有人提了个脑洞：Google 的 Project Fi（现在叫 Google Fi）主打的是一张能在多个运营商网络间自动切换的 SIM 卡，而且对设备的要求相对宽松，只要支持基本的 LTE 制式，插上就能用数据。于是有人开始幻想，是不是可以把这张卡塞进 HP Veer 这种老古董里，让它蹭上现代网络，”枯木逢春”续一秒命。</p>
-<p>并没有这样的事情。<br>该凉的东西迟早要凉——Project Fi 能给的只是一张卡和一张网，给不回 webOS 已经停更好几年的系统和生态。硬件插上卡是能用，但那也就是一台能上网的老古董，仅此而已。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>webOS</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>De Anza Voyager 系统：几个常用 Unix 命令</title>
+    <title>在 Voyager 上给隔壁同学写信</title>
     <url>/2016/11/16/DeAnza-Voyager-e-Mail-System/</url>
-    <content><![CDATA[<p>学校的 Voyager 是一台跑 Unix 的教学服务器，课程作业里练了一遍终端邮件、远程登录和文件传输相关的命令，整理几个用得上的记一下。</p>
-<span id="more"></span>
+    <content><![CDATA[<p>翻到 De Anza 的 Unix 课堂记录，最有意思的几行是两个人在终端里互相问，你看得到吗？还在吗？前面刚敲过什么命令，倒得往上翻好几屏才找得到。</p>
+<h2 id="现在说，还是等他下次登录"><a href="#现在说，还是等他下次登录" class="headerlink" title="现在说，还是等他下次登录"></a>现在说，还是等他下次登录</h2><p>在当年的 Voyager 上，先用 <code>mesg y</code> 允许接收终端消息。对方也在线，就可以试 <code>write 用户名</code>。字会直接出现在对方的终端里。那次练习还碰上同一个人登了好几次，系统得先选一个终端来送信。</p>
+<p>想一来一回地聊，换成 <code>talk 用户名</code>。对方暂时不在，用 <code>mail 用户名</code> 写好主题和正文，留到下次登录再读。在图形界面上大概是三个窗口，当时就是三个动词。</p>
+<h2 id="文件到底传到哪儿了"><a href="#文件到底传到哪儿了" class="headerlink" title="文件到底传到哪儿了"></a>文件到底传到哪儿了</h2><p>登录远端用 SSH，搬文件用 SFTP。进了 SFTP，最值得先敲的两行往往是这两行。</p>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">sftp&gt; lpwd</span><br><span class="line">sftp&gt; pwd</span><br></pre></td></tr></table></figure>
 
-<p><strong>站内通讯</strong>：<code>mesg y</code> 打开消息接收权限后，<code>talk 用户名</code> 可以和同一台服务器上的其他人实时对话，<code>write 用户名</code> 则是单向发一条消息过去。</p>
-<p><strong>站内邮件</strong>：<code>mail 用户名</code> 发邮件，命令行里可以直接写标题和正文；收到的邮件默认存在 <code>/var/spool/mail/用户名</code> 里，用 <code>more</code> 直接看，或者用 <code>mail</code> 命令进收件箱逐条处理。</p>
-<p><strong>远程登录与文件操作</strong>：<code>ssh 用户名@voyager.deanza.edu</code> 远程登录之后，操作和本地终端没有区别，<code>logout</code> 退出连接。<code>sftp 用户名@voyager.deanza.edu</code> 用来传文件，进去之后 <code>put</code> 上传、<code>get</code> 下载、<code>rm</code> 删除远端文件，<code>quit</code> 退出。</p>
-<p>值得记一下的一点是：SSH&#x2F;SFTP 都是安全传输通道，一旦断开连接，未保存的内容不会自动留下来——这也是为什么用 <code>vi</code> 现建的文件如果没有正常保存退出，重新连上去看就找不到了。</p>
+<p>多一个 l，问的是 local，也就是手边这台机器。没有 l，问的是远端。把两个目录记下来，再看 <code>put</code> 和 <code>get</code>，方向就清楚了。</p>
+<h2 id="再读一次作业最后两行"><a href="#再读一次作业最后两行" class="headerlink" title="再读一次作业最后两行"></a>再读一次作业最后两行</h2><p>当年的记录里，退出 SFTP，回到命令行，接着找 RemoteFile 和它的副本。两次都只得到一句 No such file or directory。再往上读，其中一个文件刚刚在远端删掉。</p>
+<p>这里很容易把“这个目录里没有”写成“断线以后文件不保存”。只凭最后两行，副本究竟落在哪儿还说不准。重做一次的话，我会在两边各敲一次目录列表，把文件名和路径一起抄下来。比记满一页命令有用。</p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -352,90 +325,112 @@
       </tags>
   </entry>
   <entry>
-    <title>Hexo With Cyberduck Blog Post</title>
+    <title>十万英里，A4 的保养提醒</title>
+    <url>/2016/11/09/Audi-B6-A4-%E9%87%8D%E7%BD%AE%E4%BF%9D%E5%85%BB%E5%91%A8%E6%9C%9F/</url>
+    <content><![CDATA[<p>A4 开着开着，里程表到了 100,000 miles。平常多跑一英里，看不出有什么大动静，这回倒好，变了六个数字。每次打开点火开关，仪表还要再提醒一遍，SERVICE。</p>
+<h2 id="先记里程，再按按钮"><a href="#先记里程，再按按钮" class="headerlink" title="先记里程，再按按钮"></a>先记里程，再按按钮</h2><p>保养做完，先在收据上记好日期、总里程和这一回换过的东西。仪表知道离下一次还有多远，却不会替我记住这一次到底做了哪几项。</p>
+<p>旧稿中文和英文两段把开电门的先后顺序写反了。这里按 <a href="https://www.gendan.co.uk/article_6.html">Gendan 的 2001 至 2007 年 A4 固定周期说明</a>重新整理。采用 LongLife 可变周期的车需要相应的诊断工具，先确认车型和保养设置。</p>
+<h2 id="固定周期的操作顺序"><a href="#固定周期的操作顺序" class="headerlink" title="固定周期的操作顺序"></a>固定周期的操作顺序</h2><ol>
+<li>车辆停妥，点火开关关闭，按住仪表的扳手键。</li>
+<li>保持按住，接通点火开关，不启动发动机。</li>
+<li>松开扳手键，等屏幕显示 SERVICE。</li>
+<li>按住 0.0 键，等保养间隔显示更新，再松开并关闭点火开关。</li>
+</ol>
+<p>当年的笔记里还记了几条横线。不同仪表显示会有差异，回头要再核对保养间隔，不能只看提醒有没有消失。制动、油压等故障警示也和这里的保养计时分开处理。</p>
+<h2 id="A-note-for-the-next-service"><a href="#A-note-for-the-next-service" class="headerlink" title="A note for the next service"></a>A note for the next service</h2><p>For a fixed interval cluster, hold the wrench button as you switch the ignition on. Release it when SERVICE appears. Hold the trip reset button until the interval updates, then release it and switch the ignition off. Keep the mileage with the service receipt.</p>
+<p>留给十万英里之后的自己，纸上那行字，比清零的动作重要。</p>
+]]></content>
+      <categories>
+        <category>汽车</category>
+      </categories>
+      <tags>
+        <tag>Audi</tag>
+        <tag>A4</tag>
+        <tag>保养</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>给 HP Veer 一张新 SIM 卡，然后呢？</title>
+    <url>/2016/11/08/HP-Veer-Project-Fi-%E6%9E%AF%E6%9C%A8%E9%80%A2%E6%98%A5/</url>
+    <content><![CDATA[<p>2016 年这篇的标题问，HP Veer 加上 Project Fi，能不能枯木逢春？正文倒是干脆得很，总共两句。</p>
+<blockquote>
+<p>并没有这样的事情。该凉的东西迟早要凉。</p>
+</blockquote>
+<p>隔这么久翻出来，连我自己都想问，究竟试到了哪一步？</p>
+<h2 id="先把手机放在桌上"><a href="#先把手机放在桌上" class="headerlink" title="先把手机放在桌上"></a>先把手机放在桌上</h2><p>Veer 小到让人忍不住想拿起来。往上一推，下面居然还有一副完整的键盘。现在要是再给它找个用途，第一件想做的事大概还是拿这副键盘回一条消息。</p>
+<p>顺着这条消息往回想，得有一个还能打开的客户端，有一套还能登录的服务，有可用的数据连接，最后才轮到那张卡。</p>
+<h2 id="给旧机器列一张考卷"><a href="#给旧机器列一张考卷" class="headerlink" title="给旧机器列一张考卷"></a>给旧机器列一张考卷</h2><p>假如重新做这个小实验，我会在纸上留三行。</p>
+<ol>
+<li>关掉 Wi-Fi，手机能否在当地网络注册？把屏幕上的运营商名字记下来。</li>
+<li>在有信号的地方，分别试通话、短信和数据。哪一项成功，就只在那一项后面打勾。</li>
+<li>打开真正想用的应用，发一条消息，让对方回一句。看看它能不能收到。</li>
+</ol>
+<p>原稿没有留下这些结果，也没有能说明卡和网络制式的照片。拿那两句话做兼容性结论，多少有点为难它们。</p>
+<h2 id="值得留着的部分"><a href="#值得留着的部分" class="headerlink" title="值得留着的部分"></a>值得留着的部分</h2><p>卡可以换，服务会变。倒是那个把屏幕往上一推、两个拇指刚好落到键盘上的动作，一点都不需要网络。把它当成一件还能拿在手里把玩的设计，已经很有意思了。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>webOS</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>以前写完一篇博客，还得打开两个窗口</title>
     <url>/2016/11/22/Hexo-With-Cyberduck-Blog-Post/</url>
-    <content><![CDATA[<p>这个网站是基于Linux的服务器，如何远程管理你的服务器是一节必修课。我的解决方案是使用Cyberduck + Putty（Windows平台）。 这两个工具几乎可以满足日常的博客维护需求。  </p>
-<span id="more"></span>
+    <content><![CDATA[<p>这篇发出去的时候，博客还住在自己的 Linux 服务器上。写完文章按下保存，读者那边可不会跟着多出一个字。中间还隔着两个窗口。</p>
+<h2 id="左边，把文件放上去"><a href="#左边，把文件放上去" class="headerlink" title="左边，把文件放上去"></a>左边，把文件放上去</h2><p>在本地生成一次 Hexo 站点，先从 public 里点开刚写的那篇。拿这篇自己做例子，它在日期目录下面，最后一层叫 Hexo-With-Cyberduck-Blog-Post，里面才是 index.html。</p>
+<p>打开 Cyberduck，用 SFTP 连上主机。第一次连接时，要用服务商控制台等可信渠道给出的<a href="https://docs.cyberduck.io/protocols/sftp/">主机指纹</a>核对弹窗。确认远端的站点根目录，再把 public <strong>里面的内容</strong>放进去。</p>
+<p>多套一层 public，最有趣的情况就来了。明明看着传输进度跑完了，刷新首页，还是昨天那一篇。</p>
+<h2 id="右边，看服务器收到了什么"><a href="#右边，看服务器收到了什么" class="headerlink" title="右边，看服务器收到了什么"></a>右边，看服务器收到了什么</h2><p>在 Windows 上用 PuTTY 建立 SSH 会话。先看自己在哪个目录，再确认文件更新时间。下面的相对路径以站点根目录为起点。</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span> -l index.html</span><br><span class="line"><span class="built_in">ls</span> -l 2016/11/22/Hexo-With-Cyberduck-Blog-Post/</span><br></pre></td></tr></table></figure>
 
-<h3 id="Cyberduck-配置"><a href="#Cyberduck-配置" class="headerlink" title="Cyberduck 配置"></a>Cyberduck 配置</h3><p>Cyberduck 主要用来管理博客的静态文件，本质上就是一个带界面的SFTP客户端。</p>
-<ol>
-<li>打开Cyberduck，点击左上角”打开连接”</li>
-<li>协议选择SFTP（SSH File Transfer Protocol）</li>
-<li>填入服务器地址、端口（默认22）、用户名</li>
-<li>如果用密钥登录，在”SSH私钥”里选择你的private key文件</li>
-<li>连接成功之后就能像本地文件夹一样拖拽上传&#x2F;下载hexo生成的public目录了</li>
-</ol>
-<h3 id="Putty-配置"><a href="#Putty-配置" class="headerlink" title="Putty 配置"></a>Putty 配置</h3><p>Putty 是用来远程登录服务器执行命令的，比如重启Nginx、看日志之类的操作。</p>
-<ol>
-<li>Host Name填服务器IP</li>
-<li>Port默认22，Connection type选SSH</li>
-<li>如果要用密钥登录，在Connection -&gt; SSH -&gt; Auth里加载你的.ppk私钥文件</li>
-<li>点Open就能连接，第一次连接会提示确认服务器指纹，选Yes就行</li>
-</ol>
-<p>这两个工具一个管文件，一个管命令行，配合起来基本能覆盖日常的博客维护需求了。</p>
+<p>如果首页更新了，点进文章却找不到，先看右边那一串目录。文章打开了，只有图不见，再把图片地址和上传的文件名逐字对照。一个大写字母就够人来回切好几次窗口。</p>
+<h2 id="两年以后"><a href="#两年以后" class="headerlink" title="两年以后"></a>两年以后</h2><p>后来<a href="/2018/08/07/%E6%96%B0%E7%9A%84%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98/">转学那年搬到 GitHub Pages</a>，日常发文章用不着这两个窗口了。倒是最后那个小检查还值得留着。把新文章的地址直接贴进一个空白窗口，从站外走一遍，看看别人到底能读到什么。</p>
 ]]></content>
       <categories>
         <category>技术</category>
       </categories>
   </entry>
   <entry>
-    <title>CIS 22C Labs</title>
-    <url>/2016/10/24/CIS-22C-Labs/</url>
-    <content><![CDATA[<p>CIS 22C 是 De Anza College 秋季学期的数据结构课，Delia 教授的班。这门课一共五个 Lab，从链表写到优先队列，记录一下每个 Lab 实现的内容，方便自己以后回顾，也给同样在上这门课的同学一个参考。</p>
-<span id="more"></span>
+    <title>把 Chromebook 顶盖上的灯关掉</title>
+    <url>/2017/01/06/Chromebook-Pixel-2013-Lightbar-Switch/</url>
+    <content><![CDATA[<p>Chromebook Pixel 上有个很有意思的细节。机器最容易让人认出来的那一部分，偏偏朝着坐在你对面的人。屏幕背后那一横，Google 的几种颜色排得整整齐齐。</p>
+<p>最早这篇只有一个题目，Lightbar Switch。给它补一个开关，最好连怎么开回来也一起写下。</p>
+<h2 id="要找的是哪一盏灯"><a href="#要找的是哪一盏灯" class="headerlink" title="要找的是哪一盏灯"></a>要找的是哪一盏灯</h2><p>这里说的是 2013 款 Pixel 顶盖上的 lightbar。屏幕背光、键盘背光各有自己的控制，调暗屏幕的时候别盯着顶盖等。</p>
+<p>下面是旧版 ChromeOS 开发环境里的记录。只适合已经在自己机器上启用开发者模式、并且带有相应 ectool 的环境。切换模式会清除本地数据，还会改变启动保护，光为关一盏灯不值得这么折腾。</p>
+<h2 id="开和关，分开试"><a href="#开和关，分开试" class="headerlink" title="开和关，分开试"></a>开和关，分开试</h2><p>在那套环境里，Ctrl + Alt + T 打开 Crosh，进入 <code>shell</code> 后，先查看本机工具支持的命令。确认有 lightbar 这一项，再看这两行。</p>
+<p>关掉灯带用这一行。</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> ectool lightbar off</span><br></pre></td></tr></table></figure>
 
-<h2 id="Lab-1：链表（Linked-List）"><a href="#Lab-1：链表（Linked-List）" class="headerlink" title="Lab 1：链表（Linked List）"></a>Lab 1：链表（Linked List）</h2><p>用链表维护一份城市记录（City），实现读取、打印、按条件查找和删除节点，练手链表最基础的增删查操作。</p>
-<h2 id="Lab-2：类的链表管理"><a href="#Lab-2：类的链表管理" class="headerlink" title="Lab 2：类的链表管理"></a>Lab 2：类的链表管理</h2><p>在 Lab 1 的基础上，把节点换成课程班级信息（ClassNode），练习面向对象的节点设计和链表操作的封装。</p>
-<h2 id="Lab-3：栈与队列判断回文"><a href="#Lab-3：栈与队列判断回文" class="headerlink" title="Lab 3：栈与队列判断回文"></a>Lab 3：栈与队列判断回文</h2><p>用自己实现的 Stack 和 Queue 判断一个单词是不是回文——把字符依次压栈、入队，再对比出栈和出队的顺序是否一致，是这门课里最直观的一次栈&#x2F;队列应用练习。</p>
-<h2 id="Lab-4：二叉搜索树（BST）"><a href="#Lab-4：二叉搜索树（BST）" class="headerlink" title="Lab 4：二叉搜索树（BST）"></a>Lab 4：二叉搜索树（BST）</h2><p>用二叉搜索树维护员工记录（Employee），实现插入、中序遍历输出、以及基于姓名的查找，是五个 Lab 里代码量最大的一个。</p>
-<h2 id="Lab-5：优先队列"><a href="#Lab-5：优先队列" class="headerlink" title="Lab 5：优先队列"></a>Lab 5：优先队列</h2><p>用堆实现的优先队列模拟一个超售（overbooking）场景下的顾客排队逻辑，按优先级取出顾客，练习堆的插入和调整。</p>
-<hr>
-<p>完整代码当时是直接贴在这篇文章里的，现在整理博客的时候把大段代码都拿掉了，只保留了每个 Lab 的思路记录——毕竟几千行代码扔在一篇博客里，除了占地方也没什么可读性。如果有同学也在上这门课想要参考代码，可以在评论区留言。</p>
+<p>需要重新点亮时用另一行。</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> ectool lightbar on</span><br></pre></td></tr></table></figure>
+
+<p>这两条在 <a href="https://chromium.googlesource.com/chromiumos/platform/ec/%2B/refs/heads/firmware-brya-14505.534.B-main/util/ectool.cc">Chromium EC 工具的源码</a> 里分别有对应的开关命令。具体固件会不会在唤醒后接管灯带，还得看手上那台机器。</p>
+<p>有个很省事的观察办法，把电脑背面朝着一面镜子。这样敲下回车的那一刻，终于能从正面看见这台电脑最出名的那一横了。</p>
 ]]></content>
       <categories>
         <category>技术</category>
       </categories>
       <tags>
-        <tag>C++</tag>
-        <tag>数据结构</tag>
+        <tag>Pixel</tag>
+        <tag>ChromeOS</tag>
       </tags>
   </entry>
   <entry>
-    <title>Kip Irvine Developing Environment Setup</title>
-    <url>/2016/11/20/Kip-Irvine-Developing-Environment-Setup/</url>
-    <content><![CDATA[<h2 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h2><p>基于Assembly 的复杂性和死板性，配置Assembly的编程环境也充满了困难。这篇文章针对《Assembly Language For x86 Processors, 7th Edition》（by Kip Irvine）做出一系列配置环境教程，简化大家的配置方法。</p>
-<p><img src="https://images-na.ssl-images-amazon.com/images/I/51MPP7tSICL._SX381_BO1,204,203,200_.jpg" alt="Book picture"><br>这个是这本书的封面 购买地址：<a href="https://www.amazon.com/Assembly-Language-x86-Processors-7th/dp/0133769402">https://www.amazon.com/Assembly-Language-x86-Processors-7th/dp/0133769402</a>  </p>
-<span id="more"></span>
-
-<h2 id="教程视频"><a href="#教程视频" class="headerlink" title="教程视频"></a>教程视频</h2><p>这里有个很笼统的教程视频，英文好的同学可以直接观看，观看好的话基本上是没什么设置问题了。  </p>
-<div class="video-container"><iframe allowfullscreen="" frameborder="0" src="//www.youtube.com/embed/9e1ER2o83N0"></iframe></div>
-
-<h2 id="相关资料"><a href="#相关资料" class="headerlink" title="相关资料"></a>相关资料</h2><p>对于Kip Irvine 的资料不可以自己编译，所有的环境文件都需要在网站上下载下来这里是网址：</p>
-<ol>
-<li><a href="http://kipirvine.com/asm/">http://kipirvine.com/asm/</a> 这个是最主要的页面</li>
-<li><a href="http://kipirvine.com/asm/gettingStartedVS2015/index.htm">http://kipirvine.com/asm/gettingStartedVS2015/index.htm</a> 使用Visual Studio 2015 来对Assembly 进行编译的主要教程页面。</li>
-</ol>
-<h2 id="必须下载的文件"><a href="#必须下载的文件" class="headerlink" title="必须下载的文件"></a>必须下载的文件</h2><ul>
-<li>由于我们只讨论32 位的Assembly程序所以一切都以32位版本的为准！<br>Code文件的安装包（为了防止以后采用路径有误，必须安装在C:&#x2F;Irvine）：<br><a href="http://kipirvine.com/asm/examples/Irvine_7th_Edition.msi">http://kipirvine.com/asm/examples/Irvine_7th_Edition.msi</a></li>
-</ul>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>Assembly</tag>
-        <tag>Environment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>被入侵之后：一次意外的DDoS脚本</title>
+    <title>密码被改以后，服务器还在替谁工作</title>
     <url>/2016/11/26/HttpDoser-Python-%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD/</url>
-    <content><![CDATA[<p>网站在我还没做好安全措施的时候就被黑客入侵了，密码被改，还被拿这台主机当肉鸡对其他网站发起了 DDoS 攻击，说起来还挺有意思的一次经历。</p>
-<span id="more"></span>
-
-<p>黑客留下的脚本叫 HttpDoser，用法很简单：<code>python HttpDoser.py 目标网站</code>。出于好奇，我在自己另一个网站 rednik.pw 上试了一下，跑完之后网站直接打不开了——效果是真实的。</p>
-<p>脚本本身没什么复杂逻辑：伪造大量带随机参数的 HTTP 请求、配上一批伪造的 User-Agent 和 Referer，开几百个线程同时打过去，把目标服务器的连接和带宽都占满。这类脚本网上并不难找，攻击原理也没什么新意，就不贴完整代码了。</p>
-<p>事后复盘，被入侵这件事本身不道德归不道德，但根源还是在自己：用了弱口令。后来改了新密码，之后也打算换成密钥登录，从根上堵住这个漏洞。</p>
+    <content><![CDATA[<p>网站还没收拾妥当，先有人替我改了密码。更麻烦的是，这台主机还被拿去向别的网站发起了大量请求。</p>
+<p>当年写这篇时，注意力几乎全让对方留下的那个 Python 文件吸引走了。名字叫 HttpDoser。现在把脚本从页面里拿掉，反倒能看清当时漏问的一个问题。</p>
+<blockquote>
+<p>从什么时候开始，这台机器做的事已经不由我决定了？</p>
+</blockquote>
+<h2 id="旧笔记能回答的部分"><a href="#旧笔记能回答的部分" class="headerlink" title="旧笔记能回答的部分"></a>旧笔记能回答的部分</h2><p>账户密码被改，主机上出现了不属于网站的文件，机器还参与了对外的拒绝服务攻击。这些事足够说明主机已经失守。当时怀疑密码太简单，可惜没有一条完整的登录时间线，能把最初进入的方式和后来的动作接起来。</p>
+<p>从文件的名字猜得出它大概拿来做什么。至于同一段时间还有谁登录过，别处有没有留下访问权限，一个文件回答不了。</p>
+<h2 id="如果再收拾一次现场"><a href="#如果再收拾一次现场" class="headerlink" title="如果再收拾一次现场"></a>如果再收拾一次现场</h2><p>先通过服务商控制台隔离受影响的主机，阻止它继续往外发流量。记下时间、时区和告警内容，按服务商的方式保留快照及登录、网络记录，别急着把可疑文件删掉。</p>
+<p>接下来换一台可信的设备，检查管理账号，撤销异常会话，轮换这台机器能接触到的密码、密钥和令牌。恢复时用可信的干净镜像重建，核对备份，修补入口，再观察登录和出站流量。</p>
+<p>这些是重新整理时补上的处置思路，可以对照 <a href="https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf">CISA 的事件响应手册</a> 阅读。当年的笔记没有记下完整的恢复过程。</p>
+<h2 id="给博客多留一份什么"><a href="#给博客多留一份什么" class="headerlink" title="给博客多留一份什么"></a>给博客多留一份什么</h2><p>除了文章和图片，我会再留一张纸。上面写服务商的控制台从哪里进、备份存在哪里、上一次恢复测试是哪一天。机器真进不去的时候，放在那台机器上的操作说明，也会跟着一起进不去。</p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -445,66 +440,24 @@
       </tags>
   </entry>
   <entry>
-    <title>洛杉矶生活指南</title>
-    <url>/2018/08/07/LA%E7%94%9F%E6%B4%BB%E6%8C%87%E5%8D%97/</url>
-    <content><![CDATA[<h3 id="城市简介"><a href="#城市简介" class="headerlink" title="城市简介"></a>城市简介</h3><p>洛杉矶位于美国加利福尼亚州南部的都市，人口约397万，为加州第一大城，同时也是美国人口第二大都市。为全美国第二大都会区。（别名GTA5，堵车之城）美国大城市好啊，我这个农村人终于进城了。还是可喜可贺的9.25%的消费税。在美国已经活了快4个年头了，对于大城市的厌恶感还是挺强的。因为贵，消费水平高还有堵车， 这是我对这个城市不满意的地方，但是相反的，多元文化，餐饮口味丰富，还有全球资源的收集。这也是大城市必不可少的特点。</p>
-<span id="more"></span>
-
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">洛杉矶位于地中海型气候带，气候温和。</span><br><span class="line">大体上终年干燥少雨，只是在冬季降雨稍多。</span><br><span class="line">全年阳光明媚，基本上极少机会会在冰点以下，</span><br><span class="line">因此降雪的机率可说是绝无仅有。</span><br><span class="line">年降水量仅379毫米，以冬雨为主。</span><br><span class="line">洛杉矶日夜温差较大，日间比较炎热，</span><br><span class="line">就算是冬季，日间气温经常也有摄氏20度，</span><br><span class="line">夏季日间温度则常超越35度，</span><br><span class="line">甚至常因热浪袭击而造成山林失火的情况。</span><br></pre></td></tr></table></figure>
-
-<p>其实是天天火灾也不为过。</p>
-<h3 id="洛杉矶机场（LAX）"><a href="#洛杉矶机场（LAX）" class="headerlink" title="洛杉矶机场（LAX）"></a>洛杉矶机场（LAX）</h3><p>四跑道国际机场 24L&#x2F;24R 25L&#x2F;25R<br>机场平面图<br><img src="/images/LAinfo/LAX_airport_map.png" alt="机场平面图"><br><img src="/images/LAinfo/00237IL24L.jpg" alt="机场平面图"></p>
-<h3 id="住房"><a href="#住房" class="headerlink" title="住房"></a>住房</h3><p>洛杉矶租房价格因区域差异很大，市中心和西边（Santa Monica、Culver City 这一带）贵得离谱，一个单间轻轻松松 2000 刀往上；往东边或者 San Fernando Valley 那边找，同样的钱能租到大不少的公寓。找房子建议直接看小区周边治安和通勤时间，价格便宜的地方往往是因为离市区远，算上油费和过路费之后不一定真划算。</p>
-<h3 id="交通"><a href="#交通" class="headerlink" title="交通"></a>交通</h3><p>洛杉矶是典型的”车轮上的城市”，公共交通覆盖有限，地铁线路也不成体系，基本上没车寸步难行。高速公路四通八达但也堵得出名，早晚高峰 405、10 号这些主干线基本就是停车场，出门前查一下实时路况是刚需。停车费也是隐藏成本，市中心和景区不少地方停车比吃饭还贵。</p>
-<h3 id="治安"><a href="#治安" class="headerlink" title="治安"></a>治安</h3><p>治安整体因区而异，差异非常大，市中心（Downtown）某些街区和好莱坞周边晚上要留心，相对的，西边和南边一些住宅区就很安全。总的原则是提前查一下目标区域的治安记录，别贪便宜租到治安差的地方。</p>
-]]></content>
-      <categories>
-        <category>生活</category>
-      </categories>
-      <tags>
-        <tag>洛杉矶</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>ShadowSocks on Chromebook</title>
-    <url>/2017/01/13/ShadowSocks-on-Chromebook/</url>
-    <content><![CDATA[<p>本文转载自 <a href="http://www.zhyi828.com/shadowsocks-on-chromebook.html#comment-259">http://www.zhyi828.com/shadowsocks-on-chromebook.html#comment-259</a>，介绍如何在 Chromebook 上用 ShadowSocks 科学上网。前提是你已经有自己的 SS 账号，账号怎么来的这里不展开。在 CB 上用 SS 科学上网主要有以下两种方法。</p>
-<span id="more"></span>
-
-<h2 id="一、在-crouton-或-Dev-OS-中开启-SS"><a href="#一、在-crouton-或-Dev-OS-中开启-SS" class="headerlink" title="一、在 crouton 或 Dev OS 中开启 SS"></a>一、在 crouton 或 Dev OS 中开启 SS</h2><p>这种方法需要在 CB 上通过 crouton 装好 Linux，或者直接装好 Dev OS，并且已经在里面成功连接了 SS。</p>
-<ol>
-<li>回到 ChromeOS，在 Chrome 商店里找到 Proxy SwitchyOmega 并添加至 Chrome。</li>
-<li>添加成功后，Chrome 右上角会出现 SwitchyOmega 标志，进入选项，点击左边栏新建情景模式，名称自选，选择”代理服务器”模式，选择 ss for cb 解压后的文件夹。</li>
-<li>代理协议选 SOCKS5，代理服务器填本地地址 127.0.0.1，端口与 SS 的本地代理端口相同，这里以 1080 为例。</li>
-<li>保存后再次新建，选择”自动切换”模式，规则列表选之前配置好的 SS，规则列表格式选 AutoProxy，规则列表网址填 <code>https://autoproxy-gfwlist.googlecode.com/svn/trunk/gfwlist.txt</code>，然后点”立即更新情景模式”，正文中出现地址列表即为成功。</li>
-<li>需要科学上网的时候，选择刚刚这个自动切换模式即可。</li>
-</ol>
-<h2 id="二、在原生-Chrome-OS-中开启-SS"><a href="#二、在原生-Chrome-OS-中开启-SS" class="headerlink" title="二、在原生 Chrome OS 中开启 SS"></a>二、在原生 Chrome OS 中开启 SS</h2><p>安装 shadowsocks for chromebook，源码在 <a href="https://github.com/shadowsocks/shadowsocks-chromeapp">Github</a>，国内也有 zohead 编译好的版本可以直接用：<a href="http://pan.baidu.com/s/1e1i4Q">Baidu Pan</a>，下载解压即可。</p>
-<p>在扩展程序页面 <code>chrome://extensions/</code> 里勾上”开发者模式”，就能安装自己下载的第三方 app 了，点”加载正在开发的扩展程序”，选中刚刚解压的文件夹。填入服务器、端口、密码，保存后窗口不会自动关闭，把它最小化就行。之后再下载安装 SwitchyOmega，配置好切换规则，就能科学上网了。</p>
-<p>至此两种方法已经介绍完毕，感谢 Unee Wang 和 Zohead 两位大神的帮助！</p>
-<blockquote>
-<p>声明：本文仅供学术讨论之用，任何利用本文提到之方法做出的违反我国法律法规等行为，本人概不负责。</p>
-</blockquote>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>Chromebook</tag>
-        <tag>ShadowSocks</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>MacOS 里面的一个简易C++编译器</title>
+    <title>用四行命令跑起 C++</title>
     <url>/2016/10/28/MacOS-%E9%87%8C%E9%9D%A2%E7%9A%84%E4%B8%80%E4%B8%AA%E7%AE%80%E6%98%93C-%E7%BC%96%E8%AF%91%E5%99%A8/</url>
-    <content><![CDATA[<h2 id="开头"><a href="#开头" class="headerlink" title="开头"></a>开头</h2><p>其实现在大家使用习惯了GUI界面的IDE， 一旦回归到没有GUI时候就感觉到很不习惯。可是Terminal 形式的界面简洁轻量加载快是普通的IDE 不能比较的。有时候需要向大家演示小程序的时候，还是值得一试。</p>
-<h3 id="代码"><a href="#代码" class="headerlink" title="代码"></a>代码</h3><p><code>touch code.cpp</code><br>新建一个code.cpp文件</p>
-<p><code>nano code.cpp</code><br>编辑你的C++文件</p>
-<p><code>g++ -o code code.cpp</code><br>编译你的文件 并且保存名为code</p>
-<p><code>./code</code><br>运行code  </p>
-<span id="more"></span>
+    <content><![CDATA[<p>临时给人演示十来行 C++，有时候新建工程比写程序还费事。打开 Mac 的 Terminal，挑个空文件夹，一屏就能放下整个过程。</p>
+<h2 id="前两行，留个地方写字"><a href="#前两行，留个地方写字" class="headerlink" title="前两行，留个地方写字"></a>前两行，留个地方写字</h2><figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">touch</span> code.cpp</span><br><span class="line">nano code.cpp</span><br></pre></td></tr></table></figure>
 
-<h3 id="结束"><a href="#结束" class="headerlink" title="结束"></a>结束</h3><p>是不是很简单呢，如果有错误的话，在Terminal也会提醒，大家快来试一下吧。</p>
+<p>第一行准备文件，第二行把它打开。其实 nano 也能新建文件，分开写的好处是能看清，从头到尾都在编辑同一个 code.cpp。</p>
+<figure class="highlight cpp"><table><tr><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span> <span class="string">&lt;iostream&gt;</span></span></span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">main</span><span class="params">()</span> </span>&#123;</span><br><span class="line">    std::cout &lt;&lt; <span class="string">&quot;Hello, De Anza!\n&quot;</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<p>在 nano 里按 Ctrl + O，回车确认文件名，再按 Ctrl + X 退出。下面两行需要电脑已经装好 C++ 命令行编译工具。</p>
+<h2 id="后两行，编译一次，运行一次"><a href="#后两行，编译一次，运行一次" class="headerlink" title="后两行，编译一次，运行一次"></a>后两行，编译一次，运行一次</h2><figure class="highlight sh"><table><tr><td class="code"><pre><span class="line">g++ -o code code.cpp</span><br><span class="line">./code</span><br></pre></td></tr></table></figure>
+
+<p>同一行出现两次 code，容易看反。带 .cpp 的是刚才写的源文件，跟在 -o 后面的是要生成的程序。下一行开头的点和斜杠告诉终端，就在当前目录找它。</p>
+<p>正常的话，屏幕上会多出一句 <strong>Hello, De Anza!</strong></p>
+<h2 id="现在，故意丢一个分号"><a href="#现在，故意丢一个分号" class="headerlink" title="现在，故意丢一个分号"></a>现在，故意丢一个分号</h2><p>回去把 Hello 改成 Goodbye，再把输出语句最后的分号删掉，保存，重新编译。屏幕上会出现报错。这时如果接着敲 .&#x2F;code，居然还有机会看到刚才那句 Hello。</p>
+<p>前一次编译好的文件还在。源文件已经改了，新程序却没有生成。以后边写边试，可以把最后两行接起来。</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line">g++ -o code code.cpp &amp;&amp; ./code</span><br></pre></td></tr></table></figure>
+
+<p>左边成功才会跑右边。把分号补上，这次终于可以跟 De Anza 说再见了。</p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -515,42 +468,75 @@
       </tags>
   </entry>
   <entry>
-    <title>Windows 10 Chinese Display Error Fix</title>
-    <url>/2016/11/22/Windows-10-Chinese-Display-Error-Fix/</url>
-    <content><![CDATA[<h3 id="烦人的乱码"><a href="#烦人的乱码" class="headerlink" title="烦人的乱码"></a>烦人的乱码</h3><p>在Windows下显示其他国家的语言出现乱码已经不是一件新鲜的事情了。多语言支持难道就这么差劲吗？来，我们一步一步解决。</p>
-<h3 id="方法"><a href="#方法" class="headerlink" title="方法"></a>方法</h3><ul>
-<li>打开控制面板，选择“区域和语言设置”（Clock, Language, Region）</li>
-</ul>
-<p><img src="/images/WindowsLanguageSetting/1.jpg" alt="控制面板">  </p>
-<span id="more"></span>
+    <title>Chromebook 上的两种代理，差在哪一层？</title>
+    <url>/2017/01/13/ShadowSocks-on-Chromebook/</url>
+    <content><![CDATA[<p>这篇最初转载自 zhyi828 的《Shadowsocks on Chromebook》（原站已无法访问）。当年文章把两种办法并排写，读到一半很容易弄混。明明已经装了客户端，为什么浏览器里还有一套设置？</p>
+<p>重新整理时把旧的下载和规则地址收起来，保留原文里最值得画出来的两条路径。</p>
+<h2 id="一条路经过-Linux"><a href="#一条路经过-Linux" class="headerlink" title="一条路经过 Linux"></a>一条路经过 Linux</h2><p>当年有人在 Chromebook 上用 Crouton 跑 Linux，把 Shadowsocks 客户端放在那个环境里。浏览器仍然留在 ChromeOS 一侧。两边怎么接上，正是教程里反复提到本机地址和端口的原因。</p>
+<p>这里的 127.0.0.1 指向当前网络环境里的本机。读旧教程时，看到这个数字，可以先在纸上圈出到底是哪一个进程在用它。换成有独立网络环境的虚拟机或容器，照抄这个地址未必还能找到原来的服务。</p>
+<h2 id="另一条路留在-Chrome-里"><a href="#另一条路留在-Chrome-里" class="headerlink" title="另一条路留在 Chrome 里"></a>另一条路留在 Chrome 里</h2><p>原文的第二种选择是当年的 <a href="https://github.com/shadowsocks/shadowsocks-chromeapp">Shadowsocks Chrome App</a>。客户端换了地方，浏览器里选用哪种代理情景，仍然是另一件事。原文里出现的 SwitchyOmega 负责后面这一部分。</p>
+<p>一边负责提供服务，另一边决定哪些请求交给它。想明白这个分工，再回去看两段旧文，就不会把两个软件当作同一个东西装了两遍。</p>
+<h2 id="留下出处"><a href="#留下出处" class="headerlink" title="留下出处"></a>留下出处</h2><p>Chrome App 和普通扩展在当时就有区别，后来平台支持也发生了变化，可以参阅 <a href="https://developer.chrome.com/docs/apps/manifest/requirements">Chrome 的旧应用文档</a>。这页按 2017 年的背景保留，不能当作今天的安装清单。</p>
+<p>原文还特别感谢了 Unee Wang 和 Zohead。连同开头的转载出处，一起留在这里。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>Chromebook</tag>
+        <tag>ShadowSocks</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>把 Windows 装在 MacBook 外面</title>
+    <url>/2016/11/09/Windows-To-Go-on-Macbook/</url>
+    <content><![CDATA[<p>偶尔得用 Windows，最舍不得的是 MacBook 里面那点 SSD 空间。想了个很合学生口袋的办法，平常让 Windows 待在书包里的 U 盘上，要用的时候再拿出来。</p>
+<p>最早的稿子写到机器型号就断了。主角是 mid-2014 的 13 英寸 Retina MacBook Pro。把这个想法往下走，有三件事值得分开记。</p>
+<h2 id="一只盘的两种工作"><a href="#一只盘的两种工作" class="headerlink" title="一只盘的两种工作"></a>一只盘的两种工作</h2><p>安装盘负责把 Windows 送到另一块硬盘上。Windows To Go 想做的事更彻底，系统、应用和之后改过的文件都留在外接盘上。拔掉它，内置盘就不用特意给 Windows 腾出一块地方。</p>
+<p>当时列的材料是 Windows 10 企业版镜像、制作工作区的工具和 USB 3.0 盘。写入工作区会重新分区，盘里原有的文件要先另存。旧清单里写着 32 GB，容量够装下系统是一回事，留给更新和应用的余地又是另一回事。</p>
+<h2 id="看见-EFI-Boot-以后"><a href="#看见-EFI-Boot-以后" class="headerlink" title="看见 EFI Boot 以后"></a>看见 EFI Boot 以后</h2><p>那代 Intel Mac 开机按住 Option，可以看到启动盘选择界面。外接盘出现在这里，说明固件找到了一个启动入口。离日常能用，还隔着 Windows 能不能启动、键盘和触控板有没有反应、无线网卡认不认得这几关。</p>
+<p>如果要写一份测试记录，我还会单独加一项。在外接系统里存个文件，正常关机，再从同一块盘启动一次，看看文件还在不在。这个动作比拍一张桌面照片更能说明问题。</p>
+<h2 id="这份清单的保质期"><a href="#这份清单的保质期" class="headerlink" title="这份清单的保质期"></a>这份清单的保质期</h2><p><a href="https://learn.microsoft.com/windows/deployment/planning/windows-to-go-frequently-asked-questions">微软的 Windows To Go FAQ</a> 明确说明 Mac 不在支持范围内，Windows 10 从 2004 版起也移除了这个功能。原来的笔记没有保留整套硬件通过测试的结果。</p>
+<p>今天把这页留着，主要是喜欢当初那个想法。一个偶尔用到的系统，最好也只在偶尔用到的时候占地方。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>第一次把 Irvine32 链接起来</title>
+    <url>/2016/11/20/Kip-Irvine-Developing-Environment-Setup/</url>
+    <content><![CDATA[<p>刚开始学汇编，程序还没写几句，先得学会读一屏英文报错。我用的是 Kip Irvine 的 <em>Assembly Language for x86 Processors</em> 第七版，课堂环境是 Visual Studio 2015，这里只讲当时的 32 位练习。</p>
+<h2 id="把第一份能跑的工程留下"><a href="#把第一份能跑的工程留下" class="headerlink" title="把第一份能跑的工程留下"></a>把第一份能跑的工程留下</h2><p>当年教程把示例装在 <code>C:\Irvine</code>，工程里的不少路径跟着这个目录走。拿到配套文件，先打开老师给的 32 位示例工程，确认目标平台为 Win32 或 x86，原样构建一次。第一份能跑的工程，值得单独留一份。</p>
+<p>再复制一份做练习。下面这几行要放在已经配好 Irvine32 的工程里。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">INCLUDE Irvine32.inc</span><br><span class="line">.code</span><br><span class="line">main PROC</span><br><span class="line">    mov eax, 42</span><br><span class="line">    call WriteDec</span><br><span class="line">    call Crlf</span><br><span class="line">    exit</span><br><span class="line">main ENDP</span><br><span class="line">END main</span><br></pre></td></tr></table></figure>
 
-<ul>
-<li>选择国家（Region）</li>
-</ul>
-<p><img src="/images/WindowsLanguageSetting/2.png" alt="控制面板"></p>
-<ul>
-<li>在上面的选项卡选择最右边的（Administrative）</li>
-</ul>
-<p><img src="/images/WindowsLanguageSetting/3.png" alt="控制面板"></p>
-<ul>
-<li>选择“改变你的系统位置”（Change your system locate）</li>
-</ul>
-<p><img src="/images/WindowsLanguageSetting/4.png" alt="控制面板"></p>
-<ul>
-<li>选择你需要的国家语言。</li>
-</ul>
-<p><img src="/images/WindowsLanguageSetting/5.png" alt="控制面板"><br><img src="/images/WindowsLanguageSetting/6.png" alt="控制面板"></p>
-<ul>
-<li>在左下角 搜索Language(语言)，打开第一个选项，进入Windows 控制面板的语言管理界面。</li>
-</ul>
-<p><img src="/images/WindowsLanguageSetting/7.png" alt="控制面板"></p>
-<ul>
-<li>点击中间选项卡的Add Language（添加语言），之后选择你想要的语言就好了</li>
-</ul>
-<p><img src="/images/WindowsLanguageSetting/8.png" alt="控制面板"></p>
-<ul>
-<li>漫长的下载等待＋重启， 新的语言就可以正常显示了。</li>
-</ul>
+<p>让窗口里只出现一个 42。把数字改成 43，重新构建。如果输出跟着变了，就知道刚才打开的源文件和运行的程序是同一份。</p>
+<h2 id="看错误发生在哪一步"><a href="#看错误发生在哪一步" class="headerlink" title="看错误发生在哪一步"></a>看错误发生在哪一步</h2><p><strong>打不开 Irvine32.inc</strong>　汇编器连声明都还没读到。先检查文件在不在，再看包含目录是不是仍指向另一台机器上的路径。</p>
+<p><strong>找不到 Irvine32.lib</strong>　前面可能已经顺利生成了目标文件，接下来是链接器在找库。查库目录、附加依赖项和目标平台，这时反复改 mov 那一行没有用。</p>
+<h2 id="教材旁边的书签"><a href="#教材旁边的书签" class="headerlink" title="教材旁边的书签"></a>教材旁边的书签</h2><p>旧版教材的 ISBN 是 0133769402，还有一段<a href="https://www.youtube.com/watch?v=9e1ER2o83N0">当年的演示视频</a>。用不同版本的 Visual Studio 时，从 <a href="https://asmirvine.com/">Irvine 的配套资料</a>找对应的示例工程，别拿十年前的安装路径和新界面逐项对照。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>Assembly</tag>
+        <tag>Environment</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Windows 10 里，为什么只有这个软件是乱码</title>
+    <url>/2016/11/22/Windows-10-Chinese-Display-Error-Fix/</url>
+    <content><![CDATA[<p>浏览器里能读中文，复制到记事本里也能读。偏偏双击一个老软件，菜单、对话框、安装向导全变成了奇怪的符号。第一反应是去装中文语言包，点进去才发现，中文早就在列表里了。</p>
+<h2 id="先挑一句有问题的文字"><a href="#先挑一句有问题的文字" class="headerlink" title="先挑一句有问题的文字"></a>先挑一句有问题的文字</h2><p>要是只有某个老程序的菜单出了问题，可以先看非 Unicode 程序使用的系统区域设置。要是只有手里这一份文本在编辑器里读不通，先用副本试试按原编码重新打开。两种情况长得很像，动手的地方却差得很远。</p>
+<h2 id="路径一，旧程序怎样读文字"><a href="#路径一，旧程序怎样读文字" class="headerlink" title="路径一，旧程序怎样读文字"></a>路径一，旧程序怎样读文字</h2><p>这是旧版 Windows 10 的控制面板。在 Clock, Language, and Region 里打开 Region。第一页管日期和数字格式，我们要找的是后面的 Administrative。</p>
+<p><img src="/images/WindowsLanguageSetting/1.jpg" alt="从控制面板进入时钟、语言和区域"><br><img src="/images/WindowsLanguageSetting/2.png" alt="在区域设置入口打开 Region"><br><img src="/images/WindowsLanguageSetting/3.png" alt="Region 窗口默认显示格式设置"><br><img src="/images/WindowsLanguageSetting/4.png" alt="切到 Administrative，找到非 Unicode 程序的语言"></p>
+<p>记下原来的选项，再打开 Change system locale。按软件原来使用的语言选择相应区域，保存工作，按系统提示重启。这个选项会影响其他旧程序，改完记得把平时用的那几个也打开看一眼。</p>
+<p><img src="/images/WindowsLanguageSetting/5.png" alt="当前系统区域设置"><br><img src="/images/WindowsLanguageSetting/6.png" alt="从列表中选择程序所用的语言区域"></p>
+<h2 id="路径二，给自己添加一门语言"><a href="#路径二，给自己添加一门语言" class="headerlink" title="路径二，给自己添加一门语言"></a>路径二，给自己添加一门语言</h2><p>如果需要的是输入中文，或者想换界面语言，再回到 Language 页面找 Add a language。用这条路径添加语言，和给一个旧程序指定默认编码是两件事。</p>
+<p><img src="/images/WindowsLanguageSetting/7.png" alt="在控制面板中搜索 Language"><br><img src="/images/WindowsLanguageSetting/8.png" alt="语言偏好列表里的添加语言入口"></p>
+<p>最后还是打开最初那个软件，找回同一句菜单文字。它读得通，才算修到了地方。</p>
+<p><a href="https://learn.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-international-core-systemlocale">Microsoft 对 SystemLocale 的说明</a></p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -561,41 +547,17 @@
       </tags>
   </entry>
   <entry>
-    <title>Windows To Go on Macbook</title>
-    <url>/2016/11/09/Windows-To-Go-on-Macbook/</url>
-    <content><![CDATA[<h2 id="介绍"><a href="#介绍" class="headerlink" title="介绍"></a>介绍</h2><p>Macbook的用户难免会有Windows 的需求，然而又不想划分一块宝贵的SSD 空间给没什么卵用的微软。那该怎么办呢？ 下面就用我的电脑来做示范，mid-2014 的 Macbook Pro 13 Retina 配合使用U盘进行Windows To Go 搭建Windows 环境（非虚拟机）。  </p>
-<span id="more"></span>
-
-<h2 id="准备资源"><a href="#准备资源" class="headerlink" title="准备资源"></a>准备资源</h2><p>你需要准备以下这些材料，才能保证操作顺利进行：</p>
-<ul>
-<li>一个至少32GB、读写速度足够快的USB 3.0 U盘（强烈建议用USB 3.0接口，USB 2.0速度太慢，用起来会很难受）</li>
-<li>一份Windows 10 Enterprise 镜像，Windows To Go 官方只支持企业版</li>
-<li>Windows 企业版自带的Windows To Go Creator 工具，或者用Rufus这类第三方工具</li>
-<li>一台能正常从U盘启动的Macbook（Boot Camp 或者EFI引导都可以）</li>
-</ul>
-<h2 id="制作启动盘"><a href="#制作启动盘" class="headerlink" title="制作启动盘"></a>制作启动盘</h2><p>材料备齐之后，制作过程其实很简单：</p>
-<ol>
-<li>在一台 Windows 电脑上打开 Windows To Go Creator（企业版自带，路径在控制面板 -&gt; Windows To Go），或者用 Rufus 也行</li>
-<li>选择你的 U 盘和 Windows 10 Enterprise 镜像</li>
-<li>一路默认设置往下走，工具会自动分区、写入系统文件，等进度条跑完就行，U 盘越慢这一步越煎熬</li>
-</ol>
-<h2 id="在-Macbook-上启动"><a href="#在-Macbook-上启动" class="headerlink" title="在 Macbook 上启动"></a>在 Macbook 上启动</h2><p>U 盘做好之后插到 Macbook 上：</p>
-<ol>
-<li>开机的时候按住 <code>Option</code>（Alt）键，进入启动盘选择界面</li>
-<li>选择那个 U 盘（EFI Boot 或者标着 Windows 的那个选项）</li>
-<li>正常情况下会直接进入 Windows 的安装&#x2F;首次配置流程，跟着走完就能进桌面了</li>
-</ol>
-<p>Macbook 的硬件驱动（触控板、Wi-Fi、显卡这些）Windows 10 不一定全都自带，进系统之后建议用 Boot Camp 助理生成一份驱动包，装上之后触控板和 Wi-Fi 基本就都正常了。速度取决于 U 盘本身的读写速度，用 USB 3.0 的高速盘体验会比普通 U 盘好很多。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>一个湾区Berkeley新闻频道 （中文）</title>
+    <title>湾区来信，四只饼干跑得快</title>
     <url>/2016/10/17/%E4%B8%80%E4%B8%AA%E6%B9%BE%E5%8C%BABerkeley%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93/</url>
-    <content><![CDATA[<p>在写代码之余，几个Bug 一直修不好，跟Ben聊起Telegram的时候，发现他居然有个挺有趣的频道，感兴趣的朋友可以关注一下。<br>频道内容包括：湾区Berkeley中文校园新闻、抗议游行、LGBTQ话题讨论，还有各种日常，想了解美国湾区文化的话可以订阅。</p>
-<p>链接：<br><a href="https://telegram.me/bayareanichijou">四只饼干跑得快 - San Francisco Bay Area Nichijou</a></p>
+    <content><![CDATA[<p>代码里有几个 bug，一时半会儿修不好。和 Ben 聊起 Telegram，才知道他居然还有个频道。名字念一遍就记住了。</p>
+<blockquote>
+<p>四只饼干跑得快</p>
+</blockquote>
+<p>英文名长得多，叫 San Francisco Bay Area Nichijou。那时候里面有 Berkeley 的中文校园新闻，有湾区的抗议和游行，也有 LGBTQ 话题的讨论。再往下翻，又是些很日常的事。</p>
+<h2 id="从一条校园新闻往下读"><a href="#从一条校园新闻往下读" class="headerlink" title="从一条校园新闻往下读"></a>从一条校园新闻往下读</h2><p>如果只想查某场活动的时间，学校的公告大概更直接。一个人挑出来的消息，意思在于上一条和下一条怎么挨在一起。前面还在说一场游行，后面已经换回了学生的日常。放在报纸上，它们得隔开好几个版面。</p>
+<p>对刚来湾区、想找点中文读物的人，这样的排列倒很亲切。认得一个地名以后，再读到跟它有关的事，那地方就慢慢从地图上走出来了。</p>
+<p>这里留着 <a href="https://telegram.me/bayareanichijou">2016 年记下的频道地址</a>。当年的消息有当年的上下文，频道后来有没有继续更新，就留给点进去的人看了。</p>
+<p>好了，该回去看看那几个 bug 了。</p>
 ]]></content>
       <categories>
         <category>生活</category>
@@ -606,16 +568,45 @@
       </tags>
   </entry>
   <entry>
-    <title>为树莓派安装Chromeium</title>
+    <title>加州五号公路，从早到晚</title>
+    <url>/2018/08/14/interstate5/</url>
+    <content><![CDATA[<p>说起加州的公路，大家很给面子地把第一名留给了一号。海在旁边，车开得慢一点也没关系。换成五号就麻烦了。人家问你，五号有什么好看的？想了半天，好像只能回答，快。</p>
+<p>偏偏我觉得这条路还挺有魅力。要说哪里好看，得先问你几点钟走。</p>
+<h2 id="早上看得见下一座天桥"><a href="#早上看得见下一座天桥" class="headerlink" title="早上看得见下一座天桥"></a>早上看得见下一座天桥</h2><p>靠近 Bakersfield 那一带，路直，远远地就能看见横在路上的一条细线。开了一阵，细线变粗，桥墩从地里长出来，挡风玻璃暗一下，亮回来。再往前看，又一条。</p>
+<p>赶时间的车一辆接一辆从旁边过去。在这么长的一段直路上，看一辆车从后视镜里的一点，变成前面的一点，倒是比盯着导航上那个到达时间有意思。</p>
+<p>2018 年写下这些的时候，我总算能夸几句五号的路面了。以前过一段接缝，车和人得一起点头。修路那阵子嫌它慢，等到不再点头，反倒很快就忘了是哪一段修过。</p>
+<h2 id="中午，汉堡店有多远"><a href="#中午，汉堡店有多远" class="headerlink" title="中午，汉堡店有多远"></a>中午，汉堡店有多远</h2><p>太阳到头顶，柏油路把光反到眼睛里。中央山谷两边的农田一块接一块，有树的，没树的，刚才还觉得颜色有点差别，看久了又像是同一块。</p>
+<p>这时候要找一个特别容易认的地标，Kettleman City 那个 In-N-Out 的招牌就很好用。城名可以记不住，汉堡总该记得吧。</p>
+<blockquote>
+<p>沿海走，问的是下一个弯能看见什么。走五号，问的是离吃饭还有多久。</p>
+</blockquote>
+<p>把车停下来，脚踩回地面，刚才在窗外往后跑了半天的那片田，忽然一动也不动。五号最像一张照片的时候，大概是人终于下了车。</p>
+<h2 id="晚上，货车把路画了出来"><a href="#晚上，货车把路画了出来" class="headerlink" title="晚上，货车把路画了出来"></a>晚上，货车把路画了出来</h2><p>天黑以后，农田先没了。天桥也要走到跟前才看得清。白天觉得这条路直得没意思，晚上倒看得见它拐弯了。</p>
+<p>前面一辆货车的尾灯先往旁边挪了一点，过一会儿，后面那辆也挪过去。再过一阵才轮到你。白天要摊开地图才看得明白的那一点弧度，现在有车一辆一辆地演给你看。</p>
+<p>所以，五号有什么好看的？</p>
+<p>早上是桥，中午是块招牌，晚上是前面那辆车拐了个弯。写到这里，光说一个“快”字，好像有点亏待它了。</p>
+]]></content>
+      <categories>
+        <category>生活</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>树莓派上的 Chromium，旧安装单还能用吗</title>
     <url>/2016/09/21/%E4%B8%BA%E6%A0%91%E8%8E%93%E6%B4%BE%E5%AE%89%E8%A3%85Chromeium/</url>
-    <content><![CDATA[<h3 id="缘由"><a href="#缘由" class="headerlink" title="缘由"></a>缘由</h3><p>基于 Debian 的 Linux 发行版大家应该都不陌生，树莓派自带的系统就是其中之一。问题是它自带的浏览器体验实在跟不上主流网页的需求，卡顿、兼容性差是常态，所以还是得把它换成 Chromium。</p>
-<span id="more"></span>
+    <content><![CDATA[<p>当年换浏览器的理由朴素得很。树莓派已经能开网页，偏偏想看的那几个页面用起来不顺手。于是想把 Chromium 装上去。</p>
+<p>旧文里最占地方的是三行下载地址。把开头那一大截删掉，剩下的文件名排在一起，反倒容易看清当年装了什么。</p>
+<h2 id="把文件名从右往左读"><a href="#把文件名从右往左读" class="headerlink" title="把文件名从右往左读"></a>把文件名从右往左读</h2><ul>
+<li><strong>chromium-browser</strong> 是浏览器本身，旧包末尾写着 armhf。</li>
+<li><strong>chromium-browser-l10n</strong> 放本地化资源，那一份的架构标的是 all。</li>
+<li><strong>chromium-codecs-ffmpeg-extra</strong> 是配套的媒体编解码包，后面又出现了 armhf。</li>
+</ul>
+<p>三份文件中间都夹着 45.0.2454.85。把这些名字记下来就够了。那套第三方下载里的版本太老，别再拿来当日常浏览器。</p>
+<h2 id="先问树莓派自己"><a href="#先问树莓派自己" class="headerlink" title="先问树莓派自己"></a>先问树莓派自己</h2><p>在使用 APT 的 Raspberry Pi OS 上，可以先看系统版本、架构和软件源里有什么。这三行只查询信息。</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cat</span> /etc/os-release</span><br><span class="line">dpkg --print-architecture</span><br><span class="line">apt-cache search <span class="string">&#x27;^chromium&#x27;</span></span><br></pre></td></tr></table></figure>
 
-<h3 id="方法"><a href="#方法" class="headerlink" title="方法"></a>方法</h3><p>只需要把下面代码复制到 Terminal 里运行就可以了：</p>
-<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">wget https://dl.dropboxusercontent.com/u/87113035/chromium-browser-l10n_45.0.2454.85-0ubuntu0.15.04.1.1181_all.deb</span><br><span class="line"></span><br><span class="line">wget https://dl.dropboxusercontent.com/u/87113035/chromium-browser_45.0.2454.85-0ubuntu0.15.04.1.1181_armhf.deb</span><br><span class="line"></span><br><span class="line">wget https://dl.dropboxusercontent.com/u/87113035/chromium-codecs-ffmpeg-extra_45.0.2454.85-0ubuntu0.15.04.1.1181_armhf.deb</span><br><span class="line"></span><br><span class="line"><span class="built_in">sudo</span> dpkg -i chromium-codecs-ffmpeg-extra_45.0.2454.85-0ubuntu0.15.04.1.1181_armhf.deb</span><br><span class="line"></span><br><span class="line"><span class="built_in">sudo</span> dpkg -i chromium-browser-l10n_45.0.2454.85-0ubuntu0.15.04.1.1181_all.deb chromium-browser_45.0.2454.85-0ubuntu0.15.04.1.1181_armhf.deb</span><br></pre></td></tr></table></figure>
-
-<p>之后在启动菜单里面的 Internet 分类里选择 Chromium 就好了。</p>
-<h3 id="笔记"><a href="#笔记" class="headerlink" title="笔记"></a>笔记</h3><p>关于版本号，这个是算一个比较旧的版本，如果链接失效了或者无法下载，还请各位告知一下我。</p>
+<p>在结果里挑出浏览器本体的包名，再用 <code>apt-cache policy 包名</code> 查看候选版本和来源。如果发行版仓库提供的包名就是 chromium，安装命令才是 <code>sudo apt install chromium</code>。找不到候选版本，先回去核对系统版本和软件源。</p>
+<h2 id="再打开原来那个网页"><a href="#再打开原来那个网页" class="headerlink" title="再打开原来那个网页"></a>再打开原来那个网页</h2><p>浏览器能启动，只过了第一关。当初是哪一页排版挤在一起，哪段视频播不了，就回到那一页再试一次。有声没画面和整页都卡，接下来要查的地方也不一样。</p>
+<p><a href="https://www.raspberrypi.com/documentation/computers/os.html">Raspberry Pi OS 的软件包管理说明</a>比一串固定的安装包地址耐用得多。</p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -627,30 +618,40 @@
       </tags>
   </entry>
   <entry>
-    <title>加州五号高速公路驾驶手册</title>
-    <url>/2018/08/14/interstate5/</url>
-    <content><![CDATA[<p>加州最有名的公路除了风景优美的一号之外， 其实还有一条更高速快捷的五号公路。在2018 年之前，五号高速公路路况极差。由于<a href="http://rebuildingca.ca.gov/">SB－1法案</a>的实施，外加上没日没夜的墨西哥人辛苦劳动。以及消耗了我们纳税人巨额资金。这条高速公路终于得到了改善。</p>
-<p>简介：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">Interstate 5 (I-5) is the main </span><br><span class="line">Interstate Highway on the West </span><br><span class="line">Coast of the United States, </span><br><span class="line">running largely parallel to the </span><br><span class="line">Pacific coast of the continental </span><br><span class="line">U.S. from Mexico to Canada</span><br></pre></td></tr></table></figure>
+    <title>一台 MacBook，两张网卡，三段连接</title>
+    <url>/2016/09/15/%E4%BD%BF%E7%94%A8%E7%8E%B0%E6%9C%89%E6%97%A0%E7%BA%BF%E7%BD%91%E7%BB%9C%E8%BF%9B%E8%A1%8CWi-Fi%E4%BA%8C%E7%BA%A7%E4%B8%AD%E7%BB%A7%E6%96%B9%E6%A1%88/</url>
+    <content><![CDATA[<p>一次出门，MacBook 已经连上 Wi-Fi，手边还有 Android 和 iOS 设备。突然有点好奇，要是这台电脑再多一张无线网卡，一张负责接收，另一张负责把自己的网络分享出来，中间得绕多少道弯？</p>
+<p>把实验放在自己管理、允许共享的网络里。学校、航班、旅馆的网络各有接入规则，需要给其他设备上网时先用对方提供的访客或多设备方案。</p>
+<h2 id="一张在机身里，一张插在外面"><a href="#一张在机身里，一张插在外面" class="headerlink" title="一张在机身里，一张插在外面"></a>一张在机身里，一张插在外面</h2><p>当年的桌面有点绕。主机是 MacBook，里面跑着 VirtualBox，虚拟机装的是 Windows 10。内置无线网卡留给 OS X。外面插着的那张 USB 网卡，在 VirtualBox 的 Devices 菜单里交给 Windows。</p>
+<p>从手机往回走一遍，路线就清楚了。</p>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">手机</span><br><span class="line">  ↓ Wi-Fi</span><br><span class="line">USB 无线网卡 · Windows</span><br><span class="line">  ↓ 虚拟网卡</span><br><span class="line">VirtualBox · MacBook</span><br><span class="line">  ↓ 内置无线网卡</span><br><span class="line">自己的路由器</span><br></pre></td></tr></table></figure>
 
-<h2 id="早上"><a href="#早上" class="headerlink" title="早上"></a>早上</h2><p>早上的开车应该算是比较正常的操作，没有什么注意的事项。靠近Bakersfield 的地方就会有很多警察蹲在天桥底下。开车的时候路过天桥就要注意点。其余的没什么，路上的人开车算正常，急着赶路的人照样赶路，80-90 这样地开着，如果自己开的慢的话就到右边的车道慢慢开吧。</p>
-<p>就我个人来看这条公路还是十分有魅力的。</p>
-<h2 id="中午"><a href="#中午" class="headerlink" title="中午"></a>中午</h2><p>中午的路况就完全不一样了，太阳直射，柏油路面反光刺眼，中央山谷（Central Valley）这一段基本上前不着村后不着店，除了两边望不到头的农田就是偶尔路过的加油站。天气热的时候仪表盘水温都会跳得比平时高一些，建议开着开着找个服务区歇一下，顺便灌点水。路过Kettleman City 的时候有个In-N-Out，几乎是这条公路上最出名的地标了，路过的人基本都会停一下。</p>
-<h2 id="晚上"><a href="#晚上" class="headerlink" title="晚上"></a>晚上</h2><p>平时晚上都是很多货车。大车司机基本上都是靠夜里赶路，白天休息，所以天一黑车流里大车的比例明显变高，跟车的时候要留足距离，视线也容易被大车的车灯晃到看不清路。晚上开这条路其实比白天轻松，警察少了很多，车流也稀，唯一麻烦的就是容易犯困，服务区基本都是24小时营业，实在困了就进去歇一会，别硬撑。</p>
+<h2 id="每添一段，就验一段"><a href="#每添一段，就验一段" class="headerlink" title="每添一段，就验一段"></a>每添一段，就验一段</h2><p><strong>先看主机。</strong> MacBook 自己能不能访问网络？这一步没通，先不用开虚拟机。</p>
+<p><strong>再看 Windows。</strong> 这时先别共享。确认虚拟机能通过虚拟网卡访问网络，同时在设备列表里看得到另一张 USB 无线网卡。少一张，回去检查 USB 归属和驱动。</p>
+<p><strong>最后才轮到手机。</strong> 在支持热点功能的系统和适配器上，把已有连接选作来源，通过无线热点分享给自己的设备。给实验网络起个和家里路由器不同的名字，设好密码，手机上就能看出到底连了哪一个。</p>
+<h2 id="为什么要多绕一圈"><a href="#为什么要多绕一圈" class="headerlink" title="为什么要多绕一圈"></a>为什么要多绕一圈</h2><p>旧笔记用的是 Windows 当年的 Hosted Network 接口。换一台机器，驱动未必还支持那套操作。现在要做类似的共享，可以先看<a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/use-your-windows-device-as-a-mobile-hotspot">微软的移动热点说明</a>。</p>
+<p>如果只是想让另一台设备上网，这套组合多少有点兴师动众。拿来学网络倒刚好。拔掉 USB 网卡和断开 MacBook 的上游连接，手机上看到的现象有什么不同？画完上面那张图，应该能先猜出答案。</p>
 ]]></content>
       <categories>
-        <category>生活</category>
+        <category>技术</category>
       </categories>
+      <tags>
+        <tag>网络</tag>
+        <tag>无线</tag>
+        <tag>Wi-Fi</tag>
+      </tags>
   </entry>
   <entry>
-    <title>新的博客主题</title>
+    <title>转学的暑假，给博客搬了个家</title>
     <url>/2018/08/07/%E6%96%B0%E7%9A%84%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98/</url>
-    <content><![CDATA[<p>很久都没有维护这个博客了，现在的我刚从之前的社区大学毕业，正式转到了UC。</p>
-<p>现在算是从社区大学过渡到UC之间的转学假期，是我这几年感觉最轻松的一段日子了。</p>
-<p>把之前的服务器关掉了，因为以后住的地方应该也不会给我放服务器机房所以就把hexo 博客转到了Github Pages上。之前的树莓派当作SS节点使用。</p>
-<p>想尝试一下Ghost 但是很多时候Ghost 需要一台服务器，想基于Github 给我省一台服务器的钱。毕竟免费的东西很多都过期了，现在要开始节约运营成本了。于是想了想更新hexo 博客的主题也是一次不错的选择。这次博客主题是 Next。简洁高效，动画也还算炫酷，我也不需要那么多花里胡哨的东西，写写技术的白皮书就够了。  </p>
-<span id="more"></span>
-<p>程序员假期也不能忘记开发东西！</p>
+    <content><![CDATA[<p>很久没维护这个博客了。我刚从社区大学毕业，转到 UC。中考完有个暑假，高考完也有个暑假，没想到转学还可以再放一次假。这几年里，数这一次最轻松。</p>
+<p>既然要搬家，先收拾一下那台不大好搬的服务器。</p>
+<h2 id="下一间房子里放不下机房"><a href="#下一间房子里放不下机房" class="headerlink" title="下一间房子里放不下机房"></a>下一间房子里放不下机房</h2><p>说机房有点夸张，反正以后住的地方多半不会给我留这么个位置。以前写完一篇文章，还得记得服务器在什么地方、怎么连上去，出了问题又从哪里看日志。树莓派也有自己的差事，拿它一直守着几篇静态网页，想想有点浪费。</p>
+<p>我还认真想过换 Ghost。想了一圈，又要找台服务器。免费用的东西陆续到期了，趁学生身份还在，先学学怎么少花一点运营费吧。</p>
+<h2 id="搬走的是-public-里面的文件"><a href="#搬走的是-public-里面的文件" class="headerlink" title="搬走的是 public 里面的文件"></a>搬走的是 public 里面的文件</h2><p>Hexo 有个好处，写的时候是一篇篇 Markdown，生成以后就是普通网页。以前用 Cyberduck 传到自己的机器上，这回把生成的文件交给 GitHub Pages。读者点进来，拿到的还是那篇文章。</p>
+<p>比较容易忘记搬的，反而是平时不大碰的东西。比如一篇旧文里写死的图片路径，或者朋友几年前收藏的那个地址。首页能打开，只能说明第一趟搬完了。随便找一篇两年前的文章，从中间点进去，图还在，前后两篇也接得上，这才算搬完。</p>
+<h2 id="当时选了-NexT"><a href="#当时选了-NexT" class="headerlink" title="当时选了 NexT"></a>当时选了 NexT</h2><p>简洁，动画也挺好看。以前总想先把博客弄好再写东西，结果弄博客本身就够写好几篇了。从服务器到主题，这篇又没逃过。</p>
+<p>程序员假期也不能忘记开发东西！不过，下一篇还是写写洛杉矶吧。</p>
 ]]></content>
       <categories>
         <category>随笔</category>
@@ -660,24 +661,67 @@
       </tags>
   </entry>
   <entry>
-    <title>国外的中国人</title>
+    <title>住在洛杉矶，先算一星期的路</title>
+    <url>/2018/08/07/LA%E7%94%9F%E6%B4%BB%E6%8C%87%E5%8D%97/</url>
+    <content><![CDATA[<p>美国大城市好啊，我这个农村人终于进城了。</p>
+<p>在美国住了快四年，我对大城市的意见倒是一直很具体。贵，堵。偏偏要找个地方吃饭，口味各不相同的一桌人，在洛杉矶还真有机会都吃得高兴。麻烦通常出在约好以后。</p>
+<p>“你从哪儿过来？”</p>
+<h2 id="同一个地址有两个距离"><a href="#同一个地址有两个距离" class="headerlink" title="同一个地址有两个距离"></a>同一个地址有两个距离</h2><p>周末中午去看房，出门拐个弯就能上高速，心想离学校还挺近。把地图上的出发时间改成星期一早上，再看一眼 405 或者 10 号线，那套房子好像自己往后退了几英里。</p>
+<p>看房之前可以先画一张很偷懒的地图。只标三个地方，平时上课或上班的楼，愿意每周去一趟的超市，还有最常约人吃饭的那片街区。每条线旁边写的数，是一星期要走几个来回。</p>
+<table>
+<thead>
+<tr>
+<th>去哪儿</th>
+<th>一周几趟</th>
+<th>容易漏算的时间</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>上课</td>
+<td>5</td>
+<td>停车场走到教室</td>
+</tr>
+<tr>
+<td>买菜</td>
+<td>1</td>
+<td>下班以后绕路去超市</td>
+</tr>
+<tr>
+<td>吃饭</td>
+<td>1</td>
+<td>到了店门口再找车位</td>
+</tr>
+</tbody></table>
+<p>拿这张假设的课表算算。每天单程多走十五分钟，来回就是半小时，一周五天，两个半钟头。为了周六那一顿饭，星期一到星期五都得早起，有点划不来。</p>
+<h2 id="把停车位也算进房租"><a href="#把停车位也算进房租" class="headerlink" title="把停车位也算进房租"></a>把停车位也算进房租</h2><p>Santa Monica、Culver City 和往东边看的房子，光比月租很难比清楚。有没有固定车位？第二辆车停哪儿？朋友来了，街边那排小字到底让不让停？这些问题在签约以前问，比搬过去以后研究路牌要轻松。</p>
+<p>还有一件小事。白天看完房子，可以在平常回家的那个钟点，再从停车的位置走到门口。路灯、车声、要绕几个街角，照片上都看不出来。</p>
+<h2 id="机场的两张地图"><a href="#机场的两张地图" class="headerlink" title="机场的两张地图"></a>机场的两张地图</h2><p>最早写这篇生活指南的时候，写了天气，写了堵车，接着就贴了两张 LAX 的图。一张看得见整个机场，另一张细到只讲一条跑道。现在想想，挺符合我写博客写着写着就跑题的习惯。</p>
+<p><img src="/images/LAinfo/LAX_airport_map.png" alt="洛杉矶国际机场的四条跑道与中间的航站楼"><br><img src="/images/LAinfo/00237IL24L.jpg" alt="24L 跑道的进近图，旧稿存图，仅作历史资料"></p>
+<p>从空中看，24L、24R、25L、25R，两两排得整整齐齐。落回地面，要去接人，电话里最管用的一句还是“你从几号门出来？”</p>
+<p>洛杉矶太大，写一整座城的指南有点勉强。把自己会反复走的几条路先弄明白，差不多就有了第一周的生活指南。</p>
+]]></content>
+      <categories>
+        <category>生活</category>
+      </categories>
+      <tags>
+        <tag>洛杉矶</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>留学第二年，在群里借一篇 Paper</title>
     <url>/2016/10/18/%E5%9B%BD%E5%A4%96%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%BA%BA/</url>
-    <content><![CDATA[<blockquote>
-<p>声明：本篇文章只是rednik.xyz网站的吐槽，与rednik本人无任何关系。</p>
-</blockquote>
-<p>时隔已久，一转眼我就在美国留学了两年了。两年以来，见过了不少人，经历了不少事情，虽然这篇文章算不上什么肺腑之言。但是有些趣事还是值得向大家说说。</p>
-<p>首先，NovaDNG有一篇文章说的很有趣，<a href="http://www.phonekr.com/chinese-user/">《[吐槽向]中国用户长啥样》</a>，NovaDNG本身在美国留过学，见过颇多的美国的中国人。让我值得思考的是，我和他共同对这一类的中国人发出特有的厌恶之情。这源于什么？坦白来说，我们之前属于同一个博客团队，虽然在网址博客内容方面我毫无建树，但在思想层面上还是有很多共通之处。</p>
-<p>若翻墙只是思想探路，那么厌恶的东西才是逃避的共趋。  </p>
-<span id="more"></span>
-<p>我和很多中国学生相处过，但作为一个同样在学习外国文化的中国学生，以一种上帝视角观看他们的时候，总会有那么一点不舒服的感觉。中国学生十分聪明，也十分精明，他们会选择适合自己的规则去获得想要的目标，以最省力的方法完成最困难的事情——这是我很欣赏的地方。但机智和聪明用过了头，有时候就会变味了。</p>
-<p>我在微信群里见过一群人张口就要别人的 Paper；见过很多人为了一件小事当众吵起来，完全不顾周围的人；也见过不注重公共环境、思想保守固化的个人主义（这里没有贬义，只是我个人的描述）。在礼节方面，中国学生有时候确实做得没有外国人好。</p>
-<p>更有趣的是，中国人在外面并不会因为身处异乡而团结起来，相反，大家更倾向于各自为了利益博弈，获取自己最大化的有利地位。我见过留学生坑新留学生的钱，转头这些新留学生又去坑下一届新生的钱——这种情况在其他族裔里也不少见，但很少有像我们这么普遍的。</p>
-<p>自给自足的农耕社会，小农经济，导致了利益的趋向。可能时间并不是改变一个民族主流价值观的力量，相反的，而是加固和塑造的一个过程，如果说闭关锁国是自大的固化思想，那么互联网的防火墙是自我思想最好的耳塞眼罩。</p>
+    <content><![CDATA[<p>一转眼，在美国读书两年了。前些日子看了以前同一个博客团队的 NovaDNG 写的《中国用户长啥样》，看着看着，想起留学生群里很常见的一句话。</p>
 <blockquote>
-<p>最适合这个民族的其实是一群小白围着大大转，大大通过小白的夸奖获得自我满足，然后小白的吃喝拉撒都包给大大解决的模式。通过这个项目我感觉我已经彻底认识到这个民族的前面为什么会有一堵墙了。没有墙哪来的大大。所以到处都是什么附件回帖可见，等级多少用户组可见，一个论坛一个大大供小白跪舔，不需要政府造墙，网民也会自发造墙。这尼玛连做个翻墙软件都要造墙，真是令人叹为观止。这是一个造了几千年墙的保守的农耕民族，缺乏对别人的基本尊重，不愿意分享，喜欢遮遮掩掩，喜欢小圈子抱团，大概这些传统是改不掉了吧。</p>
-<p>现在维护这些项目已经越来越让我感到无趣。我还是努力工作，好好养家，早日肉翻吧。<br>clowwindy commented on Aug 18, 2015</p>
+<p>有没有人写完了？Paper 发我看看。</p>
 </blockquote>
-<p>这段吐槽出自 ShadowSocks Windows 版一个 issue 下的讨论：<a href="https://github.com/shadowsocks/shadowsocks-windows/issues/293">AppData &amp; temp &amp; 当前目录</a>，放在这里再合适不过。暂时先写到这里，想到更多再补。</p>
+<p>看见这句我总有点不舒服。偏偏要说清楚为什么，还得多写几行。</p>
+<h2 id="看哪一段"><a href="#看哪一段" class="headerlink" title="看哪一段"></a>看哪一段</h2><p>两个人在图书馆，一人打开一份草稿，指着某一段问，这里到底该不该加引用？多半聊两句就明白了。换到群里，开口就要一整份交得出去的作业，写的人倒要先费劲想一遍，这个文件发出去会怎么样。</p>
+<p>我挺欣赏大家省力的本事。哪里能少跑一趟，哪份表格填错了要重来，早来一个学期的人说一句，后面的人可以省一下午。只是有的捷径，省的是自己的力，担心的事全留给了别人。</p>
+<h2 id="新生也会变成老生"><a href="#新生也会变成老生" class="headerlink" title="新生也会变成老生"></a>新生也会变成老生</h2><p>还有件让我想不通的事。见过老生靠信息差从新生手里赚一笔，等新生摸熟了门路，下一届来问，又照样做了一遍。照理说，刚吃过亏的人，最知道缺的是哪句话。</p>
+<p>如果有人肯把那句话写到一个搜得到的地方，下一届甚至用不着先认识谁。这也是我喜欢看技术博客的原因。十年前一个人修车，顺手写下零件号，十年后另一个人隔着半个地球，点开就能看到。</p>
+<h2 id="一个论坛里的小门槛"><a href="#一个论坛里的小门槛" class="headerlink" title="一个论坛里的小门槛"></a>一个论坛里的小门槛</h2><p>当时还存了一段 <a href="https://github.com/shadowsocks/shadowsocks-windows/issues/293">clowwindy 在 GitHub 上的讨论</a>。里面提到论坛很有意思的规矩，附件要回帖才能看，回帖又要够了等级才行。明明是拿出来给人用的东西，最后大家排队在下面写“谢谢楼主”。</p>
+<p>原先给这篇取的题目很大，叫《国外的中国人》。写来写去，能说清楚的其实就是自己碰到的这几件小事。</p>
+<p>下次在群里问功课，不妨先贴自己写的那一段，再圈出卡住的那一句。这样别人打开消息，第一件事就可以是帮你想想那句话怎么改。</p>
 ]]></content>
       <categories>
         <category>生活</category>
@@ -688,15 +732,15 @@
       </tags>
   </entry>
   <entry>
-    <title>突破限制时长使用Wi-Fi</title>
+    <title>公共 Wi-Fi 到点了，为什么还显示已连接？</title>
     <url>/2016/09/20/%E7%AA%81%E7%A0%B4%E9%99%90%E5%88%B6%E6%97%B6%E9%95%BF%E4%BD%BF%E7%94%A8Wi-Fi/</url>
-    <content><![CDATA[<h3 id="缘由"><a href="#缘由" class="headerlink" title="缘由"></a>缘由</h3><p>很多公共Wi-Fi（比如学校、咖啡厅、机场）为了控制流量，会限制每个设备只能连接固定的时长，到点就把你的MAC地址拉进黑名单，除非重新登录验证或者等冷却时间过去。遇到这种情况，其实不用真的去等，换一个”新设备”糊弄一下认证系统就行了。  </p>
-<span id="more"></span>
-
-<h3 id="方法"><a href="#方法" class="headerlink" title="方法"></a>方法</h3><p>核心思路很简单：大部分限制都是靠MAC地址来识别设备的，只要在到达时长限制之前，手动修改一下网卡的MAC地址，对于认证系统来说，你就变成了一台”从没连过”的新设备，自然又能重新计时。</p>
-<p>Mac下修改MAC地址（以内建Wi-Fi网卡en0为例），打开Terminal 执行：<br><code>sudo ifconfig en0 ether 02:xx:xx:xx:xx:xx</code><br>把后面的地址换成随便一个自定义的就行。</p>
-<p>Windows下可以在设备管理器里进入网卡属性，”高级”选项卡一般会有个”Network Address”，手动填一个新的地址，禁用再重新启用一下网卡就生效了。</p>
-<h3 id="笔记"><a href="#笔记" class="headerlink" title="笔记"></a>笔记</h3><p>这个方法对大部分按MAC地址计时限流的Wi-Fi有效，但如果对方是按账号或者设备指纹来识别的，就不一定管用了。用之前建议先看看对方的服务条款，公共场合还是别太过分，够用就行。</p>
+    <content><![CDATA[<p>2016 年给这篇起了一个雄心勃勃的标题，点进来，正文只有“暂时还没有写好……”几个字。倒很像公共 Wi-Fi 用到一半的情形。右上角信号还是满的，下一页却怎么也等不来。</p>
+<p>如果把题目缩小一点，有个更有意思的问题。时间都到了，为什么电脑还说自己连着？</p>
+<h2 id="那几道弧线能告诉你什么"><a href="#那几道弧线能告诉你什么" class="headerlink" title="那几道弧线能告诉你什么"></a>那几道弧线能告诉你什么</h2><p>设备和附近的无线接入点还保持着连接，屏幕上就可能依然有 Wi-Fi 图标。往外访问网页又是另外一件事。有的网络还要先经过一个欢迎页，确认使用条款，或者用自己的账号登录。</p>
+<p>所以倒计时走完，先看欢迎页写的是什么。一次会话结束、当天额度用完、账号需要重新登录，接下来的处理各不相同。</p>
+<h2 id="把提示里的单位读完"><a href="#把提示里的单位读完" class="headerlink" title="把提示里的单位读完"></a>把提示里的单位读完</h2><p>假设页面只写“免费一小时”。是登录起连续算一小时，还是一天里累计一小时？中间合上电脑去吃顿饭，回来能不能接着用？这些小字往往比那个很大的 60 更值得看。</p>
+<p>有重新登录入口，就按页面提示续用。有明确的使用上限，可以问服务台有没有访客时段或延长选项。赶着交作业，先保存本地副本，必要时切回自己的手机热点。</p>
+<h2 id="最后一页留给谁"><a href="#最后一页留给谁" class="headerlink" title="最后一页留给谁"></a>最后一页留给谁</h2><p>要是剩下五分钟，文档还在浏览器里没交，最想知道的大概也不是信号有几格。上传有没有结束，系统有没有回执，手里有没有留一份能重新提交的文件。这三件事确认以后，再让倒计时慢慢走完。</p>
 ]]></content>
       <categories>
         <category>技术</category>
@@ -704,44 +748,7 @@
       <tags>
         <tag>Wi-Fi</tag>
         <tag>无线网络</tag>
-        <tag>破解</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>使用现有无线网络进行Wi-Fi二级中继方案</title>
-    <url>/2016/09/15/%E4%BD%BF%E7%94%A8%E7%8E%B0%E6%9C%89%E6%97%A0%E7%BA%BF%E7%BD%91%E7%BB%9C%E8%BF%9B%E8%A1%8CWi-Fi%E4%BA%8C%E7%BA%A7%E4%B8%AD%E7%BB%A7%E6%96%B9%E6%A1%88/</url>
-    <content><![CDATA[<h2 id="引语"><a href="#引语" class="headerlink" title="引语"></a>引语</h2><p>这是我的一个突发奇想，在一次旅途中，我的Macbook连接上了某个有条件才能连接的Wi-Fi，怎么样才能够使用我的Macbook（PC），让我所有的电子设备（Android ＋ iOS）都能够限制特定设备享用的Wifi呢？</p>
-<p>或许大家会感到束手无策，但是只要使用了PC平台，和一个USB的Wi-Fi 网卡，这个问题就能够迎刃而解。</p>
-<h2 id="使用的实例"><a href="#使用的实例" class="headerlink" title="使用的实例"></a>使用的实例</h2><ol>
-<li>某美国航班可以在飞机上使用Wi-Fi，而这个连接的要求是需要T-Mobile的手机用户才能够获得无线连接，使用PC作为接入设备，能够让飞机上的游客享受免费的Wi-Fi。</li>
-<li>Xfinity Wi-Fi 有免费一小时的网络连接，但是每月对MAC地址的限制，如何使用有限的电子设备，来享用全设备接入的Wi-Fi服务？</li>
-<li>某些校园网络只对学生开放网络连接，如何让拜访你学区的家人，使用学校的互联网呢？</li>
-</ol>
-<span id="more"></span>
-
-<h2 id="实战"><a href="#实战" class="headerlink" title="实战"></a>实战</h2><p>好了，问题就提到这里。现在是实际操作的时间。</p>
-<p>我现在有一台Macbook，一个无线网卡。电脑里面已经装好了Windows 10 的VirtualBox虚拟机。</p>
-<p>现在我的思路是，让Windows虚拟机连接USB 网卡，建立Windows 下的无线网络。</p>
-<p>在这里，本VirtualBox虚拟机的内建互联网已经连接上OSX的无线网络。</p>
-<ol>
-<li>在VirtualBox上边栏里面选择 Devices–&gt; USB –&gt; WLAN （选择你的USB网卡）</li>
-<li>若无需驱动就能自动识别，那是最好的情况。打开CMD 输入<br><code>netsh wlan set hostednetwork mode=allow ssid=你的路由名称 key=你的密码</code></li>
-<li>之后需要打开这个虚拟的AP<br><code>netsh wlan start hostednetwork</code></li>
-<li>然后在控制面板，找到 Network and Internet –&gt; Network Connections</li>
-<li>选择Ethernet 右键属性 选择在上面的选项卡点击 共享</li>
-<li>勾选第一个，然后选择你的虚拟AP 名称：Local Area Connection ** （可能不同）</li>
-<li>这样就设置好了Wi-Fi的转发了。</li>
-</ol>
-<p>使用你的手机或者其他电子设备检验Wi-Fi是不是已经开始运作。</p>
-<h2 id="结尾"><a href="#结尾" class="headerlink" title="结尾"></a>结尾</h2><p>这是一个简单的多网卡Wi-Fi应用实例，通过现有的无线网络进行Wi-Fi二级中继。这个只适合个人使用，希望这个教程对各位有帮助。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>Wi-Fi</tag>
-        <tag>网络</tag>
-        <tag>无线</tag>
+        <tag>公共网络</tag>
       </tags>
   </entry>
 </search>
