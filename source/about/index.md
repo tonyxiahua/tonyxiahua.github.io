@@ -1,34 +1,20 @@
 ---
-title: About
+title: 关于
+description: 从广州到加州，写下修车、写程序和在异乡生活时遇到的小事。
 date: 2016-11-01 00:00:00
 comments: false
 ---
 
-Hi, thanks for stopping by. My nickname is **Rednik Tony**. I studied CS at [De Anza College](https://www.deanza.edu), then transferred to UC for further study.
+我是 Xia Hua，也用过 Rednik Tony 这个名字。在广州长大，后来到了加州。在 De Anza College 读计算机，2018 年转到 UC。
 
-I grew up in [Guangzhou](https://en.wikipedia.org/wiki/Guangzhou), and have been living in California since. Feel free to reach out — I'm easy to talk to.
+这里有几年的课后笔记。写到一半去修车，修完车又回来给博客搬家。用中文和英文写，平常也说粤语。
 
-## Currently learning
+## 从哪里开始读
 
-**C++**, **Java**, **Python**, and [Assembly for Intel Processors](https://software.intel.com/en-us/articles/introduction-to-x64-assembly).
+想看看加州，可以从[五号公路](/2018/08/14/interstate5/)一路读到[洛杉矶](/2018/08/07/LA生活指南/)。喜欢动手的话，桌上有[一盒 Arduino 零件](/2016/07/29/Arduino-UNO-R3-上手测试/)，车里有个[红得太显眼的充电器](/2016/10/25/Audi-B6-A4-Spary-car-charger/)。
 
-## Projects I've tinkered with
+这批文章写于 2016 年到 2018 年。2026 年重读旧稿，补写了没讲完的部分，重新排了图片，也把有些已经过时的操作换成了背景说明。文章上的日期保留第一次发表的时间。
 
-- Macbook eGPU setup
-- Windows To Go on Macbook (EFI boot / eGPU + external drive boot)
-- Self-hosted Amazon AWS server (WordPress + Minecraft PE + ShadowSocks)
-- Raspberry Pi as a Hexo deploy target + VNC box
-- Nexus 5X wireless charging (Qi) hardware hack
-- OpenWrt router as a proxy
+## 别处见
 
-## Languages
-
-Chinese (native), Cantonese, English.
-
-## Contact
-
-<img src="/images/avatar.jpg" height="100" width="100">
-
-Twitter: [@rednik111](https://twitter.com/rednik111)
-
-*Found an error on this page? Let me know — thanks!*
+现在的项目放在 [GitHub](https://github.com/tonyxiahua)。如果你也折腾过同一台机器，或者发现哪一步写错了，可以在 [X 上找我](https://twitter.com/rednik111)。

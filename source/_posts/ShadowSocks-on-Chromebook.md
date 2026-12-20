@@ -1,32 +1,36 @@
 ---
-title: "ShadowSocks on Chromebook"
+title: "Chromebook 上的两种代理，差在哪一层？"
 date: 2017-01-13 20:10:57
 tags:
   - Chromebook
   - ShadowSocks
 categories:
   - 技术
+read_next: "Chromebook-Pixel-2013-Developer-Mode"
+headline: ["Chromebook 上的", "两种代理，", "差在哪一层？"]
+original_title: "ShadowSocks on Chromebook"
+description: "一篇 2017 年转载的重读笔记。Chrome 里的情景模式、Linux 里的客户端，和那个反复出现的本机地址。"
+updated: 2026-12-20 12:00:00
 ---
 
-本文转载自 <http://www.zhyi828.com/shadowsocks-on-chromebook.html#comment-259>，介绍如何在 Chromebook 上用 ShadowSocks 科学上网。前提是你已经有自己的 SS 账号，账号怎么来的这里不展开。在 CB 上用 SS 科学上网主要有以下两种方法。
-<!-- more -->
+这篇最初转载自 zhyi828 的《Shadowsocks on Chromebook》（原站已无法访问）。当年文章把两种办法并排写，读到一半很容易弄混。明明已经装了客户端，为什么浏览器里还有一套设置？
 
-## 一、在 crouton 或 Dev OS 中开启 SS
+重新整理时把旧的下载和规则地址收起来，保留原文里最值得画出来的两条路径。
 
-这种方法需要在 CB 上通过 crouton 装好 Linux，或者直接装好 Dev OS，并且已经在里面成功连接了 SS。
+## 一条路经过 Linux
 
-1. 回到 ChromeOS，在 Chrome 商店里找到 Proxy SwitchyOmega 并添加至 Chrome。
-2. 添加成功后，Chrome 右上角会出现 SwitchyOmega 标志，进入选项，点击左边栏新建情景模式，名称自选，选择"代理服务器"模式，选择 ss for cb 解压后的文件夹。
-3. 代理协议选 SOCKS5，代理服务器填本地地址 127.0.0.1，端口与 SS 的本地代理端口相同，这里以 1080 为例。
-4. 保存后再次新建，选择"自动切换"模式，规则列表选之前配置好的 SS，规则列表格式选 AutoProxy，规则列表网址填 `https://autoproxy-gfwlist.googlecode.com/svn/trunk/gfwlist.txt`，然后点"立即更新情景模式"，正文中出现地址列表即为成功。
-5. 需要科学上网的时候，选择刚刚这个自动切换模式即可。
+当年有人在 Chromebook 上用 Crouton 跑 Linux，把 Shadowsocks 客户端放在那个环境里。浏览器仍然留在 ChromeOS 一侧。两边怎么接上，正是教程里反复提到本机地址和端口的原因。
 
-## 二、在原生 Chrome OS 中开启 SS
+这里的 127.0.0.1 指向当前网络环境里的本机。读旧教程时，看到这个数字，可以先在纸上圈出到底是哪一个进程在用它。换成有独立网络环境的虚拟机或容器，照抄这个地址未必还能找到原来的服务。
 
-安装 shadowsocks for chromebook，源码在 [Github](https://github.com/shadowsocks/shadowsocks-chromeapp)，国内也有 zohead 编译好的版本可以直接用：[Baidu Pan](http://pan.baidu.com/s/1e1i4Q)，下载解压即可。
+## 另一条路留在 Chrome 里
 
-在扩展程序页面 `chrome://extensions/` 里勾上"开发者模式"，就能安装自己下载的第三方 app 了，点"加载正在开发的扩展程序"，选中刚刚解压的文件夹。填入服务器、端口、密码，保存后窗口不会自动关闭，把它最小化就行。之后再下载安装 SwitchyOmega，配置好切换规则，就能科学上网了。
+原文的第二种选择是当年的 [Shadowsocks Chrome App](https://github.com/shadowsocks/shadowsocks-chromeapp)。客户端换了地方，浏览器里选用哪种代理情景，仍然是另一件事。原文里出现的 SwitchyOmega 负责后面这一部分。
 
-至此两种方法已经介绍完毕，感谢 Unee Wang 和 Zohead 两位大神的帮助！
+一边负责提供服务，另一边决定哪些请求交给它。想明白这个分工，再回去看两段旧文，就不会把两个软件当作同一个东西装了两遍。
 
-> 声明：本文仅供学术讨论之用，任何利用本文提到之方法做出的违反我国法律法规等行为，本人概不负责。
+## 留下出处
+
+Chrome App 和普通扩展在当时就有区别，后来平台支持也发生了变化，可以参阅 [Chrome 的旧应用文档](https://developer.chrome.com/docs/apps/manifest/requirements)。这页按 2017 年的背景保留，不能当作今天的安装清单。
+
+原文还特别感谢了 Unee Wang 和 Zohead。连同开头的转载出处，一起留在这里。

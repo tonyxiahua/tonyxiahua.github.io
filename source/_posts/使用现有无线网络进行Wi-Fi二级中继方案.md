@@ -1,5 +1,5 @@
 ---
-title: "使用现有无线网络进行Wi-Fi二级中继方案"
+title: "一台 MacBook，两张网卡，三段连接"
 date: 2016-09-15 03:20:52
 tags:
   - 网络
@@ -7,44 +7,43 @@ tags:
   - Wi-Fi
 categories:
   - 技术
+read_next: "突破限制时长使用Wi-Fi"
+headline: ["一台 MacBook，", "两张网卡，", "三段连接"]
+original_title: "使用现有无线网络进行Wi-Fi二级中继方案"
+description: "旅行时想到的一道小实验。让 Windows 虚拟机接管 USB 网卡，画清手机发出的数据到底绕了多远。"
+updated: 2026-12-20 12:00:00
 ---
 
-## 引语
+一次出门，MacBook 已经连上 Wi-Fi，手边还有 Android 和 iOS 设备。突然有点好奇，要是这台电脑再多一张无线网卡，一张负责接收，另一张负责把自己的网络分享出来，中间得绕多少道弯？
 
-这是我的一个突发奇想，在一次旅途中，我的Macbook连接上了某个有条件才能连接的Wi-Fi，怎么样才能够使用我的Macbook（PC），让我所有的电子设备（Android ＋ iOS）都能够限制特定设备享用的Wifi呢？
+把实验放在自己管理、允许共享的网络里。学校、航班、旅馆的网络各有接入规则，需要给其他设备上网时先用对方提供的访客或多设备方案。
 
-或许大家会感到束手无策，但是只要使用了PC平台，和一个USB的Wi-Fi 网卡，这个问题就能够迎刃而解。
+## 一张在机身里，一张插在外面
 
-## 使用的实例
+当年的桌面有点绕。主机是 MacBook，里面跑着 VirtualBox，虚拟机装的是 Windows 10。内置无线网卡留给 OS X。外面插着的那张 USB 网卡，在 VirtualBox 的 Devices 菜单里交给 Windows。
 
-1. 某美国航班可以在飞机上使用Wi-Fi，而这个连接的要求是需要T-Mobile的手机用户才能够获得无线连接，使用PC作为接入设备，能够让飞机上的游客享受免费的Wi-Fi。
-2. Xfinity Wi-Fi 有免费一小时的网络连接，但是每月对MAC地址的限制，如何使用有限的电子设备，来享用全设备接入的Wi-Fi服务？
-3. 某些校园网络只对学生开放网络连接，如何让拜访你学区的家人，使用学校的互联网呢？
+从手机往回走一遍，路线就清楚了。
 
-<!-- more -->
+```text
+手机
+  ↓ Wi-Fi
+USB 无线网卡 · Windows
+  ↓ 虚拟网卡
+VirtualBox · MacBook
+  ↓ 内置无线网卡
+自己的路由器
+```
 
-## 实战
+## 每添一段，就验一段
 
-好了，问题就提到这里。现在是实际操作的时间。
+**先看主机。** MacBook 自己能不能访问网络？这一步没通，先不用开虚拟机。
 
-我现在有一台Macbook，一个无线网卡。电脑里面已经装好了Windows 10 的VirtualBox虚拟机。
+**再看 Windows。** 这时先别共享。确认虚拟机能通过虚拟网卡访问网络，同时在设备列表里看得到另一张 USB 无线网卡。少一张，回去检查 USB 归属和驱动。
 
-现在我的思路是，让Windows虚拟机连接USB 网卡，建立Windows 下的无线网络。
+**最后才轮到手机。** 在支持热点功能的系统和适配器上，把已有连接选作来源，通过无线热点分享给自己的设备。给实验网络起个和家里路由器不同的名字，设好密码，手机上就能看出到底连了哪一个。
 
-在这里，本VirtualBox虚拟机的内建互联网已经连接上OSX的无线网络。
+## 为什么要多绕一圈
 
-1. 在VirtualBox上边栏里面选择 Devices–> USB –> WLAN （选择你的USB网卡）
-2. 若无需驱动就能自动识别，那是最好的情况。打开CMD 输入  
-   `netsh wlan set hostednetwork mode=allow ssid=你的路由名称 key=你的密码`
-3. 之后需要打开这个虚拟的AP  
-   `netsh wlan start hostednetwork`
-4. 然后在控制面板，找到 Network and Internet –> Network Connections
-5. 选择Ethernet 右键属性 选择在上面的选项卡点击 共享
-6. 勾选第一个，然后选择你的虚拟AP 名称：Local Area Connection \*\* （可能不同）
-7. 这样就设置好了Wi-Fi的转发了。
+旧笔记用的是 Windows 当年的 Hosted Network 接口。换一台机器，驱动未必还支持那套操作。现在要做类似的共享，可以先看[微软的移动热点说明](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/use-your-windows-device-as-a-mobile-hotspot)。
 
-使用你的手机或者其他电子设备检验Wi-Fi是不是已经开始运作。
-
-## 结尾
-
-这是一个简单的多网卡Wi-Fi应用实例，通过现有的无线网络进行Wi-Fi二级中继。这个只适合个人使用，希望这个教程对各位有帮助。
+如果只是想让另一台设备上网，这套组合多少有点兴师动众。拿来学网络倒刚好。拔掉 USB 网卡和断开 MacBook 的上游连接，手机上看到的现象有什么不同？画完上面那张图，应该能先猜出答案。

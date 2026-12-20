@@ -1,5 +1,5 @@
 ---
-title: "BiliBili live Danmu on Mac (OS X)"
+title: "Bilibili Danmu in a Mac Terminal"
 date: 2016-06-09 15:23:56
 tags:
   - Bilibili
@@ -8,46 +8,35 @@ tags:
   - 科技
 categories:
   - 技术
+read_next: "AuditionTakeVoice"
+original_title: "BiliBili live Danmu on Mac (OS X)"
+description: "A live video in one window, a stream of comments in the other. A small Python client made a surprisingly good companion to a Mac in 2016."
+updated: 2026-12-20 12:00:00
+lang: "en"
 ---
 
-## Start up
+I wanted to watch a Bilibili stream on my Mac and keep the comments somewhere I could actually read them. The video already had a window. For the comments, a few lines in Terminal would do.
 
-BiliBili live streaming has been booming lately, and plenty of people are getting into broadcast tools like OBS and CopyLiu's Danmu client for Windows. The catch: those tools only really target Windows. Users on a Macbook or Linux box are stuck with an unfriendly, mostly Windows-first software ecosystem — so we don't get the same Danmu experience out of the box.
+Back in 2016, a lot of the tools I found assumed a Windows desktop. Then I came across [Octavian Lee’s Barrage project](https://github.com/OctavianLee/Barrage). It was a Python program with a text menu. That menu was just about all the interface I needed.
 
-I'm one of those Mac users, and after a few days of digging I found a workaround. [Octavian's project](https://github.com/OctavianLee/Barrage) uses Python to build a command-line tool that shows the user message feed and live channel count right in your Terminal — basically a lightweight Danmu client that works anywhere Python runs.
-<!-- more -->
+## A room number and two choices
 
-Here's the installation tutorial:
+The original setup notes fit on three lines. They belong to the version of the project I had at the time. Bilibili’s interfaces have changed since then, so I would check the project’s own instructions before trying a recent checkout.
 
-### Step 1
-
-Open your Terminal, Use the command to enter your unzip folder:  
-```bash
-cd YOUR-FOLDER-LOCATION
+```sh
+cd path/to/Barrage
+python3 -m pip install -r requirements.txt
+python3 main.py
 ```
 
-### Step 2
+Option 1 asked for a room number. Once the connection was up, comments appeared as people sent them. Every five seconds the client printed another viewer count.
 
-Then You have installed the latest Python. [Go to the website download the Python for Mac.](https://www.python.org/downloads/mac-osx)
+Option 2 tried to sign in and send comments. I had much less luck with that one. A working feed told me I could read the room. It told me very little about whether the sign-in code still worked.
 
-**Tips. I recommend download the Python 3.**
+## The quiet room problem
 
-### Step 3
+Imagine testing the client in a room where nobody has anything to say. Ten seconds go by. The cursor sits there. Did the connection drop?
 
-Use the pip command to build meet the requirement of the software.  
-```bash
-pip install -r requirements.txt
-```
+This is where that slightly repetitive viewer count earns its line on the screen. Two updates have come in while you’ve been wondering. At least part of the client is still talking to the service. Try a busier room next, before spending an afternoon reinstalling Python.
 
-### Step 4
-
-Run the python command line(NO GUI).  
-```bash
-python main.py
-```
-
-### Summary
-
-If you successfully run those commands above, you should see a selection menu on the screen. Type "1" to pick a room number and start receiving messages from that channel, or type "2" to log into Bilibili and send messages from your own account — though that second option hasn't worked reliably for me, since BiliBili keeps changing their API.
-
-Once you've got it running, your Danmu Machine will sit in the Terminal refreshing the live channel watcher count every 5 seconds while streaming in the message feed. Nice day.
+A terminal also gives you a small luxury that comments flying across a video don’t. Miss a joke and you can scroll back up.

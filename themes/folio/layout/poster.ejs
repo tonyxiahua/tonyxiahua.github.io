@@ -1,0 +1,30 @@
+<svg class="poster p<%= item.feature %>" viewBox="0 0 530 420" fill="currentColor" aria-hidden="true">
+<% if(item.feature===1){ -%>
+  <defs>
+    <path id="route" d="M443 60H183l-17 123h138c138 0 118 164-4 164H68"/>
+    <clipPath id="cut"><path d="M0 0h525v420H0z"/></clipPath>
+  </defs>
+  <g fill="none" transform="translate(49 6) skewX(-10)" clip-path="url(#cut)">
+    <use href="#route" stroke="currentColor" stroke-width="113"/>
+    <g stroke="var(--paper)">
+      <% for(let n of [78,34]){ %><use href="#route" stroke="var(--paper)" stroke-width="<%=n%>"/><use href="#route" stroke="currentColor" stroke-width="<%=n-6%>"/><% } %>
+      <use href="#route" stroke-width="2.6" stroke-dasharray="15 12"/>
+    </g>
+  </g>
+<% } else if(item.feature===2){ -%>
+    <g transform="translate(46 80) scale(.94) skewX(-7)" fill-rule="evenodd">
+      <path d="M0 254 95 0h92l75 254h-84l-11-48H95l-16 48Zm108-104h47l-19-84Z"/>
+      <path d="M263 149 390 0h95v148h35v55h-35v51h-82v-51H263zm68-1h72V65z"/>
+      <path fill="var(--paper)" d="M55 193h450v3H55zm-4-12h450v3H51z"/>
+    </g>
+<% } else if(item.feature===3){ -%>
+    <path d="M284 317a181 181 0 1 1 0-214" stroke="currentColor" stroke-width="79" fill="none" transform="translate(75 33) scale(.84)"/>
+    <path d="M236 210h116m-58-58v116m81-58h116m-58-58v116" fill="none" stroke="currentColor" stroke-width="40"/>
+<% } else { -%>
+    <g transform="translate(8 40) skewY(-7)">
+      <path d="M27 80h206v301C183 330 114 325 27 340zm226 0h206v260c-87-15-156-10-206 41Z"/>
+      <path d="M95 118v164m36-164v164m36-164v164m125-159h125m-125 38h125m-125 38h125m-125 38h125m-125 38h75" fill="none" stroke="var(--paper)" stroke-width="11"/>
+    </g>
+<% } -%>
+</svg>
+<span class="folio"><%=item.folio%></span>

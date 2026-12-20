@@ -1,0 +1,8 @@
+<% const group=page.type==='tags' ? site.tags.sort('length',-1) : page.type==='categories' ? site.categories.sort('length',-1) : null %>
+<section class="inside">
+  <div class="intro">
+    <h1><%=page.title%><% if(group){ %><sup><%=group.length%></sup><% } %></h1>
+  </div>
+  <% if(group){ %><nav class="terms"><% group.forEach(function(t){ %><a href="<%=url_for(t.path)%>"><%=t.name%><sup><%=t.length%></sup></a><% }) %></nav>
+  <% }else{ %><div class="body"><%-page.content%></div><% } %>
+</section>

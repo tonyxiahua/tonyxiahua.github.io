@@ -5,7 +5,7 @@
 # Site
 title: Xia Hua's Tech Blog
 subtitle: ''
-description: 'Notes on hardware tinkering, cars, and living abroad.'
+description: 'Xia Hua 的个人博客。写程序、折腾硬件、修一辆旧车，也记录在加州的生活。'
 keywords:
 author: Xia Hua
 language: zh-CN
@@ -45,14 +45,14 @@ relative_link: false
 future: true
 syntax_highlighter: highlight.js
 highlight:
-  line_number: true
+  line_number: false
   auto_detect: false
   tab_replace: ''
   wrap: true
   hljs: false
 prismjs:
   preprocess: true
-  line_number: true
+  line_number: false
   tab_replace: ''
 
 # Home page setting
@@ -68,6 +68,8 @@ index_generator:
 default_category: uncategorized
 category_map:
 tag_map:
+  ChromeOS: ChromenOS
+  公共网络: 破解
 
 # Metadata elements
 ## https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta
@@ -96,7 +98,7 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-theme: butterfly
+theme: folio
 
 # Search
 search:

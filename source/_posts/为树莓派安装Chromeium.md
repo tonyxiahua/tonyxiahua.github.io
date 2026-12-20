@@ -1,5 +1,5 @@
 ---
-title: "为树莓派安装Chromeium"
+title: "树莓派上的 Chromium，旧安装单还能用吗"
 date: 2016-09-21 06:47:22
 tags:
   - 树莓派
@@ -7,32 +7,39 @@ tags:
   - 教程
 categories:
   - 技术
+read_next: "BiliBili-live-Danmu-on-Mac-OS-X"
+headline: ["树莓派上的 Chromium，", "旧安装单还能用吗"]
+original_title: "为树莓派安装Chromeium"
+description: "三只 deb 文件，一长串相同的版本号。几年以后再读，比下载地址更有用的是藏在文件名里的线索。"
+updated: 2026-12-20 12:00:00
 ---
 
-### 缘由
+当年换浏览器的理由朴素得很。树莓派已经能开网页，偏偏想看的那几个页面用起来不顺手。于是想把 Chromium 装上去。
 
-基于 Debian 的 Linux 发行版大家应该都不陌生，树莓派自带的系统就是其中之一。问题是它自带的浏览器体验实在跟不上主流网页的需求，卡顿、兼容性差是常态，所以还是得把它换成 Chromium。
-<!-- more -->
+旧文里最占地方的是三行下载地址。把开头那一大截删掉，剩下的文件名排在一起，反倒容易看清当年装了什么。
 
-### 方法
+## 把文件名从右往左读
 
-只需要把下面代码复制到 Terminal 里运行就可以了：
+- **chromium-browser** 是浏览器本身，旧包末尾写着 armhf。
+- **chromium-browser-l10n** 放本地化资源，那一份的架构标的是 all。
+- **chromium-codecs-ffmpeg-extra** 是配套的媒体编解码包，后面又出现了 armhf。
+
+三份文件中间都夹着 45.0.2454.85。把这些名字记下来就够了。那套第三方下载里的版本太老，别再拿来当日常浏览器。
+
+## 先问树莓派自己
+
+在使用 APT 的 Raspberry Pi OS 上，可以先看系统版本、架构和软件源里有什么。这三行只查询信息。
 
 ```sh
-
-wget https://dl.dropboxusercontent.com/u/87113035/chromium-browser-l10n_45.0.2454.85-0ubuntu0.15.04.1.1181_all.deb
-
-wget https://dl.dropboxusercontent.com/u/87113035/chromium-browser_45.0.2454.85-0ubuntu0.15.04.1.1181_armhf.deb
-
-wget https://dl.dropboxusercontent.com/u/87113035/chromium-codecs-ffmpeg-extra_45.0.2454.85-0ubuntu0.15.04.1.1181_armhf.deb
-
-sudo dpkg -i chromium-codecs-ffmpeg-extra_45.0.2454.85-0ubuntu0.15.04.1.1181_armhf.deb
-
-sudo dpkg -i chromium-browser-l10n_45.0.2454.85-0ubuntu0.15.04.1.1181_all.deb chromium-browser_45.0.2454.85-0ubuntu0.15.04.1.1181_armhf.deb
+cat /etc/os-release
+dpkg --print-architecture
+apt-cache search '^chromium'
 ```
 
-之后在启动菜单里面的 Internet 分类里选择 Chromium 就好了。
+在结果里挑出浏览器本体的包名，再用 `apt-cache policy 包名` 查看候选版本和来源。如果发行版仓库提供的包名就是 chromium，安装命令才是 `sudo apt install chromium`。找不到候选版本，先回去核对系统版本和软件源。
 
-### 笔记
+## 再打开原来那个网页
 
-关于版本号，这个是算一个比较旧的版本，如果链接失效了或者无法下载，还请各位告知一下我。
+浏览器能启动，只过了第一关。当初是哪一页排版挤在一起，哪段视频播不了，就回到那一页再试一次。有声没画面和整页都卡，接下来要查的地方也不一样。
+
+[Raspberry Pi OS 的软件包管理说明](https://www.raspberrypi.com/documentation/computers/os.html)比一串固定的安装包地址耐用得多。

@@ -1,0 +1,20 @@
+<% const cat = page.categories.first(), en=page.lang==='en', next = site.posts.findOne({slug: page.read_next}) || page.next || page.prev %>
+<article class="story">
+  <header class="opening">
+    <div class="eyebrow"><a href="<%=url_for(cat.path)%>"><strong><%=cat.name%></strong></a><i></i><time datetime="<%=date(page.date,'YYYY-MM-DD')%>"><%=date(page.date,'YYYY.MM.DD')%></time></div>
+    <h1 lang="<%=en?'en':'zh-CN'%>"><% for(const line of (page.headline || [page.title])){ %><span><%=line%></span><% } %></h1>
+    <p><%=page.description%></p>
+  </header>
+  <div class="spread">
+    <aside><div class="margin">
+      <a href="/#entries">← 文章目录</a>
+      <nav aria-label="本篇小节"><%- toc(page.content,{list_number:false}) %></nav>
+      <span>原载于 <%=date(page.date,'YYYY.MM.DD')%><br>修订于 <%=date(page.updated,'YYYY.MM.DD')%></span>
+    </div></aside>
+    <div>
+      <div class="body" lang="<%=en?'en':'zh-CN'%>"><%-reading_copy(page.content)%></div>
+      <div class="end"><span>✳</span> Xia Hua <%page.tags.forEach(function(tag){ %><a href="<%=url_for(tag.path)%>">#<%=tag.name%></a><% }) %></div>
+    </div>
+  </div>
+</article>
+<% if(next){ %><a class="continue" href="<%=url_for(next.path)%>"><span>继续阅读</span><b><%=next.title%></b><%-partial('arrow')%></a><% } %>

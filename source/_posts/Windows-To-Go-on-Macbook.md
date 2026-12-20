@@ -1,38 +1,33 @@
 ---
-title: "Windows To Go on Macbook"
+title: "把 Windows 装在 MacBook 外面"
 date: 2016-11-09 07:00:04
 categories:
   - 技术
+read_next: "使用现有无线网络进行Wi-Fi二级中继方案"
+headline: ["把 Windows 装在", " MacBook 外面"]
+original_title: "Windows To Go on Macbook"
+description: "2014 款 MacBook Pro，舍不得分给 Windows 的内置 SSD，还有一只 USB 3.0 盘。回看 Windows To Go 的三个关口。"
+updated: 2026-12-20 12:00:00
 ---
 
-## 介绍
+偶尔得用 Windows，最舍不得的是 MacBook 里面那点 SSD 空间。想了个很合学生口袋的办法，平常让 Windows 待在书包里的 U 盘上，要用的时候再拿出来。
 
-Macbook的用户难免会有Windows 的需求，然而又不想划分一块宝贵的SSD 空间给没什么卵用的微软。那该怎么办呢？ 下面就用我的电脑来做示范，mid-2014 的 Macbook Pro 13 Retina 配合使用U盘进行Windows To Go 搭建Windows 环境（非虚拟机）。  
-<!-- more -->
+最早的稿子写到机器型号就断了。主角是 mid-2014 的 13 英寸 Retina MacBook Pro。把这个想法往下走，有三件事值得分开记。
 
-## 准备资源
+## 一只盘的两种工作
 
-你需要准备以下这些材料，才能保证操作顺利进行：
+安装盘负责把 Windows 送到另一块硬盘上。Windows To Go 想做的事更彻底，系统、应用和之后改过的文件都留在外接盘上。拔掉它，内置盘就不用特意给 Windows 腾出一块地方。
 
-- 一个至少32GB、读写速度足够快的USB 3.0 U盘（强烈建议用USB 3.0接口，USB 2.0速度太慢，用起来会很难受）
-- 一份Windows 10 Enterprise 镜像，Windows To Go 官方只支持企业版
-- Windows 企业版自带的Windows To Go Creator 工具，或者用Rufus这类第三方工具
-- 一台能正常从U盘启动的Macbook（Boot Camp 或者EFI引导都可以）
+当时列的材料是 Windows 10 企业版镜像、制作工作区的工具和 USB 3.0 盘。写入工作区会重新分区，盘里原有的文件要先另存。旧清单里写着 32 GB，容量够装下系统是一回事，留给更新和应用的余地又是另一回事。
 
-## 制作启动盘
+## 看见 EFI Boot 以后
 
-材料备齐之后，制作过程其实很简单：
+那代 Intel Mac 开机按住 Option，可以看到启动盘选择界面。外接盘出现在这里，说明固件找到了一个启动入口。离日常能用，还隔着 Windows 能不能启动、键盘和触控板有没有反应、无线网卡认不认得这几关。
 
-1. 在一台 Windows 电脑上打开 Windows To Go Creator（企业版自带，路径在控制面板 -> Windows To Go），或者用 Rufus 也行
-2. 选择你的 U 盘和 Windows 10 Enterprise 镜像
-3. 一路默认设置往下走，工具会自动分区、写入系统文件，等进度条跑完就行，U 盘越慢这一步越煎熬
+如果要写一份测试记录，我还会单独加一项。在外接系统里存个文件，正常关机，再从同一块盘启动一次，看看文件还在不在。这个动作比拍一张桌面照片更能说明问题。
 
-## 在 Macbook 上启动
+## 这份清单的保质期
 
-U 盘做好之后插到 Macbook 上：
+[微软的 Windows To Go FAQ](https://learn.microsoft.com/windows/deployment/planning/windows-to-go-frequently-asked-questions) 明确说明 Mac 不在支持范围内，Windows 10 从 2004 版起也移除了这个功能。原来的笔记没有保留整套硬件通过测试的结果。
 
-1. 开机的时候按住 `Option`（Alt）键，进入启动盘选择界面
-2. 选择那个 U 盘（EFI Boot 或者标着 Windows 的那个选项）
-3. 正常情况下会直接进入 Windows 的安装/首次配置流程，跟着走完就能进桌面了
-
-Macbook 的硬件驱动（触控板、Wi-Fi、显卡这些）Windows 10 不一定全都自带，进系统之后建议用 Boot Camp 助理生成一份驱动包，装上之后触控板和 Wi-Fi 基本就都正常了。速度取决于 U 盘本身的读写速度，用 USB 3.0 的高速盘体验会比普通 U 盘好很多。
+今天把这页留着，主要是喜欢当初那个想法。一个偶尔用到的系统，最好也只在偶尔用到的时候占地方。

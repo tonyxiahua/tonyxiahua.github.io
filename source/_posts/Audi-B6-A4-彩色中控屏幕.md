@@ -1,5 +1,5 @@
 ---
-title: "Audi B6 A4 彩色中控屏幕"
+title: "给老 A4 换一块彩色仪表屏？"
 date: 2016-10-29 18:28:35
 tags:
   - Audi
@@ -7,20 +7,27 @@ tags:
   - B6
 categories:
   - 汽车
+read_next: "Audi-B6-A4-切换温度单位"
+headline: ["给老 A4 换一块", "彩色仪表屏？"]
+original_title: "Audi B6 A4 彩色中控屏幕"
+description: "在 YouTube 看见一辆 B6 做起彩色自检，到处找套件之前，先弄清它换的是哪一块屏幕。"
+updated: 2026-12-20 12:00:00
 ---
 
-在YouTube上看到了一个战斗民族的开发者，给老款的B6 A4 添加了一个彩色的新款中控屏幕，还加了很多自检功能，做得相当专业，十分想要这个套装。可惜在eBay上翻了一圈都没找到卖家，看起来得去战斗民族的老窝里面寻找一下了。
-<!-- more -->
+在 YouTube 看见一辆老款 B6 A4，仪表中间那块小屏幕变成了彩色，还多了几页自检信息。第一反应很简单，我也想要一个。打开 eBay 翻了一圈，没找到。
 
-<div class="video-container"><iframe allowfullscreen="" frameborder="0" src="//www.youtube.com/embed/x4rM9b3M8FY"></iframe></div>
+## 先看方向盘后面
 
-[视频可能有点小，点我去YouTube上看](https://www.youtube.com/watch?v=x4rM9b3M8FY)
+最初把这篇叫作“彩色中控屏幕”。真拿这几个字去搜，很容易翻出一大堆导航主机。视频里让我停下来看的那一块，在转速表和速度表之间。
 
-还有它们的研发网站：
+[看当年收藏的 Color MFA 演示 ↗](https://www.youtube.com/watch?v=x4rM9b3M8FY)
 
-[Color MFA Autopilot](https://vk.com/colormfa)
+再看一遍，可以先不管颜色，留意一下显示顺序。刚通电时出现什么，哪些信息一直留在屏幕边上，切到下一页时又有哪些数字跟着变。这几秒钟比一张亮着屏幕的商品图讲得多。
 
-这个是它们的博客，我看了一下AutoPilot 这个公司，貌似给不少汽车厂提供中控屏幕方案，看来不只是个人作品那么简单。  
-[Color MFA Blog](https://www.drive2.ru/o/MultiMFA)
+## 留下两个找得到它的名字
 
-暂时先搜集到这些资料，等真的淘到货了再更新装车体验。
+一个是 AutoPilot 的 ColorMFA，另一个是 Drive2 上的 MultiMFA。当时是顺着这两个名字找下去的。旧主页已经不容易打开，补一份能看清仪表背面的 [A4 8E 图解资料（PDF）](https://www.colormfa.ru/download/A48E_ColorMFA_Install_Guide.pdf)。
+
+要真有一套摆在面前，我最想先看的是背面。原车仪表的编号对不对，插头怎么接，原来的警告信息还能不能完整显示。卖家把正面拍得越漂亮，越容易忘了问这几件事。
+
+手里留下来的只有视频和这两个名字。等哪天有了自己的装车照片，再把问号拿掉。

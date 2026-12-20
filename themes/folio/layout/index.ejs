@@ -1,0 +1,53 @@
+<%
+const home=page.__index&&page.current===1
+const entries=(home?site.posts.sort('-date'):page.posts).toArray()
+const cats=['技术','汽车','生活','随笔']
+const showcases=entries.filter(p=>p.feature).sort((a,b)=>a.feature-b.feature)
+%>
+<% if(home){ %>
+<h1 class="sr">Xia Hua 的个人博客</h1>
+<section class="feature" aria-label="精选文章" aria-roledescription="轮播">
+  <div aria-live="polite">
+<% showcases.forEach(function(p,i){ -%>
+    <article class="cover" <%= i?'hidden':'' %>>
+      <div class="copy">
+        <div class="eyebrow"><strong>精选文章</strong><i></i><%=p.categories.first().name%><time><%=date(p.date,'YYYY.MM.DD')%></time></div>
+        <h2><a href="<%=url_for(p.path)%>"><%=p.lines[0]%><br><%=p.lines[1]%><b>。</b></a></h2>
+        <p><%=p.lead || p.description%></p>
+        <a class="read" href="<%=url_for(p.path)%>">阅读全文 <%- partial('arrow') %></a>
+      </div>
+      <a class="art" tabindex="-1" aria-hidden="true" href="<%=url_for(p.path)%>"><%- partial('poster',{item:p}) %></a>
+    </article>
+<% }) -%>
+  </div>
+  <div class="control">
+    <button data-move="-1" aria-label="上一篇精选"><%- partial('arrow') %></button>
+    <span class="count"><span>01</span><i></i><%=String(showcases.length).padStart(2,'0')%></span>
+    <button data-move="1" aria-label="下一篇精选"><%- partial('arrow') %></button>
+  </div>
+</section>
+<% } else { %>
+<div class="intro">
+  <div class="eyebrow"><strong><%= page.tag?'标签':page.category?'分类':'文章归档'%></strong><i></i><%=page.current%> / <%=page.total%></div>
+  <h1><%=section_label(page)%></h1>
+<%if(page.archive){ %><div class="years"><a href="/archives/">全部</a><% for (const y of [...new Set(site.posts.sort('-date').map(p=>p.date.year()))]) { %><a href="/archives/<%=y%>/"><%=y%></a><% } %><a href="/categories/">按分类查看 ↗</a></div><% } %>
+</div>
+<% } %>
+<section id="entries" aria-label="文章目录">
+<% if(home){ %>
+<div class="directory">
+  <h2>文章目录<sup aria-live="polite"><%=entries.length%></sup></h2>
+  <nav aria-label="筛选文章"><% ['全部',...cats].forEach(function(c,i){ %><a href="<%= i?url_for(site.categories.findOne({name:c}).path):'/#entries' %>" data-cat="<%=i?c:''%>" <%- i?'':'aria-current="true"' %>><%= c %></a><% }) %></nav>
+</div>
+<% } %>
+<% entries.forEach(function(p){const cat=p.categories.first()?.name||'' %>
+<a class="entry" href="<%=url_for(p.path)%>" data-topic="<%=cat%>">
+  <time datetime="<%=date(p.date,'YYYY-MM-DD')%>"><%=date(p.date,'YYYY.MM.DD')%></time>
+  <div><h3><%=p.title%></h3><p><%=p.description%></p></div>
+  <span><%=cat%></span><%-partial('arrow')%>
+</a>
+<% }) %>
+</section>
+<% if(!home&&page.total>1){ %>
+<nav class="paging" aria-label="翻页"><%-paginator({prev_text:'←',next_text:'→',mid_size:3})%></nav>
+<% } %>

@@ -1,35 +1,46 @@
 ---
-title: "Kip Irvine Developing Environment Setup"
+title: "第一次把 Irvine32 链接起来"
 date: 2016-11-20 23:33:37
 tags:
   - Assembly
   - Environment
 categories:
   - 技术
+read_next: "Windows-10-Chinese-Display-Error-Fix"
+headline: ["第一次把 Irvine32", " 链接起来"]
+original_title: "Kip Irvine Developing Environment Setup"
+description: "Visual Studio 2015 和第七版汇编教材。找不到 .inc 和找不到 .lib，看起来很像，出错的却是两道不同的工序。"
+updated: 2026-12-20 12:00:00
 ---
 
-## 简介
+刚开始学汇编，程序还没写几句，先得学会读一屏英文报错。我用的是 Kip Irvine 的 *Assembly Language for x86 Processors* 第七版，课堂环境是 Visual Studio 2015，这里只讲当时的 32 位练习。
 
-基于Assembly 的复杂性和死板性，配置Assembly的编程环境也充满了困难。这篇文章针对《Assembly Language For x86 Processors, 7th Edition》（by Kip Irvine）做出一系列配置环境教程，简化大家的配置方法。
+## 把第一份能跑的工程留下
 
-![Book picture](https://images-na.ssl-images-amazon.com/images/I/51MPP7tSICL._SX381_BO1,204,203,200_.jpg)  
-这个是这本书的封面 购买地址：<https://www.amazon.com/Assembly-Language-x86-Processors-7th/dp/0133769402>  
-<!-- more -->
+当年教程把示例装在 `C:\Irvine`，工程里的不少路径跟着这个目录走。拿到配套文件，先打开老师给的 32 位示例工程，确认目标平台为 Win32 或 x86，原样构建一次。第一份能跑的工程，值得单独留一份。
 
-## 教程视频
+再复制一份做练习。下面这几行要放在已经配好 Irvine32 的工程里。
 
-这里有个很笼统的教程视频，英文好的同学可以直接观看，观看好的话基本上是没什么设置问题了。  
-<div class="video-container"><iframe allowfullscreen="" frameborder="0" src="//www.youtube.com/embed/9e1ER2o83N0"></iframe></div>
+```asm
+INCLUDE Irvine32.inc
+.code
+main PROC
+    mov eax, 42
+    call WriteDec
+    call Crlf
+    exit
+main ENDP
+END main
+```
 
-## 相关资料
+让窗口里只出现一个 42。把数字改成 43，重新构建。如果输出跟着变了，就知道刚才打开的源文件和运行的程序是同一份。
 
-对于Kip Irvine 的资料不可以自己编译，所有的环境文件都需要在网站上下载下来这里是网址：
+## 看错误发生在哪一步
 
-1. <http://kipirvine.com/asm/> 这个是最主要的页面
-2. <http://kipirvine.com/asm/gettingStartedVS2015/index.htm> 使用Visual Studio 2015 来对Assembly 进行编译的主要教程页面。
+**打不开 Irvine32.inc**　汇编器连声明都还没读到。先检查文件在不在，再看包含目录是不是仍指向另一台机器上的路径。
 
-## 必须下载的文件
+**找不到 Irvine32.lib**　前面可能已经顺利生成了目标文件，接下来是链接器在找库。查库目录、附加依赖项和目标平台，这时反复改 mov 那一行没有用。
 
-- 由于我们只讨论32 位的Assembly程序所以一切都以32位版本的为准！  
-  Code文件的安装包（为了防止以后采用路径有误，必须安装在C:/Irvine）：  
-  <http://kipirvine.com/asm/examples/Irvine_7th_Edition.msi>
+## 教材旁边的书签
+
+旧版教材的 ISBN 是 0133769402，还有一段[当年的演示视频](https://www.youtube.com/watch?v=9e1ER2o83N0)。用不同版本的 Visual Studio 时，从 [Irvine 的配套资料](https://asmirvine.com/)找对应的示例工程，别拿十年前的安装路径和新界面逐项对照。
