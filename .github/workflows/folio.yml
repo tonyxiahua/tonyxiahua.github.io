@@ -1,0 +1,69 @@
+name: Folio
+on:
+  push:
+    branches: [folio-send-*, hexo-source]
+    paths:
+      - .github/workflows/folio.yml
+      - tooling/folio-build.cjs
+      - source/_posts/**
+      - source/images/uploads/**
+      - themes/folio/lib/prints.json
+
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: folio-publish
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.repository_id == '141734234' && github.actor_id == '8484302' && (startsWith(github.ref_name, 'folio-send-') || startsWith(github.event.head_commit.message, 'Folio CI'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check revision
+        run: |
+          git fetch --no-tags origin refs/heads/master:refs/remotes/origin/master refs/heads/hexo-source:refs/remotes/origin/hexo-source
+          if [[ "$GITHUB_REF_NAME" == folio-send-* ]]; then
+            test "$(git rev-parse HEAD^)" = "$(git rev-parse origin/hexo-source)"
+            node tooling/folio-build.cjs check
+          fi
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Render and check blog
+        run: |
+          npm run build
+          node tooling/check.cjs
+          git worktree add --detach ../live origin/master
+          node tooling/folio-build.cjs copy
+          python3 ../live/tests/verify_tens_pages.py
+          git -C ../live diff --exit-code -- tens docs tests .nojekyll
+      - name: Publish source and generated site together
+        if: startsWith(github.ref_name, 'folio-send-')
+        run: |
+          git -C ../live config user.name "Folio"
+          git -C ../live config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C ../live add -A
+          git -C ../live commit -m "Folio site $GITHUB_SHA"
+          out=$(git -C ../live rev-parse HEAD)
+          git push --atomic origin "$GITHUB_SHA:refs/heads/hexo-source" "$out:refs/heads/master"
+      - name: Request Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in 1 2 3; do
+            if gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'; then exit 0; fi
+            sleep 8
+          done
+          exit 1
+      - name: Remove completed submission branch
+        if: always() && startsWith(github.ref_name, 'folio-send-')
+        run: |
+          if [[ "$(git ls-remote origin "$GITHUB_REF" | cut -f1)" = "$GITHUB_SHA" ]]; then
+            git push origin --delete "$GITHUB_REF_NAME"
+          fi
