@@ -9,7 +9,8 @@ on:
       - source/images/uploads/**
       - themes/folio/lib/prints.json
 
-env:n  TZ: America/Los_Angeles
+env:
+  TZ: America/Los_Angeles
 permissions:
   contents: write
   pages: write
