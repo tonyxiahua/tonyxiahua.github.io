@@ -3,7 +3,7 @@
 <article class="story <%=spec.composition%>" data-edition="<%=key%>" style="--tone:<%=spec.ink%>">
   <header class="opening">
     <div class="eyebrow"><a href="<%=url_for(cat.path)%>"><strong><%=cat.name%></strong></a><i></i><time datetime="<%=date(page.date,'YYYY-MM-DD')%>"><%=date(page.date,'YYYY.MM.DD')%></time></div>
-    <h1 lang="<%=en?'en':'zh-CN'%>"><% for(const line of (page.headline || [page.title])){ %><span><%=line%></span><% } %></h1>
+    <h1 lang="<%=en?'en':'zh-CN'%>"><% for(const line of (page.headline || [page.title])){ %><span<% if(page.line_breaks){ %> style="display:block"<% } %>><%=line%></span><% } %></h1>
     <p class="deck"><%=page.description%></p>
     <%-letterpress(key)%>
   </header>
