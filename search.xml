@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>Arduino 接线图，摊开来查</title>
+    <url>/2016/10/26/Arduino-Basic-Connections/</url>
+    <content><![CDATA[<p>找一张数码管接线图的时候，最怕翻了十几屏，才发现自己找的是另外一种数码管。这里把 Pighixxx 的 <em>Arduino Basic Connections</em> 重新排了一遍。图上的浅灰色大字就是页码，点开任意一张都能看原图。</p>
+<h2 id="先找按钮，再看输出"><a href="#先找按钮，再看输出" class="headerlink" title="先找按钮，再看输出"></a>先找按钮，再看输出</h2><p>桌上要是只有按钮和一盏灯，从图 01 开始就够了。先用手指沿着线走一遍，按下和松开时，输入端各接到了哪里？再看下一张，换一个能感受光线的元件，读到的值会怎么变化？</p>
+<p><img src="/images/arduino_basic_connections/1.jpg" alt="封面 · Arduino Basic Connections"><br><img src="/images/arduino_basic_connections/2.jpg" alt="图 01 · 开关、按钮和电位器"><br><img src="/images/arduino_basic_connections/3.jpg" alt="图 02 · 光敏元件与输入电路"></p>
+<p>图 03 到 07 放在一起看，最有意思的是控制信号和负载各走哪条线。遇到继电器或电机，先认清型号、供电和驱动部分。旧图只用来读电路，入门实验留在低压范围内。</p>
+<p><img src="/images/arduino_basic_connections/4.jpg" alt="图 03 · 继电器和触点"><br><img src="/images/arduino_basic_connections/5.jpg" alt="图 04 · 扬声器与灯泡"><br><img src="/images/arduino_basic_connections/6.jpg" alt="图 05 · 电机与开关电路"><br><img src="/images/arduino_basic_connections/7.jpg" alt="图 06 · 驱动与保护器件"><br><img src="/images/arduino_basic_connections/8.jpg" alt="图 07 · 蜂鸣器"></p>
+<h2 id="数码管和液晶屏"><a href="#数码管和液晶屏" class="headerlink" title="数码管和液晶屏"></a>数码管和液晶屏</h2><p>这几张原来在文件夹里的顺序有点乱。先看单个数字怎么亮，再看四个数字怎么轮流亮，最后才轮到驱动芯片。到了字符屏，可以对比图 11 和 12，数一数从开发板那边过来的信号线少了几根。</p>
+<p><img src="/images/arduino_basic_connections/11.jpg" alt="图 08 · 单个数码管的段位"><br><img src="/images/arduino_basic_connections/12.jpg" alt="图 09 · 四位数码管与按键矩阵"><br><img src="/images/arduino_basic_connections/9.jpg" alt="图 10 · 数码管驱动芯片"><br><img src="/images/arduino_basic_connections/10.jpg" alt="图 11 · 字符液晶屏并行接线"><br><img src="/images/arduino_basic_connections/13.jpg" alt="图 12 · 字符屏与移位寄存器"><br><img src="/images/arduino_basic_connections/14.jpg" alt="图 13 · 两种显示模块的引脚"></p>
+<h2 id="从转动到通信"><a href="#从转动到通信" class="headerlink" title="从转动到通信"></a>从转动到通信</h2><p>剩下这几张要和手里的器件对照着看。外形很像的插座，第一脚的位置未必相同。把插座开口朝向和图上的标记对齐，再开始数脚位。</p>
+<p><img src="/images/arduino_basic_connections/15.jpg" alt="图 14 · 步进电机驱动"><br><img src="/images/arduino_basic_connections/16.jpg" alt="图 15 · 图形液晶屏"><br><img src="/images/arduino_basic_connections/17.jpg" alt="图 16 · 定时和脉冲电路"><br><img src="/images/arduino_basic_connections/18.jpg" alt="图 17 · 存储卡接口"><br><img src="/images/arduino_basic_connections/19.jpg" alt="图 18 · 串行通信接口"></p>
+<h2 id="最值得单独印的一页"><a href="#最值得单独印的一页" class="headerlink" title="最值得单独印的一页"></a>最值得单独印的一页</h2><p>电阻混到一个袋子里，迟早要翻这一张。拿常见的四色环举例，棕、黑、红、金，前两位合起来是 10，红色表示乘 100，算下来就是 1 kΩ。最后的金色标的是允许偏差。</p>
+<p><img src="/images/arduino_basic_connections/20.jpg" alt="附页 · 电阻色环速查"></p>
+<p>全套插图来自 <a href="https://www.pighixxx.com/">Pighixxx</a>，原图上的署名和标记都保留着。刚拆开套件的话，可以先从 <a href="/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/">UNO R3 上那盏小灯</a>玩起。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>Arduino</tag>
+        <tag>单片机</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>天一冷，A4 的刹车灯就闪三下</title>
     <url>/2016/12/08/Audi-B6-A4-Break-Fluid-Warning-on-cold-days/</url>
     <content><![CDATA[<p>嘀、嘀、嘀。</p>
@@ -24,55 +48,6 @@
       </tags>
   </entry>
   <entry>
-    <title>打开 Arduino 套件，先让一盏灯闪起来</title>
-    <url>/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/</url>
-    <content><![CDATA[<p>收到 Starter Kit 的时候，连怎么开机都没弄明白。NFC 卡认识，摇杆也认识，剩下好些小袋子，光看外形完全猜不出是干什么用的。翻出一根方口 USB-B 线，顺着插头找，才找到这次的主角。</p>
-<p>之前玩树莓派，习惯了给它接屏幕、键盘，等它进桌面。对着 UNO R3 等，等多久也等不来一个桌面。</p>
-<h2 id="先分清两盏灯"><a href="#先分清两盏灯" class="headerlink" title="先分清两盏灯"></a>先分清两盏灯</h2><p>接上 USB，电源灯亮，只能说明板子得了电。旁边标着 L 的那一盏才好玩，它能告诉你刚才写的程序有没有真的跑起来。</p>
-<p>我当年用的是 OS X El Capitan 10.11.5，旧文大半篇都在和驱动较劲。今天再看，先拿一根能传数据的线，在 Arduino IDE 里选择 Arduino Uno 和对应端口。拔掉板子看哪个端口消失，再插上看哪个回来。别为了装一份来路不明的旧驱动去关系统保护。</p>
-<h2 id="把-Blink-改得一眼就认得出来"><a href="#把-Blink-改得一眼就认得出来" class="headerlink" title="把 Blink 改得一眼就认得出来"></a>把 Blink 改得一眼就认得出来</h2><p>打开 IDE 的示例，找到 Basics 里的 Blink。先别忙着上传。板子上原本就可能有个会闪的程序，原样再传一次，怎么知道闪的是哪一份？</p>
-<p>把亮灯的时间缩短，熄灯的时间拉长，改成下面这样。</p>
-<figure class="highlight cpp"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="type">void</span> <span class="title">setup</span><span class="params">()</span> </span>&#123;</span><br><span class="line">  <span class="built_in">pinMode</span>(LED_BUILTIN, OUTPUT);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">loop</span><span class="params">()</span> </span>&#123;</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, HIGH);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">100</span>);</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, LOW);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">900</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<p>选好端口，点上传。现在一秒钟里，灯只亮十分之一秒。再把 100 和 900 对调，它就变成偶尔眨一下眼。两段程序加起来只差两个数，站远一点也看得出区别。</p>
-<h2 id="再打开第二个袋子"><a href="#再打开第二个袋子" class="headerlink" title="再打开第二个袋子"></a>再打开第二个袋子</h2><p>接下来想试摇杆，可以先只读一个方向，把读到的数字送到串口监视器。推到左边，松手，推到右边，看三次读数。等数字真的跟着手走，再让它控制刚才那盏灯的快慢。</p>
-<p>这样一来，盒子里几十个零件，今天用两个就有得玩了。</p>
-<p><a href="https://docs.arduino.cc/tutorials/uno-rev3/Blink">Arduino 官方 Blink 示例</a> · <a href="/2016/10/26/Arduino-Basic-Connections/">桌边的接线图册</a></p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>单片机</tag>
-        <tag>研究</tag>
-        <tag>技术</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Arduino 接线图，摊开来查</title>
-    <url>/2016/10/26/Arduino-Basic-Connections/</url>
-    <content><![CDATA[<p>找一张数码管接线图的时候，最怕翻了十几屏，才发现自己找的是另外一种数码管。这里把 Pighixxx 的 <em>Arduino Basic Connections</em> 重新排了一遍。图上的浅灰色大字就是页码，点开任意一张都能看原图。</p>
-<h2 id="先找按钮，再看输出"><a href="#先找按钮，再看输出" class="headerlink" title="先找按钮，再看输出"></a>先找按钮，再看输出</h2><p>桌上要是只有按钮和一盏灯，从图 01 开始就够了。先用手指沿着线走一遍，按下和松开时，输入端各接到了哪里？再看下一张，换一个能感受光线的元件，读到的值会怎么变化？</p>
-<p><img src="/images/arduino_basic_connections/1.jpg" alt="封面 · Arduino Basic Connections"><br><img src="/images/arduino_basic_connections/2.jpg" alt="图 01 · 开关、按钮和电位器"><br><img src="/images/arduino_basic_connections/3.jpg" alt="图 02 · 光敏元件与输入电路"></p>
-<p>图 03 到 07 放在一起看，最有意思的是控制信号和负载各走哪条线。遇到继电器或电机，先认清型号、供电和驱动部分。旧图只用来读电路，入门实验留在低压范围内。</p>
-<p><img src="/images/arduino_basic_connections/4.jpg" alt="图 03 · 继电器和触点"><br><img src="/images/arduino_basic_connections/5.jpg" alt="图 04 · 扬声器与灯泡"><br><img src="/images/arduino_basic_connections/6.jpg" alt="图 05 · 电机与开关电路"><br><img src="/images/arduino_basic_connections/7.jpg" alt="图 06 · 驱动与保护器件"><br><img src="/images/arduino_basic_connections/8.jpg" alt="图 07 · 蜂鸣器"></p>
-<h2 id="数码管和液晶屏"><a href="#数码管和液晶屏" class="headerlink" title="数码管和液晶屏"></a>数码管和液晶屏</h2><p>这几张原来在文件夹里的顺序有点乱。先看单个数字怎么亮，再看四个数字怎么轮流亮，最后才轮到驱动芯片。到了字符屏，可以对比图 11 和 12，数一数从开发板那边过来的信号线少了几根。</p>
-<p><img src="/images/arduino_basic_connections/11.jpg" alt="图 08 · 单个数码管的段位"><br><img src="/images/arduino_basic_connections/12.jpg" alt="图 09 · 四位数码管与按键矩阵"><br><img src="/images/arduino_basic_connections/9.jpg" alt="图 10 · 数码管驱动芯片"><br><img src="/images/arduino_basic_connections/10.jpg" alt="图 11 · 字符液晶屏并行接线"><br><img src="/images/arduino_basic_connections/13.jpg" alt="图 12 · 字符屏与移位寄存器"><br><img src="/images/arduino_basic_connections/14.jpg" alt="图 13 · 两种显示模块的引脚"></p>
-<h2 id="从转动到通信"><a href="#从转动到通信" class="headerlink" title="从转动到通信"></a>从转动到通信</h2><p>剩下这几张要和手里的器件对照着看。外形很像的插座，第一脚的位置未必相同。把插座开口朝向和图上的标记对齐，再开始数脚位。</p>
-<p><img src="/images/arduino_basic_connections/15.jpg" alt="图 14 · 步进电机驱动"><br><img src="/images/arduino_basic_connections/16.jpg" alt="图 15 · 图形液晶屏"><br><img src="/images/arduino_basic_connections/17.jpg" alt="图 16 · 定时和脉冲电路"><br><img src="/images/arduino_basic_connections/18.jpg" alt="图 17 · 存储卡接口"><br><img src="/images/arduino_basic_connections/19.jpg" alt="图 18 · 串行通信接口"></p>
-<h2 id="最值得单独印的一页"><a href="#最值得单独印的一页" class="headerlink" title="最值得单独印的一页"></a>最值得单独印的一页</h2><p>电阻混到一个袋子里，迟早要翻这一张。拿常见的四色环举例，棕、黑、红、金，前两位合起来是 10，红色表示乘 100，算下来就是 1 kΩ。最后的金色标的是允许偏差。</p>
-<p><img src="/images/arduino_basic_connections/20.jpg" alt="附页 · 电阻色环速查"></p>
-<p>全套插图来自 <a href="https://www.pighixxx.com/">Pighixxx</a>，原图上的署名和标记都保留着。刚拆开套件的话，可以先从 <a href="/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/">UNO R3 上那盏小灯</a>玩起。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>单片机</tag>
-        <tag>Arduino</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>修一辆老 A4，先找十年前的帖子</title>
     <url>/2016/11/30/Audi-B6-A4-DIY-%E6%95%99%E7%A8%8B%E7%BD%91%E7%AB%99/</url>
     <content><![CDATA[<p>2016 年还能找到 2005 年写的修车教程，实在不容易。趁着文字和图片都还在，我先下载了一份，又打印了一份。</p>
@@ -84,23 +59,6 @@
 </ul>
 <h2 id="两篇容易放错文件夹的文章"><a href="#两篇容易放错文件夹的文章" class="headerlink" title="两篇容易放错文件夹的文章"></a>两篇容易放错文件夹的文章</h2><p><a href="https://www.audizine.com/threads/b6-a4-1-8t-timing-belt-and-water-pump-diy.146166/">正时皮带和水泵</a> 那篇标题里最值得划线的是 <strong>1.8T</strong>。另一篇<a href="https://www.audiworld.com/tech/eng117.shtml">冷却液温度传感器</a> 的主角是 <strong>2002 年的 S6</strong>，收进来做对照，不能照搬到 B6 上。</p>
 <p>十多年过去，老论坛里的图片和链接可能已经搬家。所以上面尽量把原来的型号和零件名写全。哪天链接只剩下一个 404，这一页还能当作一张搜索清单。</p>
-]]></content>
-      <categories>
-        <category>汽车</category>
-      </categories>
-      <tags>
-        <tag>Audi</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>A4 空调面板上的摄氏和华氏</title>
-    <url>/2016/11/02/Audi-B6-A4-%E5%88%87%E6%8D%A2%E6%B8%A9%E5%BA%A6%E5%8D%95%E4%BD%8D/</url>
-    <content><![CDATA[<p>习惯了摄氏度，坐进美规 A4，空调上一个大大的 68。明知道是华氏度，脑子里还是得停一下，算算它到底有多热。</p>
-<p>68°F 正好是 20°C。记住这一对数字，切换完很容易看出面板刚才改了什么。</p>
-<h2 id="内循环键旁边的加减号"><a href="#内循环键旁边的加减号" class="headerlink" title="内循环键旁边的加减号"></a>内循环键旁边的加减号</h2><p>2016 年的笔记写的是按住内循环和降温键三秒。整理旧文时重新查了 <a href="https://mr-fix.info/audi-a4-b6-b7-temperature-units-change-climatronic/">B6、B7 的 Climatronic 面板说明</a>，那里配的却是驾驶席的<strong>升温键</strong>。旧文没有留下当时的面板照片，两个方向不能混着写。</p>
-<p>按这份图解，停车后接通点火开关，打开空调，同时按住内循环和驾驶席温度加号键，观察温度旁边的单位。面板不同，先核对随车说明书。</p>
-<h2 id="从-68-回到-20"><a href="#从-68-回到-20" class="headerlink" title="从 68 回到 20"></a>从 68 回到 20</h2><p>切完以后，先看数字旁边那个小小的 °C 或 °F，再看仪表里的车外温度。要是只从 68 变成了 69，单位没变，刚才调高的就是设定温度。把它调回去就好。</p>
-<p>原本只想记一个快捷键，结果整篇里最有用的，可能还是开头那两个数。</p>
 ]]></content>
       <categories>
         <category>汽车</category>
@@ -193,23 +151,68 @@
       </tags>
   </entry>
   <entry>
-    <title>给老 A4 换一块彩色仪表屏？</title>
-    <url>/2016/10/29/Audi-B6-A4-%E5%BD%A9%E8%89%B2%E4%B8%AD%E6%8E%A7%E5%B1%8F%E5%B9%95/</url>
-    <content><![CDATA[<p>在 YouTube 看见一辆老款 B6 A4，仪表中间那块小屏幕变成了彩色，还多了几页自检信息。第一反应很简单，我也想要一个。打开 eBay 翻了一圈，没找到。</p>
-<h2 id="先看方向盘后面"><a href="#先看方向盘后面" class="headerlink" title="先看方向盘后面"></a>先看方向盘后面</h2><p>最初把这篇叫作“彩色中控屏幕”。真拿这几个字去搜，很容易翻出一大堆导航主机。视频里让我停下来看的那一块，在转速表和速度表之间。</p>
-<p><a href="https://www.youtube.com/watch?v=x4rM9b3M8FY">看当年收藏的 Color MFA 演示 ↗</a></p>
-<p>再看一遍，可以先不管颜色，留意一下显示顺序。刚通电时出现什么，哪些信息一直留在屏幕边上，切到下一页时又有哪些数字跟着变。这几秒钟比一张亮着屏幕的商品图讲得多。</p>
-<h2 id="留下两个找得到它的名字"><a href="#留下两个找得到它的名字" class="headerlink" title="留下两个找得到它的名字"></a>留下两个找得到它的名字</h2><p>一个是 AutoPilot 的 ColorMFA，另一个是 Drive2 上的 MultiMFA。当时是顺着这两个名字找下去的。旧主页已经不容易打开，补一份能看清仪表背面的 <a href="https://www.colormfa.ru/download/A48E_ColorMFA_Install_Guide.pdf">A4 8E 图解资料（PDF）</a>。</p>
-<p>要真有一套摆在面前，我最想先看的是背面。原车仪表的编号对不对，插头怎么接，原来的警告信息还能不能完整显示。卖家把正面拍得越漂亮，越容易忘了问这几件事。</p>
-<p>手里留下来的只有视频和这两个名字。等哪天有了自己的装车照片，再把问号拿掉。</p>
+    <title>A4 空调面板上的摄氏和华氏</title>
+    <url>/2016/11/02/Audi-B6-A4-%E5%88%87%E6%8D%A2%E6%B8%A9%E5%BA%A6%E5%8D%95%E4%BD%8D/</url>
+    <content><![CDATA[<p>习惯了摄氏度，坐进美规 A4，空调上一个大大的 68。明知道是华氏度，脑子里还是得停一下，算算它到底有多热。</p>
+<p>68°F 正好是 20°C。记住这一对数字，切换完很容易看出面板刚才改了什么。</p>
+<h2 id="内循环键旁边的加减号"><a href="#内循环键旁边的加减号" class="headerlink" title="内循环键旁边的加减号"></a>内循环键旁边的加减号</h2><p>2016 年的笔记写的是按住内循环和降温键三秒。整理旧文时重新查了 <a href="https://mr-fix.info/audi-a4-b6-b7-temperature-units-change-climatronic/">B6、B7 的 Climatronic 面板说明</a>，那里配的却是驾驶席的<strong>升温键</strong>。旧文没有留下当时的面板照片，两个方向不能混着写。</p>
+<p>按这份图解，停车后接通点火开关，打开空调，同时按住内循环和驾驶席温度加号键，观察温度旁边的单位。面板不同，先核对随车说明书。</p>
+<h2 id="从-68-回到-20"><a href="#从-68-回到-20" class="headerlink" title="从 68 回到 20"></a>从 68 回到 20</h2><p>切完以后，先看数字旁边那个小小的 °C 或 °F，再看仪表里的车外温度。要是只从 68 变成了 69，单位没变，刚才调高的就是设定温度。把它调回去就好。</p>
+<p>原本只想记一个快捷键，结果整篇里最有用的，可能还是开头那两个数。</p>
 ]]></content>
       <categories>
         <category>汽车</category>
       </categories>
       <tags>
         <tag>Audi</tag>
-        <tag>A4</tag>
-        <tag>B6</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>打开 Arduino 套件，先让一盏灯闪起来</title>
+    <url>/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/</url>
+    <content><![CDATA[<p>收到 Starter Kit 的时候，连怎么开机都没弄明白。NFC 卡认识，摇杆也认识，剩下好些小袋子，光看外形完全猜不出是干什么用的。翻出一根方口 USB-B 线，顺着插头找，才找到这次的主角。</p>
+<p>之前玩树莓派，习惯了给它接屏幕、键盘，等它进桌面。对着 UNO R3 等，等多久也等不来一个桌面。</p>
+<h2 id="先分清两盏灯"><a href="#先分清两盏灯" class="headerlink" title="先分清两盏灯"></a>先分清两盏灯</h2><p>接上 USB，电源灯亮，只能说明板子得了电。旁边标着 L 的那一盏才好玩，它能告诉你刚才写的程序有没有真的跑起来。</p>
+<p>我当年用的是 OS X El Capitan 10.11.5，旧文大半篇都在和驱动较劲。今天再看，先拿一根能传数据的线，在 Arduino IDE 里选择 Arduino Uno 和对应端口。拔掉板子看哪个端口消失，再插上看哪个回来。别为了装一份来路不明的旧驱动去关系统保护。</p>
+<h2 id="把-Blink-改得一眼就认得出来"><a href="#把-Blink-改得一眼就认得出来" class="headerlink" title="把 Blink 改得一眼就认得出来"></a>把 Blink 改得一眼就认得出来</h2><p>打开 IDE 的示例，找到 Basics 里的 Blink。先别忙着上传。板子上原本就可能有个会闪的程序，原样再传一次，怎么知道闪的是哪一份？</p>
+<p>把亮灯的时间缩短，熄灯的时间拉长，改成下面这样。</p>
+<figure class="highlight cpp"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="type">void</span> <span class="title">setup</span><span class="params">()</span> </span>&#123;</span><br><span class="line">  <span class="built_in">pinMode</span>(LED_BUILTIN, OUTPUT);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">loop</span><span class="params">()</span> </span>&#123;</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, HIGH);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">100</span>);</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, LOW);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">900</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<p>选好端口，点上传。现在一秒钟里，灯只亮十分之一秒。再把 100 和 900 对调，它就变成偶尔眨一下眼。两段程序加起来只差两个数，站远一点也看得出区别。</p>
+<h2 id="再打开第二个袋子"><a href="#再打开第二个袋子" class="headerlink" title="再打开第二个袋子"></a>再打开第二个袋子</h2><p>接下来想试摇杆，可以先只读一个方向，把读到的数字送到串口监视器。推到左边，松手，推到右边，看三次读数。等数字真的跟着手走，再让它控制刚才那盏灯的快慢。</p>
+<p>这样一来，盒子里几十个零件，今天用两个就有得玩了。</p>
+<p><a href="https://docs.arduino.cc/tutorials/uno-rev3/Blink">Arduino 官方 Blink 示例</a> · <a href="/2016/10/26/Arduino-Basic-Connections/">桌边的接线图册</a></p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>单片机</tag>
+        <tag>研究</tag>
+        <tag>技术</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>在 Audition 里，听一听正中间</title>
+    <url>/2016/10/21/AuditionTakeVoice/</url>
+    <content><![CDATA[<p>找不到清唱版，手里偏偏只有一首已经混好的立体声。打开 Adobe Audition，先别急着把整首歌扔进去处理。挑十秒钟，最好前半句只有主唱，后半句鼓和伴唱一起进来。</p>
+<h2 id="人声站在哪里"><a href="#人声站在哪里" class="headerlink" title="人声站在哪里"></a>人声站在哪里</h2><p>戴上耳机听原曲。主唱像是站在正中间，两把吉他一左一右。Audition 的 Center Channel Extractor 能根据左右声道的关系，突出听起来在中间的部分。问题在于，乐队里想站中间的可不只主唱。</p>
+<h2 id="同一段听三次"><a href="#同一段听三次" class="headerlink" title="同一段听三次"></a>同一段听三次</h2><ol>
+<li><strong>先听原曲。</strong> 留意一句歌词结尾的气声，再找一个很清楚的鼓点。把这两个小地方记住。</li>
+<li><strong>打开效果。</strong> 在 Effects 里进入 Stereo Imagery，选择 Center Channel Extractor。选择提取人声的预设，打开预览，听刚才那个鼓点还在不在。</li>
+<li><strong>来回切换。</strong> 一边调提取范围，一边旁通效果做对照。尽量把两边听起来的音量调近，别让更响的那个版本占便宜。</li>
+</ol>
+<h2 id="留一点伴奏也可以"><a href="#留一点伴奏也可以" class="headerlink" title="留一点伴奏也可以"></a>留一点伴奏也可以</h2><p>如果鼓声小下去了，歌词最后那个“丝”也没了，或者人声开始像隔着水说话，往回收一点。拿来听咬字，留一点贝斯也许没什么关系。要放进另一首曲子里，残留的鼓点可就会跟新节奏打架。</p>
+<p>满意后再把效果用到副本上，原曲留着。下次换一首歌，先找那十秒钟，往往比记住上一首歌的参数快。</p>
+<p><a href="https://helpx.adobe.com/audition/desktop/effects-reference/stereo-imagery-effects.html">Adobe 关于立体声声像效果的说明</a></p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>后期处理</tag>
+        <tag>Audition</tag>
+        <tag>Adobe</tag>
       </tags>
   </entry>
   <entry>
@@ -238,53 +241,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Bilibili Danmu in a Mac Terminal</title>
-    <url>/2016/06/09/BiliBili-live-Danmu-on-Mac-OS-X/</url>
-    <content><![CDATA[<p>I wanted to watch a Bilibili stream on my Mac and keep the comments somewhere I could actually read them. The video already had a window. For the comments, a few lines in Terminal would do.</p>
-<p>Back in 2016, a lot of the tools I found assumed a Windows desktop. Then I came across <a href="https://github.com/OctavianLee/Barrage">Octavian Lee’s Barrage project</a>. It was a Python program with a text menu. That menu was just about all the interface I needed.</p>
-<h2 id="A-room-number-and-two-choices"><a href="#A-room-number-and-two-choices" class="headerlink" title="A room number and two choices"></a>A room number and two choices</h2><p>The original setup notes fit on three lines. They belong to the version of the project I had at the time. Bilibili’s interfaces have changed since then, so I would check the project’s own instructions before trying a recent checkout.</p>
-<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> path/to/Barrage</span><br><span class="line">python3 -m pip install -r requirements.txt</span><br><span class="line">python3 main.py</span><br></pre></td></tr></table></figure>
-
-<p>Option 1 asked for a room number. Once the connection was up, comments appeared as people sent them. Every five seconds the client printed another viewer count.</p>
-<p>Option 2 tried to sign in and send comments. I had much less luck with that one. A working feed told me I could read the room. It told me very little about whether the sign-in code still worked.</p>
-<h2 id="The-quiet-room-problem"><a href="#The-quiet-room-problem" class="headerlink" title="The quiet room problem"></a>The quiet room problem</h2><p>Imagine testing the client in a room where nobody has anything to say. Ten seconds go by. The cursor sits there. Did the connection drop?</p>
-<p>This is where that slightly repetitive viewer count earns its line on the screen. Two updates have come in while you’ve been wondering. At least part of the client is still talking to the service. Try a busier room next, before spending an afternoon reinstalling Python.</p>
-<p>A terminal also gives you a small luxury that comments flying across a video don’t. Miss a joke and you can scroll back up.</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>Bilibili</tag>
-        <tag>直播</tag>
-        <tag>弹幕</tag>
-        <tag>科技</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>在 Audition 里，听一听正中间</title>
-    <url>/2016/10/21/AuditionTakeVoice/</url>
-    <content><![CDATA[<p>找不到清唱版，手里偏偏只有一首已经混好的立体声。打开 Adobe Audition，先别急着把整首歌扔进去处理。挑十秒钟，最好前半句只有主唱，后半句鼓和伴唱一起进来。</p>
-<h2 id="人声站在哪里"><a href="#人声站在哪里" class="headerlink" title="人声站在哪里"></a>人声站在哪里</h2><p>戴上耳机听原曲。主唱像是站在正中间，两把吉他一左一右。Audition 的 Center Channel Extractor 能根据左右声道的关系，突出听起来在中间的部分。问题在于，乐队里想站中间的可不只主唱。</p>
-<h2 id="同一段听三次"><a href="#同一段听三次" class="headerlink" title="同一段听三次"></a>同一段听三次</h2><ol>
-<li><strong>先听原曲。</strong> 留意一句歌词结尾的气声，再找一个很清楚的鼓点。把这两个小地方记住。</li>
-<li><strong>打开效果。</strong> 在 Effects 里进入 Stereo Imagery，选择 Center Channel Extractor。选择提取人声的预设，打开预览，听刚才那个鼓点还在不在。</li>
-<li><strong>来回切换。</strong> 一边调提取范围，一边旁通效果做对照。尽量把两边听起来的音量调近，别让更响的那个版本占便宜。</li>
-</ol>
-<h2 id="留一点伴奏也可以"><a href="#留一点伴奏也可以" class="headerlink" title="留一点伴奏也可以"></a>留一点伴奏也可以</h2><p>如果鼓声小下去了，歌词最后那个“丝”也没了，或者人声开始像隔着水说话，往回收一点。拿来听咬字，留一点贝斯也许没什么关系。要放进另一首曲子里，残留的鼓点可就会跟新节奏打架。</p>
-<p>满意后再把效果用到副本上，原曲留着。下次换一首歌，先找那十秒钟，往往比记住上一首歌的参数快。</p>
-<p><a href="https://helpx.adobe.com/audition/desktop/effects-reference/stereo-imagery-effects.html">Adobe 关于立体声声像效果的说明</a></p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>后期处理</tag>
-        <tag>Audition</tag>
-        <tag>Adobe</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>五次数据结构作业，五种排队方法</title>
     <url>/2016/10/24/CIS-22C-Labs/</url>
     <content><![CDATA[<p>2016 年秋天，De Anza College，Delia 老师的 CIS 22C。最早这页把五次 Lab 的代码从头贴到了尾。想找一个函数，滚动条得小心翼翼地拖。</p>
@@ -307,6 +263,30 @@
       <tags>
         <tag>C++</tag>
         <tag>数据结构</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Bilibili Danmu in a Mac Terminal</title>
+    <url>/2016/06/09/BiliBili-live-Danmu-on-Mac-OS-X/</url>
+    <content><![CDATA[<p>I wanted to watch a Bilibili stream on my Mac and keep the comments somewhere I could actually read them. The video already had a window. For the comments, a few lines in Terminal would do.</p>
+<p>Back in 2016, a lot of the tools I found assumed a Windows desktop. Then I came across <a href="https://github.com/OctavianLee/Barrage">Octavian Lee’s Barrage project</a>. It was a Python program with a text menu. That menu was just about all the interface I needed.</p>
+<h2 id="A-room-number-and-two-choices"><a href="#A-room-number-and-two-choices" class="headerlink" title="A room number and two choices"></a>A room number and two choices</h2><p>The original setup notes fit on three lines. They belong to the version of the project I had at the time. Bilibili’s interfaces have changed since then, so I would check the project’s own instructions before trying a recent checkout.</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> path/to/Barrage</span><br><span class="line">python3 -m pip install -r requirements.txt</span><br><span class="line">python3 main.py</span><br></pre></td></tr></table></figure>
+
+<p>Option 1 asked for a room number. Once the connection was up, comments appeared as people sent them. Every five seconds the client printed another viewer count.</p>
+<p>Option 2 tried to sign in and send comments. I had much less luck with that one. A working feed told me I could read the room. It told me very little about whether the sign-in code still worked.</p>
+<h2 id="The-quiet-room-problem"><a href="#The-quiet-room-problem" class="headerlink" title="The quiet room problem"></a>The quiet room problem</h2><p>Imagine testing the client in a room where nobody has anything to say. Ten seconds go by. The cursor sits there. Did the connection drop?</p>
+<p>This is where that slightly repetitive viewer count earns its line on the screen. Two updates have come in while you’ve been wondering. At least part of the client is still talking to the service. Try a busier room next, before spending an afternoon reinstalling Python.</p>
+<p>A terminal also gives you a small luxury that comments flying across a video don’t. Miss a joke and you can scroll back up.</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>Bilibili</tag>
+        <tag>直播</tag>
+        <tag>弹幕</tag>
+        <tag>科技</tag>
       </tags>
   </entry>
   <entry>
@@ -376,6 +356,26 @@
       </tags>
   </entry>
   <entry>
+    <title>给老 A4 换一块彩色仪表屏？</title>
+    <url>/2016/10/29/Audi-B6-A4-%E5%BD%A9%E8%89%B2%E4%B8%AD%E6%8E%A7%E5%B1%8F%E5%B9%95/</url>
+    <content><![CDATA[<p>在 YouTube 看见一辆老款 B6 A4，仪表中间那块小屏幕变成了彩色，还多了几页自检信息。第一反应很简单，我也想要一个。打开 eBay 翻了一圈，没找到。</p>
+<h2 id="先看方向盘后面"><a href="#先看方向盘后面" class="headerlink" title="先看方向盘后面"></a>先看方向盘后面</h2><p>最初把这篇叫作“彩色中控屏幕”。真拿这几个字去搜，很容易翻出一大堆导航主机。视频里让我停下来看的那一块，在转速表和速度表之间。</p>
+<p><a href="https://www.youtube.com/watch?v=x4rM9b3M8FY">看当年收藏的 Color MFA 演示 ↗</a></p>
+<p>再看一遍，可以先不管颜色，留意一下显示顺序。刚通电时出现什么，哪些信息一直留在屏幕边上，切到下一页时又有哪些数字跟着变。这几秒钟比一张亮着屏幕的商品图讲得多。</p>
+<h2 id="留下两个找得到它的名字"><a href="#留下两个找得到它的名字" class="headerlink" title="留下两个找得到它的名字"></a>留下两个找得到它的名字</h2><p>一个是 AutoPilot 的 ColorMFA，另一个是 Drive2 上的 MultiMFA。当时是顺着这两个名字找下去的。旧主页已经不容易打开，补一份能看清仪表背面的 <a href="https://www.colormfa.ru/download/A48E_ColorMFA_Install_Guide.pdf">A4 8E 图解资料（PDF）</a>。</p>
+<p>要真有一套摆在面前，我最想先看的是背面。原车仪表的编号对不对，插头怎么接，原来的警告信息还能不能完整显示。卖家把正面拍得越漂亮，越容易忘了问这几件事。</p>
+<p>手里留下来的只有视频和这两个名字。等哪天有了自己的装车照片，再把问号拿掉。</p>
+]]></content>
+      <categories>
+        <category>汽车</category>
+      </categories>
+      <tags>
+        <tag>Audi</tag>
+        <tag>A4</tag>
+        <tag>B6</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>给 HP Veer 一张新 SIM 卡，然后呢？</title>
     <url>/2016/11/08/HP-Veer-Project-Fi-%E6%9E%AF%E6%9C%A8%E9%80%A2%E6%98%A5/</url>
     <content><![CDATA[<p>2016 年这篇的标题问，HP Veer 加上 Project Fi，能不能枯木逢春？正文倒是干脆得很，总共两句。</p>
@@ -402,28 +402,6 @@
       </tags>
   </entry>
   <entry>
-    <title>密码被改以后，服务器还在替谁工作</title>
-    <url>/2016/11/26/HttpDoser-Python-%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD/</url>
-    <content><![CDATA[<p>网站还没收拾妥当，先有人替我改了密码。更麻烦的是，这台主机还被拿去向别的网站发起了大量请求。</p>
-<p>当年写这篇时，注意力几乎全让对方留下的那个 Python 文件吸引走了。名字叫 HttpDoser。现在把脚本从页面里拿掉，反倒能看清当时漏问的一个问题。</p>
-<blockquote>
-<p>从什么时候开始，这台机器做的事已经不由我决定了？</p>
-</blockquote>
-<h2 id="旧笔记能回答的部分"><a href="#旧笔记能回答的部分" class="headerlink" title="旧笔记能回答的部分"></a>旧笔记能回答的部分</h2><p>账户密码被改，主机上出现了不属于网站的文件，机器还参与了对外的拒绝服务攻击。这些事足够说明主机已经失守。当时怀疑密码太简单，可惜没有一条完整的登录时间线，能把最初进入的方式和后来的动作接起来。</p>
-<p>从文件的名字猜得出它大概拿来做什么。至于同一段时间还有谁登录过，别处有没有留下访问权限，一个文件回答不了。</p>
-<h2 id="如果再收拾一次现场"><a href="#如果再收拾一次现场" class="headerlink" title="如果再收拾一次现场"></a>如果再收拾一次现场</h2><p>先通过服务商控制台隔离受影响的主机，阻止它继续往外发流量。记下时间、时区和告警内容，按服务商的方式保留快照及登录、网络记录，别急着把可疑文件删掉。</p>
-<p>接下来换一台可信的设备，检查管理账号，撤销异常会话，轮换这台机器能接触到的密码、密钥和令牌。恢复时用可信的干净镜像重建，核对备份，修补入口，再观察登录和出站流量。</p>
-<p>这些是重新整理时补上的处置思路，可以对照 <a href="https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf">CISA 的事件响应手册</a> 阅读。当年的笔记没有记下完整的恢复过程。</p>
-<h2 id="给博客多留一份什么"><a href="#给博客多留一份什么" class="headerlink" title="给博客多留一份什么"></a>给博客多留一份什么</h2><p>除了文章和图片，我会再留一张纸。上面写服务商的控制台从哪里进、备份存在哪里、上一次恢复测试是哪一天。机器真进不去的时候，放在那台机器上的操作说明，也会跟着一起进不去。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>网络安全</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>以前写完一篇博客，还得打开两个窗口</title>
     <url>/2016/11/22/Hexo-With-Cyberduck-Blog-Post/</url>
     <content><![CDATA[<p>这篇发出去的时候，博客还住在自己的 Linux 服务器上。写完文章按下保存，读者那边可不会跟着多出一个字。中间还隔着两个窗口。</p>
@@ -439,6 +417,27 @@
       <categories>
         <category>技术</category>
       </categories>
+  </entry>
+  <entry>
+    <title>第一次把 Irvine32 链接起来</title>
+    <url>/2016/11/20/Kip-Irvine-Developing-Environment-Setup/</url>
+    <content><![CDATA[<p>刚开始学汇编，程序还没写几句，先得学会读一屏英文报错。我用的是 Kip Irvine 的 <em>Assembly Language for x86 Processors</em> 第七版，课堂环境是 Visual Studio 2015，这里只讲当时的 32 位练习。</p>
+<h2 id="把第一份能跑的工程留下"><a href="#把第一份能跑的工程留下" class="headerlink" title="把第一份能跑的工程留下"></a>把第一份能跑的工程留下</h2><p>当年教程把示例装在 <code>C:\Irvine</code>，工程里的不少路径跟着这个目录走。拿到配套文件，先打开老师给的 32 位示例工程，确认目标平台为 Win32 或 x86，原样构建一次。第一份能跑的工程，值得单独留一份。</p>
+<p>再复制一份做练习。下面这几行要放在已经配好 Irvine32 的工程里。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">INCLUDE Irvine32.inc</span><br><span class="line">.code</span><br><span class="line">main PROC</span><br><span class="line">    mov eax, 42</span><br><span class="line">    call WriteDec</span><br><span class="line">    call Crlf</span><br><span class="line">    exit</span><br><span class="line">main ENDP</span><br><span class="line">END main</span><br></pre></td></tr></table></figure>
+
+<p>让窗口里只出现一个 42。把数字改成 43，重新构建。如果输出跟着变了，就知道刚才打开的源文件和运行的程序是同一份。</p>
+<h2 id="看错误发生在哪一步"><a href="#看错误发生在哪一步" class="headerlink" title="看错误发生在哪一步"></a>看错误发生在哪一步</h2><p><strong>打不开 Irvine32.inc</strong>　汇编器连声明都还没读到。先检查文件在不在，再看包含目录是不是仍指向另一台机器上的路径。</p>
+<p><strong>找不到 Irvine32.lib</strong>　前面可能已经顺利生成了目标文件，接下来是链接器在找库。查库目录、附加依赖项和目标平台，这时反复改 mov 那一行没有用。</p>
+<h2 id="教材旁边的书签"><a href="#教材旁边的书签" class="headerlink" title="教材旁边的书签"></a>教材旁边的书签</h2><p>旧版教材的 ISBN 是 0133769402，还有一段<a href="https://www.youtube.com/watch?v=9e1ER2o83N0">当年的演示视频</a>。用不同版本的 Visual Studio 时，从 <a href="https://asmirvine.com/">Irvine 的配套资料</a>找对应的示例工程，别拿十年前的安装路径和新界面逐项对照。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>Assembly</tag>
+        <tag>Environment</tag>
+      </tags>
   </entry>
   <entry>
     <title>住在洛杉矶，先算一星期的路</title>
@@ -488,27 +487,6 @@
       </tags>
   </entry>
   <entry>
-    <title>第一次把 Irvine32 链接起来</title>
-    <url>/2016/11/20/Kip-Irvine-Developing-Environment-Setup/</url>
-    <content><![CDATA[<p>刚开始学汇编，程序还没写几句，先得学会读一屏英文报错。我用的是 Kip Irvine 的 <em>Assembly Language for x86 Processors</em> 第七版，课堂环境是 Visual Studio 2015，这里只讲当时的 32 位练习。</p>
-<h2 id="把第一份能跑的工程留下"><a href="#把第一份能跑的工程留下" class="headerlink" title="把第一份能跑的工程留下"></a>把第一份能跑的工程留下</h2><p>当年教程把示例装在 <code>C:\Irvine</code>，工程里的不少路径跟着这个目录走。拿到配套文件，先打开老师给的 32 位示例工程，确认目标平台为 Win32 或 x86，原样构建一次。第一份能跑的工程，值得单独留一份。</p>
-<p>再复制一份做练习。下面这几行要放在已经配好 Irvine32 的工程里。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">INCLUDE Irvine32.inc</span><br><span class="line">.code</span><br><span class="line">main PROC</span><br><span class="line">    mov eax, 42</span><br><span class="line">    call WriteDec</span><br><span class="line">    call Crlf</span><br><span class="line">    exit</span><br><span class="line">main ENDP</span><br><span class="line">END main</span><br></pre></td></tr></table></figure>
-
-<p>让窗口里只出现一个 42。把数字改成 43，重新构建。如果输出跟着变了，就知道刚才打开的源文件和运行的程序是同一份。</p>
-<h2 id="看错误发生在哪一步"><a href="#看错误发生在哪一步" class="headerlink" title="看错误发生在哪一步"></a>看错误发生在哪一步</h2><p><strong>打不开 Irvine32.inc</strong>　汇编器连声明都还没读到。先检查文件在不在，再看包含目录是不是仍指向另一台机器上的路径。</p>
-<p><strong>找不到 Irvine32.lib</strong>　前面可能已经顺利生成了目标文件，接下来是链接器在找库。查库目录、附加依赖项和目标平台，这时反复改 mov 那一行没有用。</p>
-<h2 id="教材旁边的书签"><a href="#教材旁边的书签" class="headerlink" title="教材旁边的书签"></a>教材旁边的书签</h2><p>旧版教材的 ISBN 是 0133769402，还有一段<a href="https://www.youtube.com/watch?v=9e1ER2o83N0">当年的演示视频</a>。用不同版本的 Visual Studio 时，从 <a href="https://asmirvine.com/">Irvine 的配套资料</a>找对应的示例工程，别拿十年前的安装路径和新界面逐项对照。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>Assembly</tag>
-        <tag>Environment</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>用四行命令跑起 C++</title>
     <url>/2016/10/28/MacOS-%E9%87%8C%E9%9D%A2%E7%9A%84%E4%B8%80%E4%B8%AA%E7%AE%80%E6%98%93C-%E7%BC%96%E8%AF%91%E5%99%A8/</url>
     <content><![CDATA[<p>临时给人演示十来行 C++，有时候新建工程比写程序还费事。打开 Mac 的 Terminal，挑个空文件夹，一屏就能放下整个过程。</p>
@@ -534,6 +512,28 @@
       <tags>
         <tag>C++</tag>
         <tag>MacOS</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Windows 10 里，为什么只有这个软件是乱码</title>
+    <url>/2016/11/22/Windows-10-Chinese-Display-Error-Fix/</url>
+    <content><![CDATA[<p>浏览器里能读中文，复制到记事本里也能读。偏偏双击一个老软件，菜单、对话框、安装向导全变成了奇怪的符号。第一反应是去装中文语言包，点进去才发现，中文早就在列表里了。</p>
+<h2 id="先挑一句有问题的文字"><a href="#先挑一句有问题的文字" class="headerlink" title="先挑一句有问题的文字"></a>先挑一句有问题的文字</h2><p>要是只有某个老程序的菜单出了问题，可以先看非 Unicode 程序使用的系统区域设置。要是只有手里这一份文本在编辑器里读不通，先用副本试试按原编码重新打开。两种情况长得很像，动手的地方却差得很远。</p>
+<h2 id="路径一，旧程序怎样读文字"><a href="#路径一，旧程序怎样读文字" class="headerlink" title="路径一，旧程序怎样读文字"></a>路径一，旧程序怎样读文字</h2><p>这是旧版 Windows 10 的控制面板。在 Clock, Language, and Region 里打开 Region。第一页管日期和数字格式，我们要找的是后面的 Administrative。</p>
+<p><img src="/images/WindowsLanguageSetting/1.jpg" alt="从控制面板进入时钟、语言和区域"><br><img src="/images/WindowsLanguageSetting/2.png" alt="在区域设置入口打开 Region"><br><img src="/images/WindowsLanguageSetting/3.png" alt="Region 窗口默认显示格式设置"><br><img src="/images/WindowsLanguageSetting/4.png" alt="切到 Administrative，找到非 Unicode 程序的语言"></p>
+<p>记下原来的选项，再打开 Change system locale。按软件原来使用的语言选择相应区域，保存工作，按系统提示重启。这个选项会影响其他旧程序，改完记得把平时用的那几个也打开看一眼。</p>
+<p><img src="/images/WindowsLanguageSetting/5.png" alt="当前系统区域设置"><br><img src="/images/WindowsLanguageSetting/6.png" alt="从列表中选择程序所用的语言区域"></p>
+<h2 id="路径二，给自己添加一门语言"><a href="#路径二，给自己添加一门语言" class="headerlink" title="路径二，给自己添加一门语言"></a>路径二，给自己添加一门语言</h2><p>如果需要的是输入中文，或者想换界面语言，再回到 Language 页面找 Add a language。用这条路径添加语言，和给一个旧程序指定默认编码是两件事。</p>
+<p><img src="/images/WindowsLanguageSetting/7.png" alt="在控制面板中搜索 Language"><br><img src="/images/WindowsLanguageSetting/8.png" alt="语言偏好列表里的添加语言入口"></p>
+<p>最后还是打开最初那个软件，找回同一句菜单文字。它读得通，才算修到了地方。</p>
+<p><a href="https://learn.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-international-core-systemlocale">Microsoft 对 SystemLocale 的说明</a></p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>Windows</tag>
+        <tag>故障</tag>
       </tags>
   </entry>
   <entry>
@@ -571,28 +571,6 @@
       <categories>
         <category>技术</category>
       </categories>
-  </entry>
-  <entry>
-    <title>Windows 10 里，为什么只有这个软件是乱码</title>
-    <url>/2016/11/22/Windows-10-Chinese-Display-Error-Fix/</url>
-    <content><![CDATA[<p>浏览器里能读中文，复制到记事本里也能读。偏偏双击一个老软件，菜单、对话框、安装向导全变成了奇怪的符号。第一反应是去装中文语言包，点进去才发现，中文早就在列表里了。</p>
-<h2 id="先挑一句有问题的文字"><a href="#先挑一句有问题的文字" class="headerlink" title="先挑一句有问题的文字"></a>先挑一句有问题的文字</h2><p>要是只有某个老程序的菜单出了问题，可以先看非 Unicode 程序使用的系统区域设置。要是只有手里这一份文本在编辑器里读不通，先用副本试试按原编码重新打开。两种情况长得很像，动手的地方却差得很远。</p>
-<h2 id="路径一，旧程序怎样读文字"><a href="#路径一，旧程序怎样读文字" class="headerlink" title="路径一，旧程序怎样读文字"></a>路径一，旧程序怎样读文字</h2><p>这是旧版 Windows 10 的控制面板。在 Clock, Language, and Region 里打开 Region。第一页管日期和数字格式，我们要找的是后面的 Administrative。</p>
-<p><img src="/images/WindowsLanguageSetting/1.jpg" alt="从控制面板进入时钟、语言和区域"><br><img src="/images/WindowsLanguageSetting/2.png" alt="在区域设置入口打开 Region"><br><img src="/images/WindowsLanguageSetting/3.png" alt="Region 窗口默认显示格式设置"><br><img src="/images/WindowsLanguageSetting/4.png" alt="切到 Administrative，找到非 Unicode 程序的语言"></p>
-<p>记下原来的选项，再打开 Change system locale。按软件原来使用的语言选择相应区域，保存工作，按系统提示重启。这个选项会影响其他旧程序，改完记得把平时用的那几个也打开看一眼。</p>
-<p><img src="/images/WindowsLanguageSetting/5.png" alt="当前系统区域设置"><br><img src="/images/WindowsLanguageSetting/6.png" alt="从列表中选择程序所用的语言区域"></p>
-<h2 id="路径二，给自己添加一门语言"><a href="#路径二，给自己添加一门语言" class="headerlink" title="路径二，给自己添加一门语言"></a>路径二，给自己添加一门语言</h2><p>如果需要的是输入中文，或者想换界面语言，再回到 Language 页面找 Add a language。用这条路径添加语言，和给一个旧程序指定默认编码是两件事。</p>
-<p><img src="/images/WindowsLanguageSetting/7.png" alt="在控制面板中搜索 Language"><br><img src="/images/WindowsLanguageSetting/8.png" alt="语言偏好列表里的添加语言入口"></p>
-<p>最后还是打开最初那个软件，找回同一句菜单文字。它读得通，才算修到了地方。</p>
-<p><a href="https://learn.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-international-core-systemlocale">Microsoft 对 SystemLocale 的说明</a></p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>Windows</tag>
-        <tag>故障</tag>
-      </tags>
   </entry>
   <entry>
     <title>加州五号公路，从早到晚</title>
@@ -639,6 +617,33 @@
       </tags>
   </entry>
   <entry>
+    <title>树莓派上的 Chromium，旧安装单还能用吗</title>
+    <url>/2016/09/21/%E4%B8%BA%E6%A0%91%E8%8E%93%E6%B4%BE%E5%AE%89%E8%A3%85Chromeium/</url>
+    <content><![CDATA[<p>当年换浏览器的理由朴素得很。树莓派已经能开网页，偏偏想看的那几个页面用起来不顺手。于是想把 Chromium 装上去。</p>
+<p>旧文里最占地方的是三行下载地址。把开头那一大截删掉，剩下的文件名排在一起，反倒容易看清当年装了什么。</p>
+<h2 id="把文件名从右往左读"><a href="#把文件名从右往左读" class="headerlink" title="把文件名从右往左读"></a>把文件名从右往左读</h2><ul>
+<li><strong>chromium-browser</strong> 是浏览器本身，旧包末尾写着 armhf。</li>
+<li><strong>chromium-browser-l10n</strong> 放本地化资源，那一份的架构标的是 all。</li>
+<li><strong>chromium-codecs-ffmpeg-extra</strong> 是配套的媒体编解码包，后面又出现了 armhf。</li>
+</ul>
+<p>三份文件中间都夹着 45.0.2454.85。把这些名字记下来就够了。那套第三方下载里的版本太老，别再拿来当日常浏览器。</p>
+<h2 id="先问树莓派自己"><a href="#先问树莓派自己" class="headerlink" title="先问树莓派自己"></a>先问树莓派自己</h2><p>在使用 APT 的 Raspberry Pi OS 上，可以先看系统版本、架构和软件源里有什么。这三行只查询信息。</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cat</span> /etc/os-release</span><br><span class="line">dpkg --print-architecture</span><br><span class="line">apt-cache search <span class="string">&#x27;^chromium&#x27;</span></span><br></pre></td></tr></table></figure>
+
+<p>在结果里挑出浏览器本体的包名，再用 <code>apt-cache policy 包名</code> 查看候选版本和来源。如果发行版仓库提供的包名就是 chromium，安装命令才是 <code>sudo apt install chromium</code>。找不到候选版本，先回去核对系统版本和软件源。</p>
+<h2 id="再打开原来那个网页"><a href="#再打开原来那个网页" class="headerlink" title="再打开原来那个网页"></a>再打开原来那个网页</h2><p>浏览器能启动，只过了第一关。当初是哪一页排版挤在一起，哪段视频播不了，就回到那一页再试一次。有声没画面和整页都卡，接下来要查的地方也不一样。</p>
+<p><a href="https://www.raspberrypi.com/documentation/computers/os.html">Raspberry Pi OS 的软件包管理说明</a>比一串固定的安装包地址耐用得多。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>Linux</tag>
+        <tag>树莓派</tag>
+        <tag>教程</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>一台 MacBook，两张网卡，三段连接</title>
     <url>/2016/09/15/%E4%BD%BF%E7%94%A8%E7%8E%B0%E6%9C%89%E6%97%A0%E7%BA%BF%E7%BD%91%E7%BB%9C%E8%BF%9B%E8%A1%8CWi-Fi%E4%BA%8C%E7%BA%A7%E4%B8%AD%E7%BB%A7%E6%96%B9%E6%A1%88/</url>
     <content><![CDATA[<p>一次出门，MacBook 已经连上 Wi-Fi，手边还有 Android 和 iOS 设备。突然有点好奇，要是这台电脑再多一张无线网卡，一张负责接收，另一张负责把自己的网络分享出来，中间得绕多少道弯？</p>
@@ -682,30 +687,23 @@
       </tags>
   </entry>
   <entry>
-    <title>树莓派上的 Chromium，旧安装单还能用吗</title>
-    <url>/2016/09/21/%E4%B8%BA%E6%A0%91%E8%8E%93%E6%B4%BE%E5%AE%89%E8%A3%85Chromeium/</url>
-    <content><![CDATA[<p>当年换浏览器的理由朴素得很。树莓派已经能开网页，偏偏想看的那几个页面用起来不顺手。于是想把 Chromium 装上去。</p>
-<p>旧文里最占地方的是三行下载地址。把开头那一大截删掉，剩下的文件名排在一起，反倒容易看清当年装了什么。</p>
-<h2 id="把文件名从右往左读"><a href="#把文件名从右往左读" class="headerlink" title="把文件名从右往左读"></a>把文件名从右往左读</h2><ul>
-<li><strong>chromium-browser</strong> 是浏览器本身，旧包末尾写着 armhf。</li>
-<li><strong>chromium-browser-l10n</strong> 放本地化资源，那一份的架构标的是 all。</li>
-<li><strong>chromium-codecs-ffmpeg-extra</strong> 是配套的媒体编解码包，后面又出现了 armhf。</li>
-</ul>
-<p>三份文件中间都夹着 45.0.2454.85。把这些名字记下来就够了。那套第三方下载里的版本太老，别再拿来当日常浏览器。</p>
-<h2 id="先问树莓派自己"><a href="#先问树莓派自己" class="headerlink" title="先问树莓派自己"></a>先问树莓派自己</h2><p>在使用 APT 的 Raspberry Pi OS 上，可以先看系统版本、架构和软件源里有什么。这三行只查询信息。</p>
-<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cat</span> /etc/os-release</span><br><span class="line">dpkg --print-architecture</span><br><span class="line">apt-cache search <span class="string">&#x27;^chromium&#x27;</span></span><br></pre></td></tr></table></figure>
-
-<p>在结果里挑出浏览器本体的包名，再用 <code>apt-cache policy 包名</code> 查看候选版本和来源。如果发行版仓库提供的包名就是 chromium，安装命令才是 <code>sudo apt install chromium</code>。找不到候选版本，先回去核对系统版本和软件源。</p>
-<h2 id="再打开原来那个网页"><a href="#再打开原来那个网页" class="headerlink" title="再打开原来那个网页"></a>再打开原来那个网页</h2><p>浏览器能启动，只过了第一关。当初是哪一页排版挤在一起，哪段视频播不了，就回到那一页再试一次。有声没画面和整页都卡，接下来要查的地方也不一样。</p>
-<p><a href="https://www.raspberrypi.com/documentation/computers/os.html">Raspberry Pi OS 的软件包管理说明</a>比一串固定的安装包地址耐用得多。</p>
+    <title>公共 Wi-Fi 到点了，为什么还显示已连接？</title>
+    <url>/2016/09/20/%E7%AA%81%E7%A0%B4%E9%99%90%E5%88%B6%E6%97%B6%E9%95%BF%E4%BD%BF%E7%94%A8Wi-Fi/</url>
+    <content><![CDATA[<p>2016 年给这篇起了一个雄心勃勃的标题，点进来，正文只有“暂时还没有写好……”几个字。倒很像公共 Wi-Fi 用到一半的情形。右上角信号还是满的，下一页却怎么也等不来。</p>
+<p>如果把题目缩小一点，有个更有意思的问题。时间都到了，为什么电脑还说自己连着？</p>
+<h2 id="那几道弧线能告诉你什么"><a href="#那几道弧线能告诉你什么" class="headerlink" title="那几道弧线能告诉你什么"></a>那几道弧线能告诉你什么</h2><p>设备和附近的无线接入点还保持着连接，屏幕上就可能依然有 Wi-Fi 图标。往外访问网页又是另外一件事。有的网络还要先经过一个欢迎页，确认使用条款，或者用自己的账号登录。</p>
+<p>所以倒计时走完，先看欢迎页写的是什么。一次会话结束、当天额度用完、账号需要重新登录，接下来的处理各不相同。</p>
+<h2 id="把提示里的单位读完"><a href="#把提示里的单位读完" class="headerlink" title="把提示里的单位读完"></a>把提示里的单位读完</h2><p>假设页面只写“免费一小时”。是登录起连续算一小时，还是一天里累计一小时？中间合上电脑去吃顿饭，回来能不能接着用？这些小字往往比那个很大的 60 更值得看。</p>
+<p>有重新登录入口，就按页面提示续用。有明确的使用上限，可以问服务台有没有访客时段或延长选项。赶着交作业，先保存本地副本，必要时切回自己的手机热点。</p>
+<h2 id="最后一页留给谁"><a href="#最后一页留给谁" class="headerlink" title="最后一页留给谁"></a>最后一页留给谁</h2><p>要是剩下五分钟，文档还在浏览器里没交，最想知道的大概也不是信号有几格。上传有没有结束，系统有没有回执，手里有没有留一份能重新提交的文件。这三件事确认以后，再让倒计时慢慢走完。</p>
 ]]></content>
       <categories>
         <category>技术</category>
       </categories>
       <tags>
-        <tag>Linux</tag>
-        <tag>树莓派</tag>
-        <tag>教程</tag>
+        <tag>Wi-Fi</tag>
+        <tag>无线网络</tag>
+        <tag>公共网络</tag>
       </tags>
   </entry>
   <entry>
@@ -733,23 +731,25 @@
       </tags>
   </entry>
   <entry>
-    <title>公共 Wi-Fi 到点了，为什么还显示已连接？</title>
-    <url>/2016/09/20/%E7%AA%81%E7%A0%B4%E9%99%90%E5%88%B6%E6%97%B6%E9%95%BF%E4%BD%BF%E7%94%A8Wi-Fi/</url>
-    <content><![CDATA[<p>2016 年给这篇起了一个雄心勃勃的标题，点进来，正文只有“暂时还没有写好……”几个字。倒很像公共 Wi-Fi 用到一半的情形。右上角信号还是满的，下一页却怎么也等不来。</p>
-<p>如果把题目缩小一点，有个更有意思的问题。时间都到了，为什么电脑还说自己连着？</p>
-<h2 id="那几道弧线能告诉你什么"><a href="#那几道弧线能告诉你什么" class="headerlink" title="那几道弧线能告诉你什么"></a>那几道弧线能告诉你什么</h2><p>设备和附近的无线接入点还保持着连接，屏幕上就可能依然有 Wi-Fi 图标。往外访问网页又是另外一件事。有的网络还要先经过一个欢迎页，确认使用条款，或者用自己的账号登录。</p>
-<p>所以倒计时走完，先看欢迎页写的是什么。一次会话结束、当天额度用完、账号需要重新登录，接下来的处理各不相同。</p>
-<h2 id="把提示里的单位读完"><a href="#把提示里的单位读完" class="headerlink" title="把提示里的单位读完"></a>把提示里的单位读完</h2><p>假设页面只写“免费一小时”。是登录起连续算一小时，还是一天里累计一小时？中间合上电脑去吃顿饭，回来能不能接着用？这些小字往往比那个很大的 60 更值得看。</p>
-<p>有重新登录入口，就按页面提示续用。有明确的使用上限，可以问服务台有没有访客时段或延长选项。赶着交作业，先保存本地副本，必要时切回自己的手机热点。</p>
-<h2 id="最后一页留给谁"><a href="#最后一页留给谁" class="headerlink" title="最后一页留给谁"></a>最后一页留给谁</h2><p>要是剩下五分钟，文档还在浏览器里没交，最想知道的大概也不是信号有几格。上传有没有结束，系统有没有回执，手里有没有留一份能重新提交的文件。这三件事确认以后，再让倒计时慢慢走完。</p>
+    <title>密码被改以后，服务器还在替谁工作</title>
+    <url>/2016/11/26/HttpDoser-Python-%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD/</url>
+    <content><![CDATA[<p>网站还没收拾妥当，先有人替我改了密码。更麻烦的是，这台主机还被拿去向别的网站发起了大量请求。</p>
+<p>当年写这篇时，注意力几乎全让对方留下的那个 Python 文件吸引走了。名字叫 HttpDoser。现在把脚本从页面里拿掉，反倒能看清当时漏问的一个问题。</p>
+<blockquote>
+<p>从什么时候开始，这台机器做的事已经不由我决定了？</p>
+</blockquote>
+<h2 id="旧笔记能回答的部分"><a href="#旧笔记能回答的部分" class="headerlink" title="旧笔记能回答的部分"></a>旧笔记能回答的部分</h2><p>账户密码被改，主机上出现了不属于网站的文件，机器还参与了对外的拒绝服务攻击。这些事足够说明主机已经失守。当时怀疑密码太简单，可惜没有一条完整的登录时间线，能把最初进入的方式和后来的动作接起来。</p>
+<p>从文件的名字猜得出它大概拿来做什么。至于同一段时间还有谁登录过，别处有没有留下访问权限，一个文件回答不了。</p>
+<h2 id="如果再收拾一次现场"><a href="#如果再收拾一次现场" class="headerlink" title="如果再收拾一次现场"></a>如果再收拾一次现场</h2><p>先通过服务商控制台隔离受影响的主机，阻止它继续往外发流量。记下时间、时区和告警内容，按服务商的方式保留快照及登录、网络记录，别急着把可疑文件删掉。</p>
+<p>接下来换一台可信的设备，检查管理账号，撤销异常会话，轮换这台机器能接触到的密码、密钥和令牌。恢复时用可信的干净镜像重建，核对备份，修补入口，再观察登录和出站流量。</p>
+<p>这些是重新整理时补上的处置思路，可以对照 <a href="https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf">CISA 的事件响应手册</a> 阅读。当年的笔记没有记下完整的恢复过程。</p>
+<h2 id="给博客多留一份什么"><a href="#给博客多留一份什么" class="headerlink" title="给博客多留一份什么"></a>给博客多留一份什么</h2><p>除了文章和图片，我会再留一张纸。上面写服务商的控制台从哪里进、备份存在哪里、上一次恢复测试是哪一天。机器真进不去的时候，放在那台机器上的操作说明，也会跟着一起进不去。</p>
 ]]></content>
       <categories>
         <category>技术</category>
       </categories>
       <tags>
-        <tag>Wi-Fi</tag>
-        <tag>无线网络</tag>
-        <tag>公共网络</tag>
+        <tag>网络安全</tag>
       </tags>
   </entry>
 </search>
