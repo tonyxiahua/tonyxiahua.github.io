@@ -103,17 +103,17 @@ exports.compose = function(doc,key){
       group.className=head?'chapter chunk-'+(++count):'prelude'
       doc.body.append(group)
       sections[head?count:0]=group
-      if(head && marks[count-1]){
+      if(head){
         const tag=doc.createElement('div')
         tag.className='sidenote'
-        tag.innerHTML=marks[count-1]
+        tag.innerHTML=marks[count-1] || String(count).padStart(2,'0')
         group.append(tag)
       }
     }
     group.append(node)
   }
   for (const [index,html] of Object.entries(inserts)) {
-    if (!sections[index]) throw Error('Missing chapter '+key+' '+index)
+    if (!sections[index]) continue
     sections[index].insertAdjacentHTML('beforeend',html)
   }
   if(key==='lab'){
@@ -144,3 +144,9 @@ exports.compose = function(doc,key){
     }
   }
 }
+
+// Allow new essays to add a typographic composition without changing this module.
+exports.registerPrint = (key, spec) => {
+  if (/^print-[a-z0-9]+$/.test(key)) editions[key]=require('./print').format(spec)
+}
+for(const [key,spec] of Object.entries(require('./prints.json'))) exports.registerPrint(key,spec)

@@ -166,3 +166,9 @@ exports.print = (name,kind='ink')=>{
   const {w,h,art}=entry
   return `<svg class="lettering ${kind} lt-${name}" viewBox="0 0 ${w} ${h}" aria-hidden="true" focusable="false">${art}</svg>`
 }
+
+// Allow new essays to add a typographic composition without changing this module.
+exports.registerPrint = (key, spec) => {
+  if (/^print-[a-z0-9]+$/.test(key)) marks[key]=require('./print').format(spec)
+}
+for(const [key,spec] of Object.entries(require('./prints.json'))) exports.registerPrint(key,spec)
