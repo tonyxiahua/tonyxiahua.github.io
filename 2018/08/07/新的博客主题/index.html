@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story topline spine" data-edition="move" style="--tone:#c23b22">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E9%9A%8F%E7%AC%94/"><strong>随笔</strong></a><i></i><time datetime="2018-08-07">2018.08.07</time></div>
     <h1 lang="zh-CN"><span>转学的暑假，</span><span>给博客搬了个家</span></h1>
-    <p>从社区大学毕业，离 UC 开学还有一段空档。先关掉服务器，再把这些年写下的东西放回网上。</p>
+    <p class="deck">从社区大学毕业，离 UC 开学还有一段空档。先关掉服务器，再把这些年写下的东西放回网上。</p>
+    <svg class="lettering ink lt-move" viewBox="0 0 620 268" aria-hidden="true" focusable="false"><text class="lt-serif" x="10" y="193" font-size="207" textLength="480" lengthAdjust="spacingAndGlyphs" fill="#201f1b">public</text><path d="M495 217 581 19h32l-88 198Z" fill="#e64021" fill-rule="evenodd"/><path d="M15 241H571m-19-17 20 17-20 17" fill="none" stroke="#e64021" stroke-width="7" /><text class="lt-mono" x="18" y="25" font-size="15" textLength="117" lengthAdjust="spacingAndGlyphs" fill="#e64021">01   LOCAL</text><text class="lt-mono" x="380" y="25" font-size="15" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#e64021">02   PAGES</text></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,21 +51,21 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%8B%E4%B8%80%E9%97%B4%E6%88%BF%E5%AD%90%E9%87%8C%E6%94%BE%E4%B8%8D%E4%B8%8B%E6%9C%BA%E6%88%BF"><span class="toc-text">下一间房子里放不下机房</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%90%AC%E8%B5%B0%E7%9A%84%E6%98%AF-public-%E9%87%8C%E9%9D%A2%E7%9A%84%E6%96%87%E4%BB%B6"><span class="toc-text">搬走的是 public 里面的文件</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%BD%93%E6%97%B6%E9%80%89%E4%BA%86-NexT"><span class="toc-text">当时选了 NexT</span></a></li></ol></nav>
       <span>原载于 2018.08.07<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="zh-CN"><p>很久没维护这个博客了。我刚从社区大学毕业，转到 UC。中考完有个暑假，高考完也有个暑假，没想到转学还可以再放一次假。这几年里，数这一次最轻松。</p>
-<p>既然要搬家，先收拾一下那台不大好搬的服务器。</p>
-<h2 id="下一间房子里放不下机房"><a href="#下一间房子里放不下机房" class="headerlink" title="下一间房子里放不下机房"></a>下一间房子里放不下机房</h2><p>说机房有点夸张，反正以后住的地方多半不会给我留这么个位置。以前写完一篇文章，还得记得服务器在什么地方、怎么连上去，出了问题又从哪里看日志。树莓派也有自己的差事，拿它一直守着几篇静态网页，想想有点浪费。</p>
-<p>我还认真想过换 Ghost。想了一圈，又要找台服务器。免费用的东西陆续到期了，趁学生身份还在，先学学怎么少花一点运营费吧。</p>
-<h2 id="搬走的是-public-里面的文件"><a href="#搬走的是-public-里面的文件" class="headerlink" title="搬走的是 public 里面的文件"></a>搬走的是 public 里面的文件</h2><p>Hexo 有个好处，写的时候是一篇篇 Markdown，生成以后就是普通网页。以前用 Cyberduck 传到自己的机器上，这回把生成的文件交给 GitHub Pages。读者点进来，拿到的还是那篇文章。</p>
-<p>比较容易忘记搬的，反而是平时不大碰的东西。比如一篇旧文里写死的图片路径，或者朋友几年前收藏的那个地址。首页能打开，只能说明第一趟搬完了。随便找一篇两年前的文章，从中间点进去，图还在，前后两篇也接得上，这才算搬完。</p>
-<h2 id="当时选了-NexT"><a href="#当时选了-NexT" class="headerlink" title="当时选了 NexT"></a>当时选了 NexT</h2><p>简洁，动画也挺好看。以前总想先把博客弄好再写东西，结果弄博客本身就够写好几篇了。从服务器到主题，这篇又没逃过。</p>
-<p>程序员假期也不能忘记开发东西！不过，下一篇还是写写洛杉矶吧。</p>
-</div>
+    <div class="reading">
+      <div class="body" lang="zh-CN">
+
+
+
+
+
+
+
+<div class="prelude"><p>很久没维护这个博客了。我刚从社区大学毕业，转到 UC。中考完有个暑假，高考完也有个暑假，没想到转学还可以再放一次假。这几年里，数这一次最轻松。</p><p>既然要搬家，先收拾一下那台不大好搬的服务器。</p></div><section class="chapter chunk-1"><div class="sidenote"><b>~/</b><small>SERVER</small></div><h2 id="下一间房子里放不下机房"><a href="#下一间房子里放不下机房" class="headerlink" title="下一间房子里放不下机房"></a>下一间房子里放不下机房</h2><p>说机房有点夸张，反正以后住的地方多半不会给我留这么个位置。以前写完一篇文章，还得记得服务器在什么地方、怎么连上去，出了问题又从哪里看日志。树莓派也有自己的差事，拿它一直守着几篇静态网页，想想有点浪费。</p><p>我还认真想过换 Ghost。想了一圈，又要找台服务器。免费用的东西陆续到期了，趁学生身份还在，先学学怎么少花一点运营费吧。</p></section><section class="chapter chunk-2"><div class="sidenote"><b>public/</b><small>HTML</small></div><h2 id="搬走的是-public-里面的文件"><a href="#搬走的是-public-里面的文件" class="headerlink" title="搬走的是 public 里面的文件"></a>搬走的是 public 里面的文件</h2><p>Hexo 有个好处，写的时候是一篇篇 Markdown，生成以后就是普通网页。以前用 Cyberduck 传到自己的机器上，这回把生成的文件交给 GitHub Pages。读者点进来，拿到的还是那篇文章。</p><p>比较容易忘记搬的，反而是平时不大碰的东西。比如一篇旧文里写死的图片路径，或者朋友几年前收藏的那个地址。首页能打开，只能说明第一趟搬完了。随便找一篇两年前的文章，从中间点进去，图还在，前后两篇也接得上，这才算搬完。</p><div class="inset sequence"><span>.md</span><span>hexo generate</span><span>public/</span><span>GitHub Pages</span></div></section><section class="chapter chunk-3"><div class="sidenote"><b>NexT</b><small>THEME</small></div><h2 id="当时选了-NexT"><a href="#当时选了-NexT" class="headerlink" title="当时选了 NexT"></a>当时选了 NexT</h2><p>简洁，动画也挺好看。以前总想先把博客弄好再写东西，结果弄博客本身就够写好几篇了。从服务器到主题，这篇又没逃过。</p><p>程序员假期也不能忘记开发东西！不过，下一篇还是写写洛杉矶吧。</p></section></div>
       <div class="end"><span>✳</span> Xia Hua <a href="/tags/hexo/">#hexo</a></div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2016/11/22/Hexo-With-Cyberduck-Blog-Post/"><span>继续阅读</span><b>以前写完一篇博客，还得打开两个窗口</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2016/11/22/Hexo-With-Cyberduck-Blog-Post/"><span>继续阅读</span><svg class="lettering preview lt-windows" viewBox="0 0 799 283" aria-hidden="true" focusable="false"><path d="M5 279V8h370v271ZM424 279V8h370v271ZM5 50H375M424 50H794" fill="none" stroke="#201f1b" stroke-width="6" /><text class="lt-bold" x="60" y="234" font-size="219" textLength="108" lengthAdjust="spacingAndGlyphs" fill="#a33913">/</text><text class="lt-mono" x="460" y="246" font-size="236" textLength="171" lengthAdjust="spacingAndGlyphs" fill="#a33913">></text><rect x="640" y="229" width="109" height="16" fill="#201f1b"/><text class="lt-mono" x="25" y="37" font-size="20" textLength="74" lengthAdjust="spacingAndGlyphs" fill="#201f1b">SFTP</text><text class="lt-mono" x="447" y="37" font-size="20" textLength="53" lengthAdjust="spacingAndGlyphs" fill="#201f1b">SSH</text><path d="M185 164h225l-24-24m24 24-24 24" fill="none" stroke="#a33913" stroke-width="10" /></svg><b>以前写完一篇博客，还得打开两个窗口</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>

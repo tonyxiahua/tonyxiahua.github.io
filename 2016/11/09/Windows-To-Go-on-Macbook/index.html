@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story letter notes" data-edition="drive" style="--tone:#184aa5">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E6%8A%80%E6%9C%AF/"><strong>技术</strong></a><i></i><time datetime="2016-11-09">2016.11.09</time></div>
     <h1 lang="zh-CN"><span>把 Windows 装在</span><span> MacBook 外面</span></h1>
-    <p>2014 款 MacBook Pro，舍不得分给 Windows 的内置 SSD，还有一只 USB 3.0 盘。回看 Windows To Go 的三个关口。</p>
+    <p class="deck">2014 款 MacBook Pro，舍不得分给 Windows 的内置 SSD，还有一只 USB 3.0 盘。回看 Windows To Go 的三个关口。</p>
+    <svg class="lettering ink lt-drive" viewBox="0 0 570 355" aria-hidden="true" focusable="false"><g transform="translate(16 66) skewY(-7)"><rect x="0" y="0" width="136" height="117" fill="#1652be"/><rect x="150" y="0" width="136" height="117" fill="#1652be"/><rect x="0" y="130" width="136" height="117" fill="#1652be"/><rect x="150" y="130" width="136" height="117" fill="#1652be"/></g><text class="lt-bold" x="224" y="234" font-size="212" textLength="303" lengthAdjust="spacingAndGlyphs" fill="#201f1b">W</text><path d="M296 276H552l-31-30m31 30-31 30" fill="none" stroke="#1652be" stroke-width="8" /></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,21 +51,21 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E5%8F%AA%E7%9B%98%E7%9A%84%E4%B8%A4%E7%A7%8D%E5%B7%A5%E4%BD%9C"><span class="toc-text">一只盘的两种工作</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%9C%8B%E8%A7%81-EFI-Boot-%E4%BB%A5%E5%90%8E"><span class="toc-text">看见 EFI Boot 以后</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BF%99%E4%BB%BD%E6%B8%85%E5%8D%95%E7%9A%84%E4%BF%9D%E8%B4%A8%E6%9C%9F"><span class="toc-text">这份清单的保质期</span></a></li></ol></nav>
       <span>原载于 2016.11.09<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="zh-CN"><p>偶尔得用 Windows，最舍不得的是 MacBook 里面那点 SSD 空间。想了个很合学生口袋的办法，平常让 Windows 待在书包里的 U 盘上，要用的时候再拿出来。</p>
-<p>最早的稿子写到机器型号就断了。主角是 mid-2014 的 13 英寸 Retina MacBook Pro。把这个想法往下走，有三件事值得分开记。</p>
-<h2 id="一只盘的两种工作"><a href="#一只盘的两种工作" class="headerlink" title="一只盘的两种工作"></a>一只盘的两种工作</h2><p>安装盘负责把 Windows 送到另一块硬盘上。Windows To Go 想做的事更彻底，系统、应用和之后改过的文件都留在外接盘上。拔掉它，内置盘就不用特意给 Windows 腾出一块地方。</p>
-<p>当时列的材料是 Windows 10 企业版镜像、制作工作区的工具和 USB 3.0 盘。写入工作区会重新分区，盘里原有的文件要先另存。旧清单里写着 32 GB，容量够装下系统是一回事，留给更新和应用的余地又是另一回事。</p>
-<h2 id="看见-EFI-Boot-以后"><a href="#看见-EFI-Boot-以后" class="headerlink" title="看见 EFI Boot 以后"></a>看见 EFI Boot 以后</h2><p>那代 Intel Mac 开机按住 Option，可以看到启动盘选择界面。外接盘出现在这里，说明固件找到了一个启动入口。离日常能用，还隔着 Windows 能不能启动、键盘和触控板有没有反应、无线网卡认不认得这几关。</p>
-<p>如果要写一份测试记录，我还会单独加一项。在外接系统里存个文件，正常关机，再从同一块盘启动一次，看看文件还在不在。这个动作比拍一张桌面照片更能说明问题。</p>
-<h2 id="这份清单的保质期"><a href="#这份清单的保质期" class="headerlink" title="这份清单的保质期"></a>这份清单的保质期</h2><p><a target="_blank" rel="noopener" href="https://learn.microsoft.com/windows/deployment/planning/windows-to-go-frequently-asked-questions">微软的 Windows To Go FAQ</a> 明确说明 Mac 不在支持范围内，Windows 10 从 2004 版起也移除了这个功能。原来的笔记没有保留整套硬件通过测试的结果。</p>
-<p>今天把这页留着，主要是喜欢当初那个想法。一个偶尔用到的系统，最好也只在偶尔用到的时候占地方。</p>
-</div>
+    <div class="reading">
+      <div class="body" lang="zh-CN">
+
+
+
+
+
+
+
+<div class="prelude"><p>偶尔得用 Windows，最舍不得的是 MacBook 里面那点 SSD 空间。想了个很合学生口袋的办法，平常让 Windows 待在书包里的 U 盘上，要用的时候再拿出来。</p><p>最早的稿子写到机器型号就断了。主角是 mid-2014 的 13 英寸 Retina MacBook Pro。把这个想法往下走，有三件事值得分开记。</p></div><section class="chapter chunk-1"><div class="sidenote"><b>USB</b><small>WORKSPACE</small></div><h2 id="一只盘的两种工作"><a href="#一只盘的两种工作" class="headerlink" title="一只盘的两种工作"></a>一只盘的两种工作</h2><p>安装盘负责把 Windows 送到另一块硬盘上。Windows To Go 想做的事更彻底，系统、应用和之后改过的文件都留在外接盘上。拔掉它，内置盘就不用特意给 Windows 腾出一块地方。</p><p>当时列的材料是 Windows 10 企业版镜像、制作工作区的工具和 USB 3.0 盘。写入工作区会重新分区，盘里原有的文件要先另存。旧清单里写着 32 GB，容量够装下系统是一回事，留给更新和应用的余地又是另一回事。</p></section><section class="chapter chunk-2"><div class="sidenote"><b>⌥</b><small>OPTION</small></div><h2 id="看见-EFI-Boot-以后"><a href="#看见-EFI-Boot-以后" class="headerlink" title="看见 EFI Boot 以后"></a>看见 EFI Boot 以后</h2><p>那代 Intel Mac 开机按住 Option，可以看到启动盘选择界面。外接盘出现在这里，说明固件找到了一个启动入口。离日常能用，还隔着 Windows 能不能启动、键盘和触控板有没有反应、无线网卡认不认得这几关。</p><p>如果要写一份测试记录，我还会单独加一项。在外接系统里存个文件，正常关机，再从同一块盘启动一次，看看文件还在不在。这个动作比拍一张桌面照片更能说明问题。</p><div class="inset sequence"><span>Option</span><span>EFI Boot</span><span>Windows</span><span>再启动</span></div></section><section class="chapter chunk-3"><div class="sidenote"><b>2004</b><small>WINDOWS 10</small></div><h2 id="这份清单的保质期"><a href="#这份清单的保质期" class="headerlink" title="这份清单的保质期"></a>这份清单的保质期</h2><p><a target="_blank" rel="noopener" href="https://learn.microsoft.com/windows/deployment/planning/windows-to-go-frequently-asked-questions">微软的 Windows To Go FAQ</a> 明确说明 Mac 不在支持范围内，Windows 10 从 2004 版起也移除了这个功能。原来的笔记没有保留整套硬件通过测试的结果。</p><p>今天把这页留着，主要是喜欢当初那个想法。一个偶尔用到的系统，最好也只在偶尔用到的时候占地方。</p></section></div>
       <div class="end"><span>✳</span> Xia Hua </div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2016/09/15/%E4%BD%BF%E7%94%A8%E7%8E%B0%E6%9C%89%E6%97%A0%E7%BA%BF%E7%BD%91%E7%BB%9C%E8%BF%9B%E8%A1%8CWi-Fi%E4%BA%8C%E7%BA%A7%E4%B8%AD%E7%BB%A7%E6%96%B9%E6%A1%88/"><span>继续阅读</span><b>一台 MacBook，两张网卡，三段连接</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2016/09/15/%E4%BD%BF%E7%94%A8%E7%8E%B0%E6%9C%89%E6%97%A0%E7%BA%BF%E7%BD%91%E7%BB%9C%E8%BF%9B%E8%A1%8CWi-Fi%E4%BA%8C%E7%BA%A7%E4%B8%AD%E7%BB%A7%E6%96%B9%E6%A1%88/"><span>继续阅读</span><svg class="lettering preview lt-relay" viewBox="0 0 590 405" aria-hidden="true" focusable="false"><g transform="translate(15 15)"><path d="M0 143Q103-10 218 113" fill="none" stroke="#201f1b" stroke-width="18" /><path d="M46 165Q103 78 178 143" fill="none" stroke="#201f1b" stroke-width="18" /><circle cx="115" cy="170" r="15" fill="#201f1b"/></g><g transform="translate(150 114)"><path d="M0 143Q103-10 218 113" fill="none" stroke="#64a3ce" stroke-width="18" /><path d="M46 165Q103 78 178 143" fill="none" stroke="#64a3ce" stroke-width="18" /><circle cx="115" cy="170" r="15" fill="#64a3ce"/></g><g transform="translate(285 213)"><path d="M0 143Q103-10 218 113" fill="none" stroke="#2158ab" stroke-width="18" /><path d="M46 165Q103 78 178 143" fill="none" stroke="#2158ab" stroke-width="18" /><circle cx="115" cy="170" r="15" fill="#2158ab"/></g><text class="lt-bold" x="332" y="122" font-size="125" textLength="220" lengthAdjust="spacingAndGlyphs" fill="#2158ab">×2</text></svg><b>一台 MacBook，两张网卡，三段连接</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>

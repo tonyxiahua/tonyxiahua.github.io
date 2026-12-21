@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story negative record" data-edition="incident" style="--tone:#b8280a">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E6%8A%80%E6%9C%AF/"><strong>技术</strong></a><i></i><time datetime="2016-11-26">2016.11.26</time></div>
     <h1 lang="zh-CN"><span>密码被改以后，</span><span>服务器还在替谁工作</span></h1>
-    <p>一次主机入侵留下了一个脚本。把当年看到的现象和今天会怎么收拾现场，分成两份记录。</p>
+    <p class="deck">一次主机入侵留下了一个脚本。把当年看到的现象和今天会怎么收拾现场，分成两份记录。</p>
+    <svg class="lettering ink lt-incident" viewBox="0 0 680 274" aria-hidden="true" focusable="false"><text class="lt-mono" x="5" y="27" font-size="24" textLength="156" lengthAdjust="spacingAndGlyphs" fill="#f8f7f2">ACCESS</text><text class="lt-mono" x="518" y="27" font-size="24" textLength="151" lengthAdjust="spacingAndGlyphs" fill="#fc7955">DENIED</text><g transform="translate(65 144)"><g transform="rotate(0)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(45)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(90)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(135)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g></g><g transform="translate(201 144)"><g transform="rotate(0)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(45)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(90)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(135)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g></g><g transform="translate(337 144)"><g transform="rotate(0)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(45)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(90)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(135)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g></g><g transform="translate(473 144)"><g transform="rotate(0)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(45)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(90)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(135)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g></g><g transform="translate(609 144)"><g transform="rotate(0)"><rect x="-11" y="-60" width="22" height="120" fill="#ff6537"/></g><g transform="rotate(45)"><rect x="-11" y="-60" width="22" height="120" fill="#ff6537"/></g><g transform="rotate(90)"><rect x="-11" y="-60" width="22" height="120" fill="#ff6537"/></g><g transform="rotate(135)"><rect x="-11" y="-60" width="22" height="120" fill="#ff6537"/></g></g><rect x="6" y="242" width="516" height="10" fill="#f8f7f2"/><rect x="540" y="242" width="130" height="10" fill="#ff6537"/></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,24 +51,24 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%97%A7%E7%AC%94%E8%AE%B0%E8%83%BD%E5%9B%9E%E7%AD%94%E7%9A%84%E9%83%A8%E5%88%86"><span class="toc-text">旧笔记能回答的部分</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%A6%82%E6%9E%9C%E5%86%8D%E6%94%B6%E6%8B%BE%E4%B8%80%E6%AC%A1%E7%8E%B0%E5%9C%BA"><span class="toc-text">如果再收拾一次现场</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%BB%99%E5%8D%9A%E5%AE%A2%E5%A4%9A%E7%95%99%E4%B8%80%E4%BB%BD%E4%BB%80%E4%B9%88"><span class="toc-text">给博客多留一份什么</span></a></li></ol></nav>
       <span>原载于 2016.11.26<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="zh-CN"><p>网站还没收拾妥当，先有人替我改了密码。更麻烦的是，这台主机还被拿去向别的网站发起了大量请求。</p>
-<p>当年写这篇时，注意力几乎全让对方留下的那个 Python 文件吸引走了。名字叫 HttpDoser。现在把脚本从页面里拿掉，反倒能看清当时漏问的一个问题。</p>
-<blockquote>
+    <div class="reading">
+      <div class="body" lang="zh-CN">
+
+
+
+
+
+
+
+
+<div class="prelude"><p>网站还没收拾妥当，先有人替我改了密码。更麻烦的是，这台主机还被拿去向别的网站发起了大量请求。</p><p>当年写这篇时，注意力几乎全让对方留下的那个 Python 文件吸引走了。名字叫 HttpDoser。现在把脚本从页面里拿掉，反倒能看清当时漏问的一个问题。</p><blockquote>
 <p>从什么时候开始，这台机器做的事已经不由我决定了？</p>
-</blockquote>
-<h2 id="旧笔记能回答的部分"><a href="#旧笔记能回答的部分" class="headerlink" title="旧笔记能回答的部分"></a>旧笔记能回答的部分</h2><p>账户密码被改，主机上出现了不属于网站的文件，机器还参与了对外的拒绝服务攻击。这些事足够说明主机已经失守。当时怀疑密码太简单，可惜没有一条完整的登录时间线，能把最初进入的方式和后来的动作接起来。</p>
-<p>从文件的名字猜得出它大概拿来做什么。至于同一段时间还有谁登录过，别处有没有留下访问权限，一个文件回答不了。</p>
-<h2 id="如果再收拾一次现场"><a href="#如果再收拾一次现场" class="headerlink" title="如果再收拾一次现场"></a>如果再收拾一次现场</h2><p>先通过服务商控制台隔离受影响的主机，阻止它继续往外发流量。记下时间、时区和告警内容，按服务商的方式保留快照及登录、网络记录，别急着把可疑文件删掉。</p>
-<p>接下来换一台可信的设备，检查管理账号，撤销异常会话，轮换这台机器能接触到的密码、密钥和令牌。恢复时用可信的干净镜像重建，核对备份，修补入口，再观察登录和出站流量。</p>
-<p>这些是重新整理时补上的处置思路，可以对照 <a target="_blank" rel="noopener" href="https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf">CISA 的事件响应手册</a> 阅读。当年的笔记没有记下完整的恢复过程。</p>
-<h2 id="给博客多留一份什么"><a href="#给博客多留一份什么" class="headerlink" title="给博客多留一份什么"></a>给博客多留一份什么</h2><p>除了文章和图片，我会再留一张纸。上面写服务商的控制台从哪里进、备份存在哪里、上一次恢复测试是哪一天。机器真进不去的时候，放在那台机器上的操作说明，也会跟着一起进不去。</p>
-</div>
+</blockquote></div><section class="chapter chunk-1"><div class="sidenote">当时</div><h2 id="旧笔记能回答的部分"><a href="#旧笔记能回答的部分" class="headerlink" title="旧笔记能回答的部分"></a>旧笔记能回答的部分</h2><p>账户密码被改，主机上出现了不属于网站的文件，机器还参与了对外的拒绝服务攻击。这些事足够说明主机已经失守。当时怀疑密码太简单，可惜没有一条完整的登录时间线，能把最初进入的方式和后来的动作接起来。</p><p>从文件的名字猜得出它大概拿来做什么。至于同一段时间还有谁登录过，别处有没有留下访问权限，一个文件回答不了。</p></section><section class="chapter chunk-2"><div class="sidenote">复盘</div><h2 id="如果再收拾一次现场"><a href="#如果再收拾一次现场" class="headerlink" title="如果再收拾一次现场"></a>如果再收拾一次现场</h2><p>先通过服务商控制台隔离受影响的主机，阻止它继续往外发流量。记下时间、时区和告警内容，按服务商的方式保留快照及登录、网络记录，别急着把可疑文件删掉。</p><p>接下来换一台可信的设备，检查管理账号，撤销异常会话，轮换这台机器能接触到的密码、密钥和令牌。恢复时用可信的干净镜像重建，核对备份，修补入口，再观察登录和出站流量。</p><p>这些是重新整理时补上的处置思路，可以对照 <a target="_blank" rel="noopener" href="https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf">CISA 的事件响应手册</a> 阅读。当年的笔记没有记下完整的恢复过程。</p><div class="inset sequence"><span>隔离主机</span><span>保存记录</span><span>轮换凭据</span><span>重建验证</span></div></section><section class="chapter chunk-3"><div class="sidenote">恢复</div><h2 id="给博客多留一份什么"><a href="#给博客多留一份什么" class="headerlink" title="给博客多留一份什么"></a>给博客多留一份什么</h2><p>除了文章和图片，我会再留一张纸。上面写服务商的控制台从哪里进、备份存在哪里、上一次恢复测试是哪一天。机器真进不去的时候，放在那台机器上的操作说明，也会跟着一起进不去。</p></section></div>
       <div class="end"><span>✳</span> Xia Hua <a href="/tags/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/">#网络安全</a></div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2016/11/16/DeAnza-Voyager-e-Mail-System/"><span>继续阅读</span><b>在 Voyager 上给隔壁同学写信</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2016/11/16/DeAnza-Voyager-e-Mail-System/"><span>继续阅读</span><svg class="lettering preview lt-mail" viewBox="0 0 438 427" aria-hidden="true" focusable="false"><text class="lt-italic" x="8" y="331" font-size="431" textLength="420" lengthAdjust="spacingAndGlyphs" fill="#134bb2">@</text><g transform="rotate(-11 267 337)"><rect x="145" y="325" width="286" height="58" fill="#134bb2"/><text class="lt-mono" x="170" y="367" font-size="32" textLength="233" lengthAdjust="spacingAndGlyphs" fill="#f8f7f2">VOYAGER</text></g></svg><b>在 Voyager 上给隔壁同学写信</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>

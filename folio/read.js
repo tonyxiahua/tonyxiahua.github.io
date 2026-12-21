@@ -27,7 +27,17 @@ for (const button of all('[data-move]')) {
 const filters = all('[data-cat]')
 function selectTopic() {
   if (!filters.length) return
-  const topic = new URLSearchParams(location.search).get('topic')
+  const dest = new URL(location.href)
+  const topic = dest.searchParams.get('topic')
+  const visual = dest.searchParams.get('view') === 'type'
+  one('#entries').classList.toggle('visual',visual)
+  const label = visual ? '文字列表' : '字形索引'
+  one('.view span').textContent=label
+  one('.view').setAttribute('aria-label','切换到'+label)
+  if (visual) dest.searchParams.delete('view')
+  else dest.searchParams.set('view','type')
+  dest.hash='entries'
+  one('.view').href=dest.href
   const value = filters.some(a => a.dataset.cat === topic) ? topic : ''
   for (const a of filters) {
     if (a.dataset.cat === value) a.setAttribute('aria-current','true')
@@ -47,6 +57,14 @@ for (const link of filters) {
     if (url.href !== location.href) history.pushState(null,'',url)
     selectTopic()
   }
+}
+const view = one('.view')
+if (view) view.onclick = event => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+  event.preventDefault()
+  history.pushState(null,'',view.href)
+  selectTopic()
+  one('#entries').scrollIntoView()
 }
 selectTopic()
 window.addEventListener('popstate', selectTopic)

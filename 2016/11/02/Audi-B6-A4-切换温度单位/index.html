@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story middle pairs" data-edition="temp" style="--tone:#1749a2">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E6%B1%BD%E8%BD%A6/"><strong>汽车</strong></a><i></i><time datetime="2016-11-02">2016.11.02</time></div>
     <h1 lang="zh-CN"><span>A4 空调面板上的</span><span>摄氏和华氏</span></h1>
-    <p>一个内循环键，旁边两个温度键。翻出旧笔记和 B6 面板资料，才发现最该记清的是那个加减号。</p>
+    <p class="deck">一个内循环键，旁边两个温度键。翻出旧笔记和 B6 面板资料，才发现最该记清的是那个加减号。</p>
+    <svg class="lettering ink lt-temp" viewBox="0 0 860 240" aria-hidden="true" focusable="false"><text class="lt-bold" x="0" y="208" font-size="252" textLength="252" lengthAdjust="spacingAndGlyphs" fill="#b23516">68</text><text class="lt-bold" x="264" y="98" font-size="98" textLength="96" lengthAdjust="spacingAndGlyphs" fill="#b23516">°F</text><path d="M379 105h92l-23-23m24 57h-92l23 23" fill="none" stroke="#201f1b" stroke-width="6" /><text class="lt-bold" x="487" y="208" font-size="252" textLength="252" lengthAdjust="spacingAndGlyphs" fill="#184bae">20</text><text class="lt-bold" x="748" y="98" font-size="98" textLength="102" lengthAdjust="spacingAndGlyphs" fill="#184bae">°C</text></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,19 +51,21 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%85%E5%BE%AA%E7%8E%AF%E9%94%AE%E6%97%81%E8%BE%B9%E7%9A%84%E5%8A%A0%E5%87%8F%E5%8F%B7"><span class="toc-text">内循环键旁边的加减号</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BB%8E-68-%E5%9B%9E%E5%88%B0-20"><span class="toc-text">从 68 回到 20</span></a></li></ol></nav>
       <span>原载于 2016.11.02<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="zh-CN"><p>习惯了摄氏度，坐进美规 A4，空调上一个大大的 68。明知道是华氏度，脑子里还是得停一下，算算它到底有多热。</p>
-<p>68°F 正好是 20°C。记住这一对数字，切换完很容易看出面板刚才改了什么。</p>
-<h2 id="内循环键旁边的加减号"><a href="#内循环键旁边的加减号" class="headerlink" title="内循环键旁边的加减号"></a>内循环键旁边的加减号</h2><p>2016 年的笔记写的是按住内循环和降温键三秒。整理旧文时重新查了 <a target="_blank" rel="noopener" href="https://mr-fix.info/audi-a4-b6-b7-temperature-units-change-climatronic/">B6、B7 的 Climatronic 面板说明</a>，那里配的却是驾驶席的<strong>升温键</strong>。旧文没有留下当时的面板照片，两个方向不能混着写。</p>
-<p>按这份图解，停车后接通点火开关，打开空调，同时按住内循环和驾驶席温度加号键，观察温度旁边的单位。面板不同，先核对随车说明书。</p>
-<h2 id="从-68-回到-20"><a href="#从-68-回到-20" class="headerlink" title="从 68 回到 20"></a>从 68 回到 20</h2><p>切完以后，先看数字旁边那个小小的 °C 或 °F，再看仪表里的车外温度。要是只从 68 变成了 69，单位没变，刚才调高的就是设定温度。把它调回去就好。</p>
-<p>原本只想记一个快捷键，结果整篇里最有用的，可能还是开头那两个数。</p>
-</div>
+    <div class="reading">
+      <div class="body" lang="zh-CN">
+
+
+
+
+
+<div class="prelude"><p>习惯了摄氏度，坐进美规 A4，空调上一个大大的 68。明知道是华氏度，脑子里还是得停一下，算算它到底有多热。</p><p>68°F 正好是 20°C。记住这一对数字，切换完很容易看出面板刚才改了什么。</p><div class="inset calculation" data-calc="degree">
+    <div><label for="degree">试着调一下华氏温度</label><input id="degree" type="range" min="50" max="86" value="68" step="1"></div>
+    <div><span>同一个设定温度</span><output for="degree">68 °F = 20 °C</output></div></div></div><section class="chapter chunk-1"><div class="sidenote">°F</div><h2 id="内循环键旁边的加减号"><a href="#内循环键旁边的加减号" class="headerlink" title="内循环键旁边的加减号"></a>内循环键旁边的加减号</h2><p>2016 年的笔记写的是按住内循环和降温键三秒。整理旧文时重新查了 <a target="_blank" rel="noopener" href="https://mr-fix.info/audi-a4-b6-b7-temperature-units-change-climatronic/">B6、B7 的 Climatronic 面板说明</a>，那里配的却是驾驶席的<strong>升温键</strong>。旧文没有留下当时的面板照片，两个方向不能混着写。</p><p>按这份图解，停车后接通点火开关，打开空调，同时按住内循环和驾驶席温度加号键，观察温度旁边的单位。面板不同，先核对随车说明书。</p></section><section class="chapter chunk-2"><div class="sidenote">°C</div><h2 id="从-68-回到-20"><a href="#从-68-回到-20" class="headerlink" title="从 68 回到 20"></a>从 68 回到 20</h2><p>切完以后，先看数字旁边那个小小的 °C 或 °F，再看仪表里的车外温度。要是只从 68 变成了 69，单位没变，刚才调高的就是设定温度。把它调回去就好。</p><p>原本只想记一个快捷键，结果整篇里最有用的，可能还是开头那两个数。</p></section></div>
       <div class="end"><span>✳</span> Xia Hua <a href="/tags/Audi/">#Audi</a></div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2016/10/25/Audi-B6-A4-Spary-car-charger/"><span>继续阅读</span><b>给 A4 车里的充电器换个颜色</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2016/10/25/Audi-B6-A4-Spary-car-charger/"><span>继续阅读</span><svg class="lettering preview lt-paint" viewBox="0 0 540 358" aria-hidden="true" focusable="false"><g transform="translate(48 44) scale(.94) skewX(-7)"><path d="M0 254 95 0h92l75 254h-84l-11-48H95l-16 48Zm108-104h47l-19-84Z" fill="#e64021" fill-rule="evenodd"/><path d="M263 149 390 0h95v148h35v55h-35v51h-82v-51H263zm68-1h72V65z" fill="#201f1b" fill-rule="evenodd"/><path d="M55 193h450v3H55zm-4-12h450v3H51z" fill="#f8f7f2" fill-rule="evenodd"/></g><rect x="20" y="313" width="135" height="10" fill="#e64021"/><rect x="181" y="313" width="135" height="10" fill="#908e87"/><rect x="342" y="313" width="172" height="10" fill="#201f1b"/></svg><b>给 A4 车里的充电器换个颜色</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>

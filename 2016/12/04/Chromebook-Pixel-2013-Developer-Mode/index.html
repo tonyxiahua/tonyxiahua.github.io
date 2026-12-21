@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story ticket split" data-edition="keys" style="--tone:#a93216">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E6%8A%80%E6%9C%AF/"><strong>技术</strong></a><i></i><time datetime="2016-12-04">2016.12.04</time></div>
     <h1 lang="en"><span>Developer Mode on the 2013 Chromebook Pixel</span></h1>
-    <p>Two screens, one keyboard shortcut. What Ctrl + D meant at recovery, what it meant at the next boot, and why the distinction mattered.</p>
+    <p class="deck">Two screens, one keyboard shortcut. What Ctrl + D meant at recovery, what it meant at the next boot, and why the distinction mattered.</p>
+    <svg class="lettering ink lt-keys" viewBox="0 0 650 307" aria-hidden="true" focusable="false"><text class="lt-bold" x="6" y="219" font-size="188" textLength="124" lengthAdjust="spacingAndGlyphs" fill="#201f1b">C</text><text class="lt-bold" x="137" y="219" font-size="188" textLength="63" lengthAdjust="spacingAndGlyphs" fill="#201f1b">t</text><text class="lt-bold" x="207" y="219" font-size="188" textLength="71" lengthAdjust="spacingAndGlyphs" fill="#201f1b">r</text><text class="lt-bold" x="283" y="219" font-size="188" textLength="38" lengthAdjust="spacingAndGlyphs" fill="#201f1b">l</text><path d="M340 156H426M383 113v86" fill="none" stroke="#e64021" stroke-width="12" /><rect x="450" y="18" width="191" height="263" fill="#201f1b"/><text class="lt-bold" x="472" y="220" font-size="201" textLength="147" lengthAdjust="spacingAndGlyphs" fill="#f8f7f2">D</text><path d="M6 270H420" fill="none" stroke="#201f1b" stroke-width="4" /></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,21 +51,21 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Before-touching-the-keyboard"><span class="toc-text">Before touching the keyboard</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#The-first-Ctrl-D"><span class="toc-text">The first Ctrl + D</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#The-next-Ctrl-D"><span class="toc-text">The next Ctrl + D</span></a></li></ol></nav>
       <span>原载于 2016.12.04<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="en"><p>The first time you reach the recovery screen on the original Chromebook Pixel, the shortcut you’re looking for is missing. There’s no little line at the bottom telling you to press Ctrl + D. You have to know it’s there.</p>
-<p>The second time you use the very same shortcut, it does something different.</p>
-<h2 id="Before-touching-the-keyboard"><a href="#Before-touching-the-keyboard" class="headerlink" title="Before touching the keyboard"></a>Before touching the keyboard</h2><p>These notes belong to the 2013 Pixel, on a personal machine. Switching modes clears local user data and changes the protection provided by verified boot. Save anything you need elsewhere and check that the backup opens. If all you need is a browser extension or a web developer console, leave the machine in its normal mode.</p>
-<h2 id="The-first-Ctrl-D"><a href="#The-first-Ctrl-D" class="headerlink" title="The first Ctrl + D"></a>The first Ctrl + D</h2><p>Starting with the Pixel off, hold Esc and Refresh and press Power to reach Recovery. On this model Ctrl + D asks to switch to Developer Mode. Read the confirmation carefully. This is the point where the machine will clear local data if you proceed.</p>
-<p>After confirmation the Pixel takes some time to prepare itself. Leave it plugged in and let it finish. The warning on the next startup is easy to mistake for another trip back into Recovery.</p>
-<h2 id="The-next-Ctrl-D"><a href="#The-next-Ctrl-D" class="headerlink" title="The next Ctrl + D"></a>The next Ctrl + D</h2><p>Now the screen says OS verification is off. Ctrl + D continues the boot in the mode you already selected. On this Pixel, waiting about thirty seconds also lets it continue.</p>
-<p>Once signed in, Ctrl + Alt + T opens Crosh. The extra step I cared about was being able to type <code>shell</code> and get to a command prompt where I could work with the hardware. One particularly small example sits on the other side of the lid, <a href="/2017/01/06/Chromebook-Pixel-2013-Lightbar-Switch/">the lightbar</a>.</p>
-<p>I’d keep <a target="_blank" rel="noopener" href="https://chromium.googlesource.com/playground/chromium-org-site/%2B/master/chromium-os/developer-information-for-chrome-os-devices/chromebook-pixel/index.md">the Chromium team’s notes for this exact Pixel</a> open on a second device. A bookmark on the computer you’re about to reset is a remarkably inconvenient reference.</p>
-</div>
+    <div class="reading">
+      <div class="body" lang="en">
+
+
+
+
+
+
+
+<div class="prelude"><p>The first time you reach the recovery screen on the original Chromebook Pixel, the shortcut you’re looking for is missing. There’s no little line at the bottom telling you to press Ctrl + D. You have to know it’s there.</p><p>The second time you use the very same shortcut, it does something different.</p></div><section class="chapter chunk-1"><div class="sidenote">01</div><h2 id="Before-touching-the-keyboard"><a href="#Before-touching-the-keyboard" class="headerlink" title="Before touching the keyboard"></a>Before touching the keyboard</h2><p>These notes belong to the 2013 Pixel, on a personal machine. Switching modes clears local user data and changes the protection provided by verified boot. Save anything you need elsewhere and check that the backup opens. If all you need is a browser extension or a web developer console, leave the machine in its normal mode.</p></section><section class="chapter chunk-2"><div class="sidenote">Recovery</div><h2 id="The-first-Ctrl-D"><a href="#The-first-Ctrl-D" class="headerlink" title="The first Ctrl + D"></a>The first Ctrl + D</h2><p>Starting with the Pixel off, hold Esc and Refresh and press Power to reach Recovery. On this model Ctrl + D asks to switch to Developer Mode. Read the confirmation carefully. This is the point where the machine will clear local data if you proceed.</p><p>After confirmation the Pixel takes some time to prepare itself. Leave it plugged in and let it finish. The warning on the next startup is easy to mistake for another trip back into Recovery.</p></section><section class="chapter chunk-3"><div class="sidenote">Boot</div><h2 id="The-next-Ctrl-D"><a href="#The-next-Ctrl-D" class="headerlink" title="The next Ctrl + D"></a>The next Ctrl + D</h2><p>Now the screen says OS verification is off. Ctrl + D continues the boot in the mode you already selected. On this Pixel, waiting about thirty seconds also lets it continue.</p><p>Once signed in, Ctrl + Alt + T opens Crosh. The extra step I cared about was being able to type <code>shell</code> and get to a command prompt where I could work with the hardware. One particularly small example sits on the other side of the lid, <a href="/2017/01/06/Chromebook-Pixel-2013-Lightbar-Switch/">the lightbar</a>.</p><p>I’d keep <a target="_blank" rel="noopener" href="https://chromium.googlesource.com/playground/chromium-org-site/%2B/master/chromium-os/developer-information-for-chrome-os-devices/chromebook-pixel/index.md">the Chromium team’s notes for this exact Pixel</a> open on a second device. A bookmark on the computer you’re about to reset is a remarkably inconvenient reference.</p></section></div>
       <div class="end"><span>✳</span> Xia Hua <a href="/tags/Chromebook/">#Chromebook</a><a href="/tags/Chrome/">#Chrome</a><a href="/tags/Pixel/">#Pixel</a></div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2017/01/06/Chromebook-Pixel-2013-Lightbar-Switch/"><span>继续阅读</span><b>把 Chromebook 顶盖上的灯关掉</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2017/01/06/Chromebook-Pixel-2013-Lightbar-Switch/"><span>继续阅读</span><svg class="lettering preview lt-pixel" viewBox="0 0 990 215" aria-hidden="true" focusable="false"><text class="lt-bold" x="1" y="154" font-size="184" textLength="283" lengthAdjust="spacingAndGlyphs" fill="#201f1b">ON</text><text class="lt-bold" x="608" y="154" font-size="184" textLength="375" lengthAdjust="spacingAndGlyphs" fill="#99998f">OFF</text><rect x="308" y="76" width="64" height="21" fill="#3179e6"/><rect x="375" y="76" width="64" height="21" fill="#e34136"/><rect x="442" y="76" width="64" height="21" fill="#e7b02f"/><rect x="509" y="76" width="64" height="21" fill="#279665"/><path d="M5 196H979" fill="none" stroke="#8c8b81" stroke-width="2" /></svg><b>把 Chromebook 顶盖上的灯关掉</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>

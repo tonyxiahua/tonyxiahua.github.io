@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story banner book" data-edition="pixel" style="--tone:#326044">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E6%8A%80%E6%9C%AF/"><strong>技术</strong></a><i></i><time datetime="2017-01-06">2017.01.06</time></div>
     <h1 lang="zh-CN"><span>把 Chromebook</span><span> 顶盖上的灯关掉</span></h1>
-    <p>Pixel 2013 那条彩色灯带，合上电脑看得最清楚。想让它安静一会儿，先把开和关两条命令放在一起。</p>
+    <p class="deck">Pixel 2013 那条彩色灯带，合上电脑看得最清楚。想让它安静一会儿，先把开和关两条命令放在一起。</p>
+    <svg class="lettering ink lt-pixel" viewBox="0 0 990 215" aria-hidden="true" focusable="false"><text class="lt-bold" x="1" y="154" font-size="184" textLength="283" lengthAdjust="spacingAndGlyphs" fill="#201f1b">ON</text><text class="lt-bold" x="608" y="154" font-size="184" textLength="375" lengthAdjust="spacingAndGlyphs" fill="#99998f">OFF</text><rect x="308" y="76" width="64" height="21" fill="#3179e6"/><rect x="375" y="76" width="64" height="21" fill="#e34136"/><rect x="442" y="76" width="64" height="21" fill="#e7b02f"/><rect x="509" y="76" width="64" height="21" fill="#279665"/><path d="M5 196H979" fill="none" stroke="#8c8b81" stroke-width="2" /></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,26 +51,26 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A6%81%E6%89%BE%E7%9A%84%E6%98%AF%E5%93%AA%E4%B8%80%E7%9B%8F%E7%81%AF"><span class="toc-text">要找的是哪一盏灯</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%BC%80%E5%92%8C%E5%85%B3%EF%BC%8C%E5%88%86%E5%BC%80%E8%AF%95"><span class="toc-text">开和关，分开试</span></a></li></ol></nav>
       <span>原载于 2017.01.06<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="zh-CN"><p>Chromebook Pixel 上有个很有意思的细节。机器最容易让人认出来的那一部分，偏偏朝着坐在你对面的人。屏幕背后那一横，Google 的几种颜色排得整整齐齐。</p>
-<p>最早这篇只有一个题目，Lightbar Switch。给它补一个开关，最好连怎么开回来也一起写下。</p>
-<h2 id="要找的是哪一盏灯"><a href="#要找的是哪一盏灯" class="headerlink" title="要找的是哪一盏灯"></a>要找的是哪一盏灯</h2><p>这里说的是 2013 款 Pixel 顶盖上的 lightbar。屏幕背光、键盘背光各有自己的控制，调暗屏幕的时候别盯着顶盖等。</p>
-<p>下面是旧版 ChromeOS 开发环境里的记录。只适合已经在自己机器上启用开发者模式、并且带有相应 ectool 的环境。切换模式会清除本地数据，还会改变启动保护，光为关一盏灯不值得这么折腾。</p>
-<h2 id="开和关，分开试"><a href="#开和关，分开试" class="headerlink" title="开和关，分开试"></a>开和关，分开试</h2><p>在那套环境里，Ctrl + Alt + T 打开 Crosh，进入 <code>shell</code> 后，先查看本机工具支持的命令。确认有 lightbar 这一项，再看这两行。</p>
-<p>关掉灯带用这一行。</p>
-<figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> ectool lightbar off</span><br></pre></td></tr></tbody></table></figure>
+    <div class="reading">
+      <div class="body" lang="zh-CN">
 
-<p>需要重新点亮时用另一行。</p>
-<figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> ectool lightbar on</span><br></pre></td></tr></tbody></table></figure>
 
-<p>这两条在 <a target="_blank" rel="noopener" href="https://chromium.googlesource.com/chromiumos/platform/ec/%2B/refs/heads/firmware-brya-14505.534.B-main/util/ectool.cc">Chromium EC 工具的源码</a> 里分别有对应的开关命令。具体固件会不会在唤醒后接管灯带，还得看手上那台机器。</p>
-<p>有个很省事的观察办法，把电脑背面朝着一面镜子。这样敲下回车的那一刻，终于能从正面看见这台电脑最出名的那一横了。</p>
-</div>
+
+
+
+
+
+
+
+
+
+
+<div class="prelude"><p>Chromebook Pixel 上有个很有意思的细节。机器最容易让人认出来的那一部分，偏偏朝着坐在你对面的人。屏幕背后那一横，Google 的几种颜色排得整整齐齐。</p><p>最早这篇只有一个题目，Lightbar Switch。给它补一个开关，最好连怎么开回来也一起写下。</p></div><section class="chapter chunk-1"><div class="sidenote">LID</div><h2 id="要找的是哪一盏灯"><a href="#要找的是哪一盏灯" class="headerlink" title="要找的是哪一盏灯"></a>要找的是哪一盏灯</h2><p>这里说的是 2013 款 Pixel 顶盖上的 lightbar。屏幕背光、键盘背光各有自己的控制，调暗屏幕的时候别盯着顶盖等。</p><p>下面是旧版 ChromeOS 开发环境里的记录。只适合已经在自己机器上启用开发者模式、并且带有相应 ectool 的环境。切换模式会清除本地数据，还会改变启动保护，光为关一盏灯不值得这么折腾。</p><div class="inset lamp"><button type="button" aria-pressed="true">灯带示意　ON</button><div></div></div></section><section class="chapter chunk-2"><div class="sidenote">EC</div><h2 id="开和关，分开试"><a href="#开和关，分开试" class="headerlink" title="开和关，分开试"></a>开和关，分开试</h2><p>在那套环境里，Ctrl + Alt + T 打开 Crosh，进入 <code>shell</code> 后，先查看本机工具支持的命令。确认有 lightbar 这一项，再看这两行。</p><p>关掉灯带用这一行。</p><figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> ectool lightbar off</span><br></pre></td></tr></tbody></table></figure><p>需要重新点亮时用另一行。</p><figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> ectool lightbar on</span><br></pre></td></tr></tbody></table></figure><p>这两条在 <a target="_blank" rel="noopener" href="https://chromium.googlesource.com/chromiumos/platform/ec/%2B/refs/heads/firmware-brya-14505.534.B-main/util/ectool.cc">Chromium EC 工具的源码</a> 里分别有对应的开关命令。具体固件会不会在唤醒后接管灯带，还得看手上那台机器。</p><p>有个很省事的观察办法，把电脑背面朝着一面镜子。这样敲下回车的那一刻，终于能从正面看见这台电脑最出名的那一横了。</p></section></div>
       <div class="end"><span>✳</span> Xia Hua <a href="/tags/Pixel/">#Pixel</a><a href="/tags/ChromenOS/">#ChromeOS</a></div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2016/11/08/HP-Veer-Project-Fi-%E6%9E%AF%E6%9C%A8%E9%80%A2%E6%98%A5/"><span>继续阅读</span><b>给 HP Veer 一张新 SIM 卡，然后呢？</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2016/11/08/HP-Veer-Project-Fi-%E6%9E%AF%E6%9C%A8%E9%80%A2%E6%98%A5/"><span>继续阅读</span><svg class="lettering preview lt-veer" viewBox="0 0 440 426" aria-hidden="true" focusable="false"><g transform="rotate(-6 235 218)"><rect x="71" y="24" width="295" height="368" fill="#5e2d68"/><text class="lt-serif" x="100" y="242" font-size="249" textLength="226" lengthAdjust="spacingAndGlyphs" fill="#ffe9cc">Fi</text><text class="lt-mono" x="99" y="292" font-size="20" textLength="236" lengthAdjust="spacingAndGlyphs" fill="#ffe9cc">QWERTYUIOP</text><text class="lt-mono" x="108" y="326" font-size="20" textLength="218" lengthAdjust="spacingAndGlyphs" fill="#ffe9cc">ASDFGHJKL</text><text class="lt-mono" x="117" y="360" font-size="20" textLength="200" lengthAdjust="spacingAndGlyphs" fill="#ffe9cc">ZXCVBNM</text></g></svg><b>给 HP Veer 一张新 SIM 卡，然后呢？</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>

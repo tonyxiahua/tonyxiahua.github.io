@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story letter postal" data-edition="mail" style="--tone:#1549ac">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E6%8A%80%E6%9C%AF/"><strong>技术</strong></a><i></i><time datetime="2016-11-16">2016.11.16</time></div>
     <h1 lang="zh-CN"><span>在 Voyager 上</span><span>给隔壁同学写信</span></h1>
-    <p>同一台 Unix 主机，一条消息可以直接跳到对方屏幕上，也可以安静地躺进邮箱。还有一份差点找错地方的文件。</p>
+    <p class="deck">同一台 Unix 主机，一条消息可以直接跳到对方屏幕上，也可以安静地躺进邮箱。还有一份差点找错地方的文件。</p>
+    <svg class="lettering ink lt-mail" viewBox="0 0 438 427" aria-hidden="true" focusable="false"><text class="lt-italic" x="8" y="331" font-size="431" textLength="420" lengthAdjust="spacingAndGlyphs" fill="#134bb2">@</text><g transform="rotate(-11 267 337)"><rect x="145" y="325" width="286" height="58" fill="#134bb2"/><text class="lt-mono" x="170" y="367" font-size="32" textLength="233" lengthAdjust="spacingAndGlyphs" fill="#f8f7f2">VOYAGER</text></g></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,22 +51,22 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%8E%B0%E5%9C%A8%E8%AF%B4%EF%BC%8C%E8%BF%98%E6%98%AF%E7%AD%89%E4%BB%96%E4%B8%8B%E6%AC%A1%E7%99%BB%E5%BD%95"><span class="toc-text">现在说，还是等他下次登录</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%96%87%E4%BB%B6%E5%88%B0%E5%BA%95%E4%BC%A0%E5%88%B0%E5%93%AA%E5%84%BF%E4%BA%86"><span class="toc-text">文件到底传到哪儿了</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%8D%E8%AF%BB%E4%B8%80%E6%AC%A1%E4%BD%9C%E4%B8%9A%E6%9C%80%E5%90%8E%E4%B8%A4%E8%A1%8C"><span class="toc-text">再读一次作业最后两行</span></a></li></ol></nav>
       <span>原载于 2016.11.16<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="zh-CN"><p>翻到 De Anza 的 Unix 课堂记录，最有意思的几行是两个人在终端里互相问，你看得到吗？还在吗？前面刚敲过什么命令，倒得往上翻好几屏才找得到。</p>
-<h2 id="现在说，还是等他下次登录"><a href="#现在说，还是等他下次登录" class="headerlink" title="现在说，还是等他下次登录"></a>现在说，还是等他下次登录</h2><p>在当年的 Voyager 上，先用 <code>mesg y</code> 允许接收终端消息。对方也在线，就可以试 <code>write 用户名</code>。字会直接出现在对方的终端里。那次练习还碰上同一个人登了好几次，系统得先选一个终端来送信。</p>
-<p>想一来一回地聊，换成 <code>talk 用户名</code>。对方暂时不在，用 <code>mail 用户名</code> 写好主题和正文，留到下次登录再读。在图形界面上大概是三个窗口，当时就是三个动词。</p>
-<h2 id="文件到底传到哪儿了"><a href="#文件到底传到哪儿了" class="headerlink" title="文件到底传到哪儿了"></a>文件到底传到哪儿了</h2><p>登录远端用 SSH，搬文件用 SFTP。进了 SFTP，最值得先敲的两行往往是这两行。</p>
-<figure class="highlight text"><table><tbody><tr><td class="code"><pre><span class="line">sftp&gt; lpwd</span><br><span class="line">sftp&gt; pwd</span><br></pre></td></tr></tbody></table></figure>
+    <div class="reading">
+      <div class="body" lang="zh-CN">
 
-<p>多一个 l，问的是 local，也就是手边这台机器。没有 l，问的是远端。把两个目录记下来，再看 <code>put</code> 和 <code>get</code>，方向就清楚了。</p>
-<h2 id="再读一次作业最后两行"><a href="#再读一次作业最后两行" class="headerlink" title="再读一次作业最后两行"></a>再读一次作业最后两行</h2><p>当年的记录里，退出 SFTP，回到命令行，接着找 RemoteFile 和它的副本。两次都只得到一句 No such file or directory。再往上读，其中一个文件刚刚在远端删掉。</p>
-<p>这里很容易把“这个目录里没有”写成“断线以后文件不保存”。只凭最后两行，副本究竟落在哪儿还说不准。重做一次的话，我会在两边各敲一次目录列表，把文件名和路径一起抄下来。比记满一页命令有用。</p>
-</div>
+
+
+
+
+
+
+
+<div class="prelude"><p>翻到 De Anza 的 Unix 课堂记录，最有意思的几行是两个人在终端里互相问，你看得到吗？还在吗？前面刚敲过什么命令，倒得往上翻好几屏才找得到。</p></div><section class="chapter chunk-1"><div class="sidenote">talk</div><h2 id="现在说，还是等他下次登录"><a href="#现在说，还是等他下次登录" class="headerlink" title="现在说，还是等他下次登录"></a>现在说，还是等他下次登录</h2><p>在当年的 Voyager 上，先用 <code>mesg y</code> 允许接收终端消息。对方也在线，就可以试 <code>write 用户名</code>。字会直接出现在对方的终端里。那次练习还碰上同一个人登了好几次，系统得先选一个终端来送信。</p><p>想一来一回地聊，换成 <code>talk 用户名</code>。对方暂时不在，用 <code>mail 用户名</code> 写好主题和正文，留到下次登录再读。在图形界面上大概是三个窗口，当时就是三个动词。</p></section><section class="chapter chunk-2"><div class="sidenote">sftp</div><h2 id="文件到底传到哪儿了"><a href="#文件到底传到哪儿了" class="headerlink" title="文件到底传到哪儿了"></a>文件到底传到哪儿了</h2><p>登录远端用 SSH，搬文件用 SFTP。进了 SFTP，最值得先敲的两行往往是这两行。</p><figure class="highlight text"><table><tbody><tr><td class="code"><pre><span class="line">sftp&gt; lpwd</span><br><span class="line">sftp&gt; pwd</span><br></pre></td></tr></tbody></table></figure><p>多一个 l，问的是 local，也就是手边这台机器。没有 l，问的是远端。把两个目录记下来，再看 <code>put</code> 和 <code>get</code>，方向就清楚了。</p><div class="inset comparison"><small>SFTP</small><strong>本地</strong><i>put →<br>← get</i><strong>远端</strong></div></section><section class="chapter chunk-3"><div class="sidenote">pwd</div><h2 id="再读一次作业最后两行"><a href="#再读一次作业最后两行" class="headerlink" title="再读一次作业最后两行"></a>再读一次作业最后两行</h2><p>当年的记录里，退出 SFTP，回到命令行，接着找 RemoteFile 和它的副本。两次都只得到一句 No such file or directory。再往上读，其中一个文件刚刚在远端删掉。</p><p>这里很容易把“这个目录里没有”写成“断线以后文件不保存”。只凭最后两行，副本究竟落在哪儿还说不准。重做一次的话，我会在两边各敲一次目录列表，把文件名和路径一起抄下来。比记满一页命令有用。</p></section></div>
       <div class="end"><span>✳</span> Xia Hua <a href="/tags/Linux/">#Linux</a></div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2016/10/28/MacOS-%E9%87%8C%E9%9D%A2%E7%9A%84%E4%B8%80%E4%B8%AA%E7%AE%80%E6%98%93C-%E7%BC%96%E8%AF%91%E5%99%A8/"><span>继续阅读</span><b>用四行命令跑起 C++</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2016/10/28/MacOS-%E9%87%8C%E9%9D%A2%E7%9A%84%E4%B8%80%E4%B8%AA%E7%AE%80%E6%98%93C-%E7%BC%96%E8%AF%91%E5%99%A8/"><span>继续阅读</span><svg class="lettering preview lt-cpp" viewBox="0 0 530 420" aria-hidden="true" focusable="false"><g transform="translate(75 33) scale(.84)"><path d="M284 317a181 181 0 1 1 0-214" fill="none" stroke="#e64021" stroke-width="79" /></g><path d="M236 210h116m-58-58v116m81-58h116m-58-58v116" fill="none" stroke="#e64021" stroke-width="40" /></svg><b>用四行命令跑起 C++</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>

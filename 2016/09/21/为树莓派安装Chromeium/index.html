@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story east manual" data-edition="deb" style="--tone:#9b1441">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E6%8A%80%E6%9C%AF/"><strong>技术</strong></a><i></i><time datetime="2016-09-21">2016.09.21</time></div>
-    <h1 lang="zh-CN"><span>树莓派上的 Chromium，</span><span>旧安装单还能用吗</span></h1>
-    <p>三只 deb 文件，一长串相同的版本号。几年以后再读，比下载地址更有用的是藏在文件名里的线索。</p>
+    <h1 lang="zh-CN"><span>树莓派上的</span><span> Chromium，</span><span>旧安装单还能用吗</span></h1>
+    <p class="deck">三只 deb 文件，一长串相同的版本号。几年以后再读，比下载地址更有用的是藏在文件名里的线索。</p>
+    <svg class="lettering ink lt-deb" viewBox="0 0 608 316" aria-hidden="true" focusable="false"><g transform="rotate(-4 312 150)"><text class="lt-bold" x="15" y="225" font-size="241" textLength="572" lengthAdjust="spacingAndGlyphs" fill="#a30d45">.deb</text><path d="M23 254H578M47 275H554M71 296H530" fill="none" stroke="#a30d45" stroke-width="5" /><text class="lt-mono" x="292" y="46" font-size="18" textLength="292" lengthAdjust="spacingAndGlyphs" fill="#201f1b">ARMHF    ALL    ARMHF</text></g></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,27 +51,27 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%8A%8A%E6%96%87%E4%BB%B6%E5%90%8D%E4%BB%8E%E5%8F%B3%E5%BE%80%E5%B7%A6%E8%AF%BB"><span class="toc-text">把文件名从右往左读</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%88%E9%97%AE%E6%A0%91%E8%8E%93%E6%B4%BE%E8%87%AA%E5%B7%B1"><span class="toc-text">先问树莓派自己</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%8D%E6%89%93%E5%BC%80%E5%8E%9F%E6%9D%A5%E9%82%A3%E4%B8%AA%E7%BD%91%E9%A1%B5"><span class="toc-text">再打开原来那个网页</span></a></li></ol></nav>
       <span>原载于 2016.09.21<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="zh-CN"><p>当年换浏览器的理由朴素得很。树莓派已经能开网页，偏偏想看的那几个页面用起来不顺手。于是想把 Chromium 装上去。</p>
-<p>旧文里最占地方的是三行下载地址。把开头那一大截删掉，剩下的文件名排在一起，反倒容易看清当年装了什么。</p>
-<h2 id="把文件名从右往左读"><a href="#把文件名从右往左读" class="headerlink" title="把文件名从右往左读"></a>把文件名从右往左读</h2><ul>
+    <div class="reading">
+      <div class="body" lang="zh-CN">
+
+
+
+
+
+
+
+
+
+<div class="prelude"><p>当年换浏览器的理由朴素得很。树莓派已经能开网页，偏偏想看的那几个页面用起来不顺手。于是想把 Chromium 装上去。</p><p>旧文里最占地方的是三行下载地址。把开头那一大截删掉，剩下的文件名排在一起，反倒容易看清当年装了什么。</p></div><section class="chapter chunk-1"><div class="sidenote">.deb</div><h2 id="把文件名从右往左读"><a href="#把文件名从右往左读" class="headerlink" title="把文件名从右往左读"></a>把文件名从右往左读</h2><ul>
 <li><strong>chromium-browser</strong> 是浏览器本身，旧包末尾写着 armhf。</li>
 <li><strong>chromium-browser-l10n</strong> 放本地化资源，那一份的架构标的是 all。</li>
 <li><strong>chromium-codecs-ffmpeg-extra</strong> 是配套的媒体编解码包，后面又出现了 armhf。</li>
-</ul>
-<p>三份文件中间都夹着 45.0.2454.85。把这些名字记下来就够了。那套第三方下载里的版本太老，别再拿来当日常浏览器。</p>
-<h2 id="先问树莓派自己"><a href="#先问树莓派自己" class="headerlink" title="先问树莓派自己"></a>先问树莓派自己</h2><p>在使用 APT 的 Raspberry Pi OS 上，可以先看系统版本、架构和软件源里有什么。这三行只查询信息。</p>
-<figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line"><span class="built_in">cat</span> /etc/os-release</span><br><span class="line">dpkg --print-architecture</span><br><span class="line">apt-cache search <span class="string">'^chromium'</span></span><br></pre></td></tr></tbody></table></figure>
-
-<p>在结果里挑出浏览器本体的包名，再用 <code>apt-cache policy 包名</code> 查看候选版本和来源。如果发行版仓库提供的包名就是 chromium，安装命令才是 <code>sudo apt install chromium</code>。找不到候选版本，先回去核对系统版本和软件源。</p>
-<h2 id="再打开原来那个网页"><a href="#再打开原来那个网页" class="headerlink" title="再打开原来那个网页"></a>再打开原来那个网页</h2><p>浏览器能启动，只过了第一关。当初是哪一页排版挤在一起，哪段视频播不了，就回到那一页再试一次。有声没画面和整页都卡，接下来要查的地方也不一样。</p>
-<p><a target="_blank" rel="noopener" href="https://www.raspberrypi.com/documentation/computers/os.html">Raspberry Pi OS 的软件包管理说明</a>比一串固定的安装包地址耐用得多。</p>
-</div>
+</ul><p>三份文件中间都夹着 45.0.2454.85。把这些名字记下来就够了。那套第三方下载里的版本太老，别再拿来当日常浏览器。</p></section><section class="chapter chunk-2"><div class="sidenote">APT</div><h2 id="先问树莓派自己"><a href="#先问树莓派自己" class="headerlink" title="先问树莓派自己"></a>先问树莓派自己</h2><p>在使用 APT 的 Raspberry Pi OS 上，可以先看系统版本、架构和软件源里有什么。这三行只查询信息。</p><figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line"><span class="built_in">cat</span> /etc/os-release</span><br><span class="line">dpkg --print-architecture</span><br><span class="line">apt-cache search <span class="string">'^chromium'</span></span><br></pre></td></tr></tbody></table></figure><p>在结果里挑出浏览器本体的包名，再用 <code>apt-cache policy 包名</code> 查看候选版本和来源。如果发行版仓库提供的包名就是 chromium，安装命令才是 <code>sudo apt install chromium</code>。找不到候选版本，先回去核对系统版本和软件源。</p></section><section class="chapter chunk-3"><div class="sidenote">www</div><h2 id="再打开原来那个网页"><a href="#再打开原来那个网页" class="headerlink" title="再打开原来那个网页"></a>再打开原来那个网页</h2><p>浏览器能启动，只过了第一关。当初是哪一页排版挤在一起，哪段视频播不了，就回到那一页再试一次。有声没画面和整页都卡，接下来要查的地方也不一样。</p><p><a target="_blank" rel="noopener" href="https://www.raspberrypi.com/documentation/computers/os.html">Raspberry Pi OS 的软件包管理说明</a>比一串固定的安装包地址耐用得多。</p></section></div>
       <div class="end"><span>✳</span> Xia Hua <a href="/tags/Linux/">#Linux</a><a href="/tags/%E6%A0%91%E8%8E%93%E6%B4%BE/">#树莓派</a><a href="/tags/%E6%95%99%E7%A8%8B/">#教程</a></div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2016/06/09/BiliBili-live-Danmu-on-Mac-OS-X/"><span>继续阅读</span><b>Bilibili Danmu in a Mac Terminal</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2016/06/09/BiliBili-live-Danmu-on-Mac-OS-X/"><span>继续阅读</span><svg class="lettering preview lt-danmu" viewBox="0 0 736 315" aria-hidden="true" focusable="false"><text class="lt-mono" x="4" y="38" font-size="34" textLength="576" lengthAdjust="spacingAndGlyphs" fill="#56f4bd">01  + + + + + + + + + + + + +</text><text class="lt-narrow" x="95" y="234" font-size="216" textLength="501" lengthAdjust="spacingAndGlyphs" fill="#f8f7f2">LIVE</text><circle cx="46" cy="159" r="26" fill="#f56879"/><text class="lt-mono" x="615" y="237" font-size="76" textLength="114" lengthAdjust="spacingAndGlyphs" fill="#56f4bd">>_</text><text class="lt-mono" x="339" y="300" font-size="30" textLength="386" lengthAdjust="spacingAndGlyphs" fill="#56f4bd">ROOM   /   05 s</text></svg><b>Bilibili Danmu in a Mac Terminal</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>

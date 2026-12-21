@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story topline book" data-edition="blink" style="--tone:#077467">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E6%8A%80%E6%9C%AF/"><strong>技术</strong></a><i></i><time datetime="2016-07-29">2016.07.29</time></div>
     <h1 lang="zh-CN"><span>打开 Arduino 套件，</span><span>先让一盏灯闪起来</span></h1>
-    <p>NFC 卡、摇杆、喇叭堆了一桌子。把它们先放回袋子里，只留一块 UNO R3 和一根 USB 线。</p>
+    <p class="deck">NFC 卡、摇杆、喇叭堆了一桌子。把它们先放回袋子里，只留一块 UNO R3 和一根 USB 线。</p>
+    <svg class="lettering ink lt-blink" viewBox="0 0 715 210" aria-hidden="true" focusable="false"><path d="M4 172H34V36h61v136h505V36h61v136h50" fill="none" stroke="#09756e" stroke-width="14" /><circle cx="34" cy="36" r="11" fill="#ef5128"/><circle cx="95" cy="36" r="11" fill="#201f1b"/><circle cx="600" cy="36" r="11" fill="#ef5128"/><circle cx="661" cy="36" r="11" fill="#201f1b"/><text class="lt-mono" x="41" y="114" font-size="25" textLength="49" lengthAdjust="spacingAndGlyphs" fill="#09756e">100</text><text class="lt-mono" x="146" y="147" font-size="130" textLength="404" lengthAdjust="spacingAndGlyphs" fill="#09756e">900</text><text class="lt-mono" x="645" y="203" font-size="20" textLength="34" lengthAdjust="spacingAndGlyphs" fill="#201f1b">ms</text></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,25 +51,25 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%88%E5%88%86%E6%B8%85%E4%B8%A4%E7%9B%8F%E7%81%AF"><span class="toc-text">先分清两盏灯</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%8A%8A-Blink-%E6%94%B9%E5%BE%97%E4%B8%80%E7%9C%BC%E5%B0%B1%E8%AE%A4%E5%BE%97%E5%87%BA%E6%9D%A5"><span class="toc-text">把 Blink 改得一眼就认得出来</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%8D%E6%89%93%E5%BC%80%E7%AC%AC%E4%BA%8C%E4%B8%AA%E8%A2%8B%E5%AD%90"><span class="toc-text">再打开第二个袋子</span></a></li></ol></nav>
       <span>原载于 2016.07.29<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="zh-CN"><p>收到 Starter Kit 的时候，连怎么开机都没弄明白。NFC 卡认识，摇杆也认识，剩下好些小袋子，光看外形完全猜不出是干什么用的。翻出一根方口 USB-B 线，顺着插头找，才找到这次的主角。</p>
-<p>之前玩树莓派，习惯了给它接屏幕、键盘，等它进桌面。对着 UNO R3 等，等多久也等不来一个桌面。</p>
-<h2 id="先分清两盏灯"><a href="#先分清两盏灯" class="headerlink" title="先分清两盏灯"></a>先分清两盏灯</h2><p>接上 USB，电源灯亮，只能说明板子得了电。旁边标着 L 的那一盏才好玩，它能告诉你刚才写的程序有没有真的跑起来。</p>
-<p>我当年用的是 OS X El Capitan 10.11.5，旧文大半篇都在和驱动较劲。今天再看，先拿一根能传数据的线，在 Arduino IDE 里选择 Arduino Uno 和对应端口。拔掉板子看哪个端口消失，再插上看哪个回来。别为了装一份来路不明的旧驱动去关系统保护。</p>
-<h2 id="把-Blink-改得一眼就认得出来"><a href="#把-Blink-改得一眼就认得出来" class="headerlink" title="把 Blink 改得一眼就认得出来"></a>把 Blink 改得一眼就认得出来</h2><p>打开 IDE 的示例，找到 Basics 里的 Blink。先别忙着上传。板子上原本就可能有个会闪的程序，原样再传一次，怎么知道闪的是哪一份？</p>
-<p>把亮灯的时间缩短，熄灯的时间拉长，改成下面这样。</p>
-<figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="function"><span class="type">void</span> <span class="title">setup</span><span class="params">()</span> </span>{</span><br><span class="line">  <span class="built_in">pinMode</span>(LED_BUILTIN, OUTPUT);</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">loop</span><span class="params">()</span> </span>{</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, HIGH);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">100</span>);</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, LOW);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">900</span>);</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+    <div class="reading">
+      <div class="body" lang="zh-CN">
 
-<p>选好端口，点上传。现在一秒钟里，灯只亮十分之一秒。再把 100 和 900 对调，它就变成偶尔眨一下眼。两段程序加起来只差两个数，站远一点也看得出区别。</p>
-<h2 id="再打开第二个袋子"><a href="#再打开第二个袋子" class="headerlink" title="再打开第二个袋子"></a>再打开第二个袋子</h2><p>接下来想试摇杆，可以先只读一个方向，把读到的数字送到串口监视器。推到左边，松手，推到右边，看三次读数。等数字真的跟着手走，再让它控制刚才那盏灯的快慢。</p>
-<p>这样一来，盒子里几十个零件，今天用两个就有得玩了。</p>
-<p><a target="_blank" rel="noopener" href="https://docs.arduino.cc/tutorials/uno-rev3/Blink">Arduino 官方 Blink 示例</a> · <a href="/2016/10/26/Arduino-Basic-Connections/">桌边的接线图册</a></p>
-</div>
+
+
+
+
+
+
+
+
+
+
+<div class="prelude"><p>收到 Starter Kit 的时候，连怎么开机都没弄明白。NFC 卡认识，摇杆也认识，剩下好些小袋子，光看外形完全猜不出是干什么用的。翻出一根方口 USB-B 线，顺着插头找，才找到这次的主角。</p><p>之前玩树莓派，习惯了给它接屏幕、键盘，等它进桌面。对着 UNO R3 等，等多久也等不来一个桌面。</p></div><section class="chapter chunk-1"><div class="sidenote"><b>L</b><small>LED</small></div><h2 id="先分清两盏灯"><a href="#先分清两盏灯" class="headerlink" title="先分清两盏灯"></a>先分清两盏灯</h2><p>接上 USB，电源灯亮，只能说明板子得了电。旁边标着 L 的那一盏才好玩，它能告诉你刚才写的程序有没有真的跑起来。</p><p>我当年用的是 OS X El Capitan 10.11.5，旧文大半篇都在和驱动较劲。今天再看，先拿一根能传数据的线，在 Arduino IDE 里选择 Arduino Uno 和对应端口。拔掉板子看哪个端口消失，再插上看哪个回来。别为了装一份来路不明的旧驱动去关系统保护。</p></section><section class="chapter chunk-2"><div class="sidenote"><b>01</b><small>BLINK</small></div><h2 id="把-Blink-改得一眼就认得出来"><a href="#把-Blink-改得一眼就认得出来" class="headerlink" title="把 Blink 改得一眼就认得出来"></a>把 Blink 改得一眼就认得出来</h2><p>打开 IDE 的示例，找到 Basics 里的 Blink。先别忙着上传。板子上原本就可能有个会闪的程序，原样再传一次，怎么知道闪的是哪一份？</p><p>把亮灯的时间缩短，熄灯的时间拉长，改成下面这样。</p><figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="function"><span class="type">void</span> <span class="title">setup</span><span class="params">()</span> </span>{</span><br><span class="line">  <span class="built_in">pinMode</span>(LED_BUILTIN, OUTPUT);</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">loop</span><span class="params">()</span> </span>{</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, HIGH);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">100</span>);</span><br><span class="line">  <span class="built_in">digitalWrite</span>(LED_BUILTIN, LOW);</span><br><span class="line">  <span class="built_in">delay</span>(<span class="number">900</span>);</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure><p>选好端口，点上传。现在一秒钟里，灯只亮十分之一秒。再把 100 和 900 对调，它就变成偶尔眨一下眼。两段程序加起来只差两个数，站远一点也看得出区别。</p><div class="inset pulse"><b>亮 100 ms</b><b>灭 900 ms</b><div class="pulse-line"></div><button type="button" aria-label="交换亮灯和熄灯时长">交换时长 ⇄</button></div></section><section class="chapter chunk-3"><div class="sidenote"><b>02</b><small>INPUT</small></div><h2 id="再打开第二个袋子"><a href="#再打开第二个袋子" class="headerlink" title="再打开第二个袋子"></a>再打开第二个袋子</h2><p>接下来想试摇杆，可以先只读一个方向，把读到的数字送到串口监视器。推到左边，松手，推到右边，看三次读数。等数字真的跟着手走，再让它控制刚才那盏灯的快慢。</p><p>这样一来，盒子里几十个零件，今天用两个就有得玩了。</p><p><a target="_blank" rel="noopener" href="https://docs.arduino.cc/tutorials/uno-rev3/Blink">Arduino 官方 Blink 示例</a> · <a href="/2016/10/26/Arduino-Basic-Connections/">桌边的接线图册</a></p></section></div>
       <div class="end"><span>✳</span> Xia Hua <a href="/tags/%E5%8D%95%E7%89%87%E6%9C%BA/">#单片机</a><a href="/tags/%E7%A0%94%E7%A9%B6/">#研究</a><a href="/tags/%E6%8A%80%E6%9C%AF/">#技术</a></div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2016/10/26/Arduino-Basic-Connections/"><span>继续阅读</span><b>Arduino 接线图，摊开来查</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2016/10/26/Arduino-Basic-Connections/"><span>继续阅读</span><svg class="lettering preview lt-abc" viewBox="0 0 570 344" aria-hidden="true" focusable="false"><text class="lt-bold" x="22" y="250" font-size="310" textLength="518" lengthAdjust="spacingAndGlyphs" fill="#00586b">abc</text><path d="M6 20H140v47M118 282H336v32h178M388 70V26H532M6 172H35" fill="none" stroke="#e14b19" stroke-width="6" /><circle cx="140" cy="67" r="10" fill="#e14b19"/><circle cx="140" cy="67" r="4" fill="#f8f7f2"/><circle cx="118" cy="282" r="10" fill="#e14b19"/><circle cx="118" cy="282" r="4" fill="#f8f7f2"/><circle cx="514" cy="314" r="10" fill="#e14b19"/><circle cx="514" cy="314" r="4" fill="#f8f7f2"/><circle cx="388" cy="70" r="10" fill="#e14b19"/><circle cx="388" cy="70" r="4" fill="#f8f7f2"/><circle cx="532" cy="26" r="10" fill="#e14b19"/><circle cx="532" cy="26" r="4" fill="#f8f7f2"/><circle cx="6" cy="172" r="10" fill="#e14b19"/><circle cx="6" cy="172" r="4" fill="#f8f7f2"/><text class="lt-mono" x="29" y="329" font-size="22" textLength="136" lengthAdjust="spacingAndGlyphs" fill="#00586b">01 – 18</text></svg><b>Arduino 接线图，摊开来查</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>

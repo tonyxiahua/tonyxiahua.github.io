@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story middle split" data-edition="windows" style="--tone:#ac3816">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E6%8A%80%E6%9C%AF/"><strong>技术</strong></a><i></i><time datetime="2016-11-22">2016.11.22</time></div>
     <h1 lang="zh-CN"><span>以前写完一篇博客，</span><span>还得打开两个窗口</span></h1>
-    <p>左边是 Cyberduck，右边是 PuTTY。一个看网页放到了哪里，另一个看服务器到底在读哪一份。</p>
+    <p class="deck">左边是 Cyberduck，右边是 PuTTY。一个看网页放到了哪里，另一个看服务器到底在读哪一份。</p>
+    <svg class="lettering ink lt-windows" viewBox="0 0 799 283" aria-hidden="true" focusable="false"><path d="M5 279V8h370v271ZM424 279V8h370v271ZM5 50H375M424 50H794" fill="none" stroke="#201f1b" stroke-width="6" /><text class="lt-bold" x="60" y="234" font-size="219" textLength="108" lengthAdjust="spacingAndGlyphs" fill="#a33913">/</text><text class="lt-mono" x="460" y="246" font-size="236" textLength="171" lengthAdjust="spacingAndGlyphs" fill="#a33913">></text><rect x="640" y="229" width="109" height="16" fill="#201f1b"/><text class="lt-mono" x="25" y="37" font-size="20" textLength="74" lengthAdjust="spacingAndGlyphs" fill="#201f1b">SFTP</text><text class="lt-mono" x="447" y="37" font-size="20" textLength="53" lengthAdjust="spacingAndGlyphs" fill="#201f1b">SSH</text><path d="M185 164h225l-24-24m24 24-24 24" fill="none" stroke="#a33913" stroke-width="10" /></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,22 +51,22 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B7%A6%E8%BE%B9%EF%BC%8C%E6%8A%8A%E6%96%87%E4%BB%B6%E6%94%BE%E4%B8%8A%E5%8E%BB"><span class="toc-text">左边，把文件放上去</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%B3%E8%BE%B9%EF%BC%8C%E7%9C%8B%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%94%B6%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88"><span class="toc-text">右边，看服务器收到了什么</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%A4%E5%B9%B4%E4%BB%A5%E5%90%8E"><span class="toc-text">两年以后</span></a></li></ol></nav>
       <span>原载于 2016.11.22<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="zh-CN"><p>这篇发出去的时候，博客还住在自己的 Linux 服务器上。写完文章按下保存，读者那边可不会跟着多出一个字。中间还隔着两个窗口。</p>
-<h2 id="左边，把文件放上去"><a href="#左边，把文件放上去" class="headerlink" title="左边，把文件放上去"></a>左边，把文件放上去</h2><p>在本地生成一次 Hexo 站点，先从 public 里点开刚写的那篇。拿这篇自己做例子，它在日期目录下面，最后一层叫 Hexo-With-Cyberduck-Blog-Post，里面才是 index.html。</p>
-<p>打开 Cyberduck，用 SFTP 连上主机。第一次连接时，要用服务商控制台等可信渠道给出的<a target="_blank" rel="noopener" href="https://docs.cyberduck.io/protocols/sftp/">主机指纹</a>核对弹窗。确认远端的站点根目录，再把 public <strong>里面的内容</strong>放进去。</p>
-<p>多套一层 public，最有趣的情况就来了。明明看着传输进度跑完了，刷新首页，还是昨天那一篇。</p>
-<h2 id="右边，看服务器收到了什么"><a href="#右边，看服务器收到了什么" class="headerlink" title="右边，看服务器收到了什么"></a>右边，看服务器收到了什么</h2><p>在 Windows 上用 PuTTY 建立 SSH 会话。先看自己在哪个目录，再确认文件更新时间。下面的相对路径以站点根目录为起点。</p>
-<figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span> -l index.html</span><br><span class="line"><span class="built_in">ls</span> -l 2016/11/22/Hexo-With-Cyberduck-Blog-Post/</span><br></pre></td></tr></tbody></table></figure>
+    <div class="reading">
+      <div class="body" lang="zh-CN">
 
-<p>如果首页更新了，点进文章却找不到，先看右边那一串目录。文章打开了，只有图不见，再把图片地址和上传的文件名逐字对照。一个大写字母就够人来回切好几次窗口。</p>
-<h2 id="两年以后"><a href="#两年以后" class="headerlink" title="两年以后"></a>两年以后</h2><p>后来<a href="/2018/08/07/%E6%96%B0%E7%9A%84%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98/">转学那年搬到 GitHub Pages</a>，日常发文章用不着这两个窗口了。倒是最后那个小检查还值得留着。把新文章的地址直接贴进一个空白窗口，从站外走一遍，看看别人到底能读到什么。</p>
-</div>
+
+
+
+
+
+
+
+<div class="prelude"><p>这篇发出去的时候，博客还住在自己的 Linux 服务器上。写完文章按下保存，读者那边可不会跟着多出一个字。中间还隔着两个窗口。</p></div><section class="chapter chunk-1"><div class="sidenote">Cyberduck</div><h2 id="左边，把文件放上去"><a href="#左边，把文件放上去" class="headerlink" title="左边，把文件放上去"></a>左边，把文件放上去</h2><p>在本地生成一次 Hexo 站点，先从 public 里点开刚写的那篇。拿这篇自己做例子，它在日期目录下面，最后一层叫 Hexo-With-Cyberduck-Blog-Post，里面才是 index.html。</p><p>打开 Cyberduck，用 SFTP 连上主机。第一次连接时，要用服务商控制台等可信渠道给出的<a target="_blank" rel="noopener" href="https://docs.cyberduck.io/protocols/sftp/">主机指纹</a>核对弹窗。确认远端的站点根目录，再把 public <strong>里面的内容</strong>放进去。</p><p>多套一层 public，最有趣的情况就来了。明明看着传输进度跑完了，刷新首页，还是昨天那一篇。</p></section><section class="chapter chunk-2"><div class="sidenote">PuTTY</div><h2 id="右边，看服务器收到了什么"><a href="#右边，看服务器收到了什么" class="headerlink" title="右边，看服务器收到了什么"></a>右边，看服务器收到了什么</h2><p>在 Windows 上用 PuTTY 建立 SSH 会话。先看自己在哪个目录，再确认文件更新时间。下面的相对路径以站点根目录为起点。</p><figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span> -l index.html</span><br><span class="line"><span class="built_in">ls</span> -l 2016/11/22/Hexo-With-Cyberduck-Blog-Post/</span><br></pre></td></tr></tbody></table></figure><p>如果首页更新了，点进文章却找不到，先看右边那一串目录。文章打开了，只有图不见，再把图片地址和上传的文件名逐字对照。一个大写字母就够人来回切好几次窗口。</p></section><section class="chapter chunk-3"><div class="sidenote">2018</div><h2 id="两年以后"><a href="#两年以后" class="headerlink" title="两年以后"></a>两年以后</h2><p>后来<a href="/2018/08/07/%E6%96%B0%E7%9A%84%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98/">转学那年搬到 GitHub Pages</a>，日常发文章用不着这两个窗口了。倒是最后那个小检查还值得留着。把新文章的地址直接贴进一个空白窗口，从站外走一遍，看看别人到底能读到什么。</p></section></div>
       <div class="end"><span>✳</span> Xia Hua </div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2016/11/26/HttpDoser-Python-%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD/"><span>继续阅读</span><b>密码被改以后，服务器还在替谁工作</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2016/11/26/HttpDoser-Python-%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD/"><span>继续阅读</span><svg class="lettering preview lt-incident" viewBox="0 0 680 274" aria-hidden="true" focusable="false"><text class="lt-mono" x="5" y="27" font-size="24" textLength="156" lengthAdjust="spacingAndGlyphs" fill="#f8f7f2">ACCESS</text><text class="lt-mono" x="518" y="27" font-size="24" textLength="151" lengthAdjust="spacingAndGlyphs" fill="#fc7955">DENIED</text><g transform="translate(65 144)"><g transform="rotate(0)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(45)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(90)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(135)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g></g><g transform="translate(201 144)"><g transform="rotate(0)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(45)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(90)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(135)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g></g><g transform="translate(337 144)"><g transform="rotate(0)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(45)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(90)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(135)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g></g><g transform="translate(473 144)"><g transform="rotate(0)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(45)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(90)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g><g transform="rotate(135)"><rect x="-11" y="-60" width="22" height="120" fill="#f8f7f2"/></g></g><g transform="translate(609 144)"><g transform="rotate(0)"><rect x="-11" y="-60" width="22" height="120" fill="#ff6537"/></g><g transform="rotate(45)"><rect x="-11" y="-60" width="22" height="120" fill="#ff6537"/></g><g transform="rotate(90)"><rect x="-11" y="-60" width="22" height="120" fill="#ff6537"/></g><g transform="rotate(135)"><rect x="-11" y="-60" width="22" height="120" fill="#ff6537"/></g></g><rect x="6" y="242" width="516" height="10" fill="#f8f7f2"/><rect x="540" y="242" width="130" height="10" fill="#ff6537"/></svg><b>密码被改以后，服务器还在替谁工作</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>

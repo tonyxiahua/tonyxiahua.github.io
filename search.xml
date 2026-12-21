@@ -1,27 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>Arduino 接线图，摊开来查</title>
-    <url>/2016/10/26/Arduino-Basic-Connections/</url>
-    <content><![CDATA[<p>找一张数码管接线图的时候，最怕翻了十几屏，才发现自己找的是另外一种数码管。这里把 Pighixxx 的 <em>Arduino Basic Connections</em> 重新排了一遍。图上的浅灰色大字就是页码，点开任意一张都能看原图。</p>
-<h2 id="先找按钮，再看输出"><a href="#先找按钮，再看输出" class="headerlink" title="先找按钮，再看输出"></a>先找按钮，再看输出</h2><p>桌上要是只有按钮和一盏灯，从图 01 开始就够了。先用手指沿着线走一遍，按下和松开时，输入端各接到了哪里？再看下一张，换一个能感受光线的元件，读到的值会怎么变化？</p>
-<p><img src="/images/arduino_basic_connections/1.jpg" alt="封面 · Arduino Basic Connections"><br><img src="/images/arduino_basic_connections/2.jpg" alt="图 01 · 开关、按钮和电位器"><br><img src="/images/arduino_basic_connections/3.jpg" alt="图 02 · 光敏元件与输入电路"></p>
-<p>图 03 到 07 放在一起看，最有意思的是控制信号和负载各走哪条线。遇到继电器或电机，先认清型号、供电和驱动部分。旧图只用来读电路，入门实验留在低压范围内。</p>
-<p><img src="/images/arduino_basic_connections/4.jpg" alt="图 03 · 继电器和触点"><br><img src="/images/arduino_basic_connections/5.jpg" alt="图 04 · 扬声器与灯泡"><br><img src="/images/arduino_basic_connections/6.jpg" alt="图 05 · 电机与开关电路"><br><img src="/images/arduino_basic_connections/7.jpg" alt="图 06 · 驱动与保护器件"><br><img src="/images/arduino_basic_connections/8.jpg" alt="图 07 · 蜂鸣器"></p>
-<h2 id="数码管和液晶屏"><a href="#数码管和液晶屏" class="headerlink" title="数码管和液晶屏"></a>数码管和液晶屏</h2><p>这几张原来在文件夹里的顺序有点乱。先看单个数字怎么亮，再看四个数字怎么轮流亮，最后才轮到驱动芯片。到了字符屏，可以对比图 11 和 12，数一数从开发板那边过来的信号线少了几根。</p>
-<p><img src="/images/arduino_basic_connections/11.jpg" alt="图 08 · 单个数码管的段位"><br><img src="/images/arduino_basic_connections/12.jpg" alt="图 09 · 四位数码管与按键矩阵"><br><img src="/images/arduino_basic_connections/9.jpg" alt="图 10 · 数码管驱动芯片"><br><img src="/images/arduino_basic_connections/10.jpg" alt="图 11 · 字符液晶屏并行接线"><br><img src="/images/arduino_basic_connections/13.jpg" alt="图 12 · 字符屏与移位寄存器"><br><img src="/images/arduino_basic_connections/14.jpg" alt="图 13 · 两种显示模块的引脚"></p>
-<h2 id="从转动到通信"><a href="#从转动到通信" class="headerlink" title="从转动到通信"></a>从转动到通信</h2><p>剩下这几张要和手里的器件对照着看。外形很像的插座，第一脚的位置未必相同。把插座开口朝向和图上的标记对齐，再开始数脚位。</p>
-<p><img src="/images/arduino_basic_connections/15.jpg" alt="图 14 · 步进电机驱动"><br><img src="/images/arduino_basic_connections/16.jpg" alt="图 15 · 图形液晶屏"><br><img src="/images/arduino_basic_connections/17.jpg" alt="图 16 · 定时和脉冲电路"><br><img src="/images/arduino_basic_connections/18.jpg" alt="图 17 · 存储卡接口"><br><img src="/images/arduino_basic_connections/19.jpg" alt="图 18 · 串行通信接口"></p>
-<h2 id="最值得单独印的一页"><a href="#最值得单独印的一页" class="headerlink" title="最值得单独印的一页"></a>最值得单独印的一页</h2><p>电阻混到一个袋子里，迟早要翻这一张。拿常见的四色环举例，棕、黑、红、金，前两位合起来是 10，红色表示乘 100，算下来就是 1 kΩ。最后的金色标的是允许偏差。</p>
-<p><img src="/images/arduino_basic_connections/20.jpg" alt="附页 · 电阻色环速查"></p>
-<p>全套插图来自 <a href="https://www.pighixxx.com/">Pighixxx</a>，原图上的署名和标记都保留着。刚拆开套件的话，可以先从 <a href="/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/">UNO R3 上那盏小灯</a>玩起。</p>
+    <title>天一冷，A4 的刹车灯就闪三下</title>
+    <url>/2016/12/08/Audi-B6-A4-Break-Fluid-Warning-on-cold-days/</url>
+    <content><![CDATA[<p>嘀、嘀、嘀。</p>
+<p>手刹灯跟着闪三下。</p>
+<p>冬天一到，我这辆 B6 A4 开始报刹车系统警告。有时响完就停，运气不好的时候一直报。最叫人摸不着头脑的是，天气一暖和，它又安静了。</p>
+<blockquote>
+<p>如果驻车制动已经释放，红色制动警告仍然亮起或闪烁，应尽快安全停车，停止驾驶，联系道路救援并由专业人员检查。具体警示含义请查<a href="https://maintenance.audiusa.com/">对应车辆的手册</a>。</p>
+</blockquote>
+<h2 id="论坛里也有人听见这三声"><a href="#论坛里也有人听见这三声" class="headerlink" title="论坛里也有人听见这三声"></a>论坛里也有人听见这三声</h2><p>搜英文的 Brake Fluid Warning on Cold Days，能翻到和我形容得几乎一样的帖子。有人提到卡钳附近的漏液，有人最后查的是液位传感器，还有人说自己车上的 ESP 灯也跟着亮。</p>
+<p>读这种帖子有个麻烦。楼主写开头的时候，恨不得把车子那几声响都拼出来。等到下面有人问“最后怎么修好的”，帖子往往就停在这里了。</p>
+<p>我的旧记录里能确定的是冷天、提示音和闪灯。另一篇<a href="/2016/11/16/Audi-B6-A4-Fault-Code-%E6%95%85%E9%9A%9C%E4%BB%A3%E7%A0%81%E5%BE%85%E7%BB%B4%E4%BF%AE/">全车扫描</a>里的 00526 指向制动灯开关，单凭那个号码解释不了这次的液位报警。</p>
+<h2 id="补上这一辆车的结尾"><a href="#补上这一辆车的结尾" class="headerlink" title="补上这一辆车的结尾"></a>补上这一辆车的结尾</h2><p>当时刹车片、刹车盘和刹车液都已经临近保养。后来记下的判断是，刹车片磨损，刹车液液面随之下降，触发了警告。那次冲洗制动系统、换入新液之后，直到写下更新，没再听见那三声。</p>
+<p>回头看，原笔记少了两项很有用的数，维修前的实际液位和刹车片剩余厚度。没有这两个数，也就没法从这里推算另一辆车离报警还差多少。把结果补回来，至少下一个搜到同样英文标题的人能读到结尾。</p>
 ]]></content>
       <categories>
-        <category>技术</category>
+        <category>汽车</category>
       </categories>
       <tags>
-        <tag>Arduino</tag>
-        <tag>单片机</tag>
+        <tag>Audi</tag>
+        <tag>A4</tag>
       </tags>
   </entry>
   <entry>
@@ -50,25 +49,27 @@
       </tags>
   </entry>
   <entry>
-    <title>天一冷，A4 的刹车灯就闪三下</title>
-    <url>/2016/12/08/Audi-B6-A4-Break-Fluid-Warning-on-cold-days/</url>
-    <content><![CDATA[<p>嘀、嘀、嘀。手刹灯跟着闪三下。</p>
-<p>冬天一到，我这辆 B6 A4 开始报刹车系统警告。有时响完就停，运气不好的时候一直报。最叫人摸不着头脑的是，天气一暖和，它又安静了。</p>
-<blockquote>
-<p>如果驻车制动已经释放，红色制动警告仍然亮起或闪烁，应尽快安全停车，停止驾驶，联系道路救援并由专业人员检查。具体警示含义请查<a href="https://maintenance.audiusa.com/">对应车辆的手册</a>。</p>
-</blockquote>
-<h2 id="论坛里也有人听见这三声"><a href="#论坛里也有人听见这三声" class="headerlink" title="论坛里也有人听见这三声"></a>论坛里也有人听见这三声</h2><p>搜英文的 Brake Fluid Warning on Cold Days，能翻到和我形容得几乎一样的帖子。有人提到卡钳附近的漏液，有人最后查的是液位传感器，还有人说自己车上的 ESP 灯也跟着亮。</p>
-<p>读这种帖子有个麻烦。楼主写开头的时候，恨不得把车子那几声响都拼出来。等到下面有人问“最后怎么修好的”，帖子往往就停在这里了。</p>
-<p>我的旧记录里能确定的是冷天、提示音和闪灯。另一篇<a href="/2016/11/16/Audi-B6-A4-Fault-Code-%E6%95%85%E9%9A%9C%E4%BB%A3%E7%A0%81%E5%BE%85%E7%BB%B4%E4%BF%AE/">全车扫描</a>里的 00526 指向制动灯开关，单凭那个号码解释不了这次的液位报警。</p>
-<h2 id="补上这一辆车的结尾"><a href="#补上这一辆车的结尾" class="headerlink" title="补上这一辆车的结尾"></a>补上这一辆车的结尾</h2><p>当时刹车片、刹车盘和刹车液都已经临近保养。后来记下的判断是，刹车片磨损，刹车液液面随之下降，触发了警告。那次冲洗制动系统、换入新液之后，直到写下更新，没再听见那三声。</p>
-<p>回头看，原笔记少了两项很有用的数，维修前的实际液位和刹车片剩余厚度。没有这两个数，也就没法从这里推算另一辆车离报警还差多少。把结果补回来，至少下一个搜到同样英文标题的人能读到结尾。</p>
+    <title>Arduino 接线图，摊开来查</title>
+    <url>/2016/10/26/Arduino-Basic-Connections/</url>
+    <content><![CDATA[<p>找一张数码管接线图的时候，最怕翻了十几屏，才发现自己找的是另外一种数码管。这里把 Pighixxx 的 <em>Arduino Basic Connections</em> 重新排了一遍。图上的浅灰色大字就是页码，点开任意一张都能看原图。</p>
+<h2 id="先找按钮，再看输出"><a href="#先找按钮，再看输出" class="headerlink" title="先找按钮，再看输出"></a>先找按钮，再看输出</h2><p>桌上要是只有按钮和一盏灯，从图 01 开始就够了。先用手指沿着线走一遍，按下和松开时，输入端各接到了哪里？再看下一张，换一个能感受光线的元件，读到的值会怎么变化？</p>
+<p><img src="/images/arduino_basic_connections/1.jpg" alt="封面 · Arduino Basic Connections"><br><img src="/images/arduino_basic_connections/2.jpg" alt="图 01 · 开关、按钮和电位器"><br><img src="/images/arduino_basic_connections/3.jpg" alt="图 02 · 光敏元件与输入电路"></p>
+<p>图 03 到 07 放在一起看，最有意思的是控制信号和负载各走哪条线。遇到继电器或电机，先认清型号、供电和驱动部分。旧图只用来读电路，入门实验留在低压范围内。</p>
+<p><img src="/images/arduino_basic_connections/4.jpg" alt="图 03 · 继电器和触点"><br><img src="/images/arduino_basic_connections/5.jpg" alt="图 04 · 扬声器与灯泡"><br><img src="/images/arduino_basic_connections/6.jpg" alt="图 05 · 电机与开关电路"><br><img src="/images/arduino_basic_connections/7.jpg" alt="图 06 · 驱动与保护器件"><br><img src="/images/arduino_basic_connections/8.jpg" alt="图 07 · 蜂鸣器"></p>
+<h2 id="数码管和液晶屏"><a href="#数码管和液晶屏" class="headerlink" title="数码管和液晶屏"></a>数码管和液晶屏</h2><p>这几张原来在文件夹里的顺序有点乱。先看单个数字怎么亮，再看四个数字怎么轮流亮，最后才轮到驱动芯片。到了字符屏，可以对比图 11 和 12，数一数从开发板那边过来的信号线少了几根。</p>
+<p><img src="/images/arduino_basic_connections/11.jpg" alt="图 08 · 单个数码管的段位"><br><img src="/images/arduino_basic_connections/12.jpg" alt="图 09 · 四位数码管与按键矩阵"><br><img src="/images/arduino_basic_connections/9.jpg" alt="图 10 · 数码管驱动芯片"><br><img src="/images/arduino_basic_connections/10.jpg" alt="图 11 · 字符液晶屏并行接线"><br><img src="/images/arduino_basic_connections/13.jpg" alt="图 12 · 字符屏与移位寄存器"><br><img src="/images/arduino_basic_connections/14.jpg" alt="图 13 · 两种显示模块的引脚"></p>
+<h2 id="从转动到通信"><a href="#从转动到通信" class="headerlink" title="从转动到通信"></a>从转动到通信</h2><p>剩下这几张要和手里的器件对照着看。外形很像的插座，第一脚的位置未必相同。把插座开口朝向和图上的标记对齐，再开始数脚位。</p>
+<p><img src="/images/arduino_basic_connections/15.jpg" alt="图 14 · 步进电机驱动"><br><img src="/images/arduino_basic_connections/16.jpg" alt="图 15 · 图形液晶屏"><br><img src="/images/arduino_basic_connections/17.jpg" alt="图 16 · 定时和脉冲电路"><br><img src="/images/arduino_basic_connections/18.jpg" alt="图 17 · 存储卡接口"><br><img src="/images/arduino_basic_connections/19.jpg" alt="图 18 · 串行通信接口"></p>
+<h2 id="最值得单独印的一页"><a href="#最值得单独印的一页" class="headerlink" title="最值得单独印的一页"></a>最值得单独印的一页</h2><p>电阻混到一个袋子里，迟早要翻这一张。拿常见的四色环举例，棕、黑、红、金，前两位合起来是 10，红色表示乘 100，算下来就是 1 kΩ。最后的金色标的是允许偏差。</p>
+<p><img src="/images/arduino_basic_connections/20.jpg" alt="附页 · 电阻色环速查"></p>
+<p>全套插图来自 <a href="https://www.pighixxx.com/">Pighixxx</a>，原图上的署名和标记都保留着。刚拆开套件的话，可以先从 <a href="/2016/07/29/Arduino-UNO-R3-%E4%B8%8A%E6%89%8B%E6%B5%8B%E8%AF%95/">UNO R3 上那盏小灯</a>玩起。</p>
 ]]></content>
       <categories>
-        <category>汽车</category>
+        <category>技术</category>
       </categories>
       <tags>
-        <tag>Audi</tag>
-        <tag>A4</tag>
+        <tag>单片机</tag>
+        <tag>Arduino</tag>
       </tags>
   </entry>
   <entry>
@@ -83,6 +84,23 @@
 </ul>
 <h2 id="两篇容易放错文件夹的文章"><a href="#两篇容易放错文件夹的文章" class="headerlink" title="两篇容易放错文件夹的文章"></a>两篇容易放错文件夹的文章</h2><p><a href="https://www.audizine.com/threads/b6-a4-1-8t-timing-belt-and-water-pump-diy.146166/">正时皮带和水泵</a> 那篇标题里最值得划线的是 <strong>1.8T</strong>。另一篇<a href="https://www.audiworld.com/tech/eng117.shtml">冷却液温度传感器</a> 的主角是 <strong>2002 年的 S6</strong>，收进来做对照，不能照搬到 B6 上。</p>
 <p>十多年过去，老论坛里的图片和链接可能已经搬家。所以上面尽量把原来的型号和零件名写全。哪天链接只剩下一个 404，这一页还能当作一张搜索清单。</p>
+]]></content>
+      <categories>
+        <category>汽车</category>
+      </categories>
+      <tags>
+        <tag>Audi</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>A4 空调面板上的摄氏和华氏</title>
+    <url>/2016/11/02/Audi-B6-A4-%E5%88%87%E6%8D%A2%E6%B8%A9%E5%BA%A6%E5%8D%95%E4%BD%8D/</url>
+    <content><![CDATA[<p>习惯了摄氏度，坐进美规 A4，空调上一个大大的 68。明知道是华氏度，脑子里还是得停一下，算算它到底有多热。</p>
+<p>68°F 正好是 20°C。记住这一对数字，切换完很容易看出面板刚才改了什么。</p>
+<h2 id="内循环键旁边的加减号"><a href="#内循环键旁边的加减号" class="headerlink" title="内循环键旁边的加减号"></a>内循环键旁边的加减号</h2><p>2016 年的笔记写的是按住内循环和降温键三秒。整理旧文时重新查了 <a href="https://mr-fix.info/audi-a4-b6-b7-temperature-units-change-climatronic/">B6、B7 的 Climatronic 面板说明</a>，那里配的却是驾驶席的<strong>升温键</strong>。旧文没有留下当时的面板照片，两个方向不能混着写。</p>
+<p>按这份图解，停车后接通点火开关，打开空调，同时按住内循环和驾驶席温度加号键，观察温度旁边的单位。面板不同，先核对随车说明书。</p>
+<h2 id="从-68-回到-20"><a href="#从-68-回到-20" class="headerlink" title="从 68 回到 20"></a>从 68 回到 20</h2><p>切完以后，先看数字旁边那个小小的 °C 或 °F，再看仪表里的车外温度。要是只从 68 变成了 69，单位没变，刚才调高的就是设定温度。把它调回去就好。</p>
+<p>原本只想记一个快捷键，结果整篇里最有用的，可能还是开头那两个数。</p>
 ]]></content>
       <categories>
         <category>汽车</category>
@@ -175,23 +193,6 @@
       </tags>
   </entry>
   <entry>
-    <title>A4 空调面板上的摄氏和华氏</title>
-    <url>/2016/11/02/Audi-B6-A4-%E5%88%87%E6%8D%A2%E6%B8%A9%E5%BA%A6%E5%8D%95%E4%BD%8D/</url>
-    <content><![CDATA[<p>习惯了摄氏度，坐进美规 A4，空调上一个大大的 68。明知道是华氏度，脑子里还是得停一下，算算它到底有多热。</p>
-<p>68°F 正好是 20°C。记住这一对数字，切换完很容易看出面板刚才改了什么。</p>
-<h2 id="内循环键旁边的加减号"><a href="#内循环键旁边的加减号" class="headerlink" title="内循环键旁边的加减号"></a>内循环键旁边的加减号</h2><p>2016 年的笔记写的是按住内循环和降温键三秒。整理旧文时重新查了 <a href="https://mr-fix.info/audi-a4-b6-b7-temperature-units-change-climatronic/">B6、B7 的 Climatronic 面板说明</a>，那里配的却是驾驶席的<strong>升温键</strong>。旧文没有留下当时的面板照片，两个方向不能混着写。</p>
-<p>按这份图解，停车后接通点火开关，打开空调，同时按住内循环和驾驶席温度加号键，观察温度旁边的单位。面板不同，先核对随车说明书。</p>
-<h2 id="从-68-回到-20"><a href="#从-68-回到-20" class="headerlink" title="从 68 回到 20"></a>从 68 回到 20</h2><p>切完以后，先看数字旁边那个小小的 °C 或 °F，再看仪表里的车外温度。要是只从 68 变成了 69，单位没变，刚才调高的就是设定温度。把它调回去就好。</p>
-<p>原本只想记一个快捷键，结果整篇里最有用的，可能还是开头那两个数。</p>
-]]></content>
-      <categories>
-        <category>汽车</category>
-      </categories>
-      <tags>
-        <tag>Audi</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>给老 A4 换一块彩色仪表屏？</title>
     <url>/2016/10/29/Audi-B6-A4-%E5%BD%A9%E8%89%B2%E4%B8%AD%E6%8E%A7%E5%B1%8F%E5%B9%95/</url>
     <content><![CDATA[<p>在 YouTube 看见一辆老款 B6 A4，仪表中间那块小屏幕变成了彩色，还多了几页自检信息。第一反应很简单，我也想要一个。打开 eBay 翻了一圈，没找到。</p>
@@ -212,26 +213,28 @@
       </tags>
   </entry>
   <entry>
-    <title>在 Audition 里，听一听正中间</title>
-    <url>/2016/10/21/AuditionTakeVoice/</url>
-    <content><![CDATA[<p>找不到清唱版，手里偏偏只有一首已经混好的立体声。打开 Adobe Audition，先别急着把整首歌扔进去处理。挑十秒钟，最好前半句只有主唱，后半句鼓和伴唱一起进来。</p>
-<h2 id="人声站在哪里"><a href="#人声站在哪里" class="headerlink" title="人声站在哪里"></a>人声站在哪里</h2><p>戴上耳机听原曲。主唱像是站在正中间，两把吉他一左一右。Audition 的 Center Channel Extractor 能根据左右声道的关系，突出听起来在中间的部分。问题在于，乐队里想站中间的可不只主唱。</p>
-<h2 id="同一段听三次"><a href="#同一段听三次" class="headerlink" title="同一段听三次"></a>同一段听三次</h2><ol>
-<li><strong>先听原曲。</strong> 留意一句歌词结尾的气声，再找一个很清楚的鼓点。把这两个小地方记住。</li>
-<li><strong>打开效果。</strong> 在 Effects 里进入 Stereo Imagery，选择 Center Channel Extractor。选择提取人声的预设，打开预览，听刚才那个鼓点还在不在。</li>
-<li><strong>来回切换。</strong> 一边调提取范围，一边旁通效果做对照。尽量把两边听起来的音量调近，别让更响的那个版本占便宜。</li>
+    <title>十万英里，A4 的保养提醒</title>
+    <url>/2016/11/09/Audi-B6-A4-%E9%87%8D%E7%BD%AE%E4%BF%9D%E5%85%BB%E5%91%A8%E6%9C%9F/</url>
+    <content><![CDATA[<p>A4 开着开着，里程表到了 100,000 miles。平常多跑一英里，看不出有什么大动静，这回倒好，变了六个数字。每次打开点火开关，仪表还要再提醒一遍，SERVICE。</p>
+<h2 id="先记里程，再按按钮"><a href="#先记里程，再按按钮" class="headerlink" title="先记里程，再按按钮"></a>先记里程，再按按钮</h2><p>保养做完，先在收据上记好日期、总里程和这一回换过的东西。仪表知道离下一次还有多远，却不会替我记住这一次到底做了哪几项。</p>
+<p>旧稿中文和英文两段把开电门的先后顺序写反了。这里按 <a href="https://www.gendan.co.uk/article_6.html">Gendan 的 2001 至 2007 年 A4 固定周期说明</a>重新整理。采用 LongLife 可变周期的车需要相应的诊断工具，先确认车型和保养设置。</p>
+<h2 id="固定周期的操作顺序"><a href="#固定周期的操作顺序" class="headerlink" title="固定周期的操作顺序"></a>固定周期的操作顺序</h2><ol>
+<li>车辆停妥，点火开关关闭，按住仪表的扳手键。</li>
+<li>保持按住，接通点火开关，不启动发动机。</li>
+<li>松开扳手键，等屏幕显示 SERVICE。</li>
+<li>按住 0.0 键，等保养间隔显示更新，再松开并关闭点火开关。</li>
 </ol>
-<h2 id="留一点伴奏也可以"><a href="#留一点伴奏也可以" class="headerlink" title="留一点伴奏也可以"></a>留一点伴奏也可以</h2><p>如果鼓声小下去了，歌词最后那个“丝”也没了，或者人声开始像隔着水说话，往回收一点。拿来听咬字，留一点贝斯也许没什么关系。要放进另一首曲子里，残留的鼓点可就会跟新节奏打架。</p>
-<p>满意后再把效果用到副本上，原曲留着。下次换一首歌，先找那十秒钟，往往比记住上一首歌的参数快。</p>
-<p><a href="https://helpx.adobe.com/audition/desktop/effects-reference/stereo-imagery-effects.html">Adobe 关于立体声声像效果的说明</a></p>
+<p>当年的笔记里还记了几条横线。不同仪表显示会有差异，回头要再核对保养间隔，不能只看提醒有没有消失。制动、油压等故障警示也和这里的保养计时分开处理。</p>
+<h2 id="A-note-for-the-next-service"><a href="#A-note-for-the-next-service" class="headerlink" title="A note for the next service"></a>A note for the next service</h2><p>For a fixed interval cluster, hold the wrench button as you switch the ignition on. Release it when SERVICE appears. Hold the trip reset button until the interval updates, then release it and switch the ignition off. Keep the mileage with the service receipt.</p>
+<p>留给十万英里之后的自己，纸上那行字，比清零的动作重要。</p>
 ]]></content>
       <categories>
-        <category>技术</category>
+        <category>汽车</category>
       </categories>
       <tags>
-        <tag>后期处理</tag>
-        <tag>Audition</tag>
-        <tag>Adobe</tag>
+        <tag>Audi</tag>
+        <tag>A4</tag>
+        <tag>保养</tag>
       </tags>
   </entry>
   <entry>
@@ -256,6 +259,29 @@
         <tag>直播</tag>
         <tag>弹幕</tag>
         <tag>科技</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>在 Audition 里，听一听正中间</title>
+    <url>/2016/10/21/AuditionTakeVoice/</url>
+    <content><![CDATA[<p>找不到清唱版，手里偏偏只有一首已经混好的立体声。打开 Adobe Audition，先别急着把整首歌扔进去处理。挑十秒钟，最好前半句只有主唱，后半句鼓和伴唱一起进来。</p>
+<h2 id="人声站在哪里"><a href="#人声站在哪里" class="headerlink" title="人声站在哪里"></a>人声站在哪里</h2><p>戴上耳机听原曲。主唱像是站在正中间，两把吉他一左一右。Audition 的 Center Channel Extractor 能根据左右声道的关系，突出听起来在中间的部分。问题在于，乐队里想站中间的可不只主唱。</p>
+<h2 id="同一段听三次"><a href="#同一段听三次" class="headerlink" title="同一段听三次"></a>同一段听三次</h2><ol>
+<li><strong>先听原曲。</strong> 留意一句歌词结尾的气声，再找一个很清楚的鼓点。把这两个小地方记住。</li>
+<li><strong>打开效果。</strong> 在 Effects 里进入 Stereo Imagery，选择 Center Channel Extractor。选择提取人声的预设，打开预览，听刚才那个鼓点还在不在。</li>
+<li><strong>来回切换。</strong> 一边调提取范围，一边旁通效果做对照。尽量把两边听起来的音量调近，别让更响的那个版本占便宜。</li>
+</ol>
+<h2 id="留一点伴奏也可以"><a href="#留一点伴奏也可以" class="headerlink" title="留一点伴奏也可以"></a>留一点伴奏也可以</h2><p>如果鼓声小下去了，歌词最后那个“丝”也没了，或者人声开始像隔着水说话，往回收一点。拿来听咬字，留一点贝斯也许没什么关系。要放进另一首曲子里，残留的鼓点可就会跟新节奏打架。</p>
+<p>满意后再把效果用到副本上，原曲留着。下次换一首歌，先找那十秒钟，往往比记住上一首歌的参数快。</p>
+<p><a href="https://helpx.adobe.com/audition/desktop/effects-reference/stereo-imagery-effects.html">Adobe 关于立体声声像效果的说明</a></p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>后期处理</tag>
+        <tag>Audition</tag>
+        <tag>Adobe</tag>
       </tags>
   </entry>
   <entry>
@@ -305,6 +331,31 @@
       </tags>
   </entry>
   <entry>
+    <title>把 Chromebook 顶盖上的灯关掉</title>
+    <url>/2017/01/06/Chromebook-Pixel-2013-Lightbar-Switch/</url>
+    <content><![CDATA[<p>Chromebook Pixel 上有个很有意思的细节。机器最容易让人认出来的那一部分，偏偏朝着坐在你对面的人。屏幕背后那一横，Google 的几种颜色排得整整齐齐。</p>
+<p>最早这篇只有一个题目，Lightbar Switch。给它补一个开关，最好连怎么开回来也一起写下。</p>
+<h2 id="要找的是哪一盏灯"><a href="#要找的是哪一盏灯" class="headerlink" title="要找的是哪一盏灯"></a>要找的是哪一盏灯</h2><p>这里说的是 2013 款 Pixel 顶盖上的 lightbar。屏幕背光、键盘背光各有自己的控制，调暗屏幕的时候别盯着顶盖等。</p>
+<p>下面是旧版 ChromeOS 开发环境里的记录。只适合已经在自己机器上启用开发者模式、并且带有相应 ectool 的环境。切换模式会清除本地数据，还会改变启动保护，光为关一盏灯不值得这么折腾。</p>
+<h2 id="开和关，分开试"><a href="#开和关，分开试" class="headerlink" title="开和关，分开试"></a>开和关，分开试</h2><p>在那套环境里，Ctrl + Alt + T 打开 Crosh，进入 <code>shell</code> 后，先查看本机工具支持的命令。确认有 lightbar 这一项，再看这两行。</p>
+<p>关掉灯带用这一行。</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> ectool lightbar off</span><br></pre></td></tr></table></figure>
+
+<p>需要重新点亮时用另一行。</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> ectool lightbar on</span><br></pre></td></tr></table></figure>
+
+<p>这两条在 <a href="https://chromium.googlesource.com/chromiumos/platform/ec/%2B/refs/heads/firmware-brya-14505.534.B-main/util/ectool.cc">Chromium EC 工具的源码</a> 里分别有对应的开关命令。具体固件会不会在唤醒后接管灯带，还得看手上那台机器。</p>
+<p>有个很省事的观察办法，把电脑背面朝着一面镜子。这样敲下回车的那一刻，终于能从正面看见这台电脑最出名的那一横了。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>Pixel</tag>
+        <tag>ChromeOS</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>在 Voyager 上给隔壁同学写信</title>
     <url>/2016/11/16/DeAnza-Voyager-e-Mail-System/</url>
     <content><![CDATA[<p>翻到 De Anza 的 Unix 课堂记录，最有意思的几行是两个人在终端里互相问，你看得到吗？还在吗？前面刚敲过什么命令，倒得往上翻好几屏才找得到。</p>
@@ -322,31 +373,6 @@
       </categories>
       <tags>
         <tag>Linux</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>十万英里，A4 的保养提醒</title>
-    <url>/2016/11/09/Audi-B6-A4-%E9%87%8D%E7%BD%AE%E4%BF%9D%E5%85%BB%E5%91%A8%E6%9C%9F/</url>
-    <content><![CDATA[<p>A4 开着开着，里程表到了 100,000 miles。平常多跑一英里，看不出有什么大动静，这回倒好，变了六个数字。每次打开点火开关，仪表还要再提醒一遍，SERVICE。</p>
-<h2 id="先记里程，再按按钮"><a href="#先记里程，再按按钮" class="headerlink" title="先记里程，再按按钮"></a>先记里程，再按按钮</h2><p>保养做完，先在收据上记好日期、总里程和这一回换过的东西。仪表知道离下一次还有多远，却不会替我记住这一次到底做了哪几项。</p>
-<p>旧稿中文和英文两段把开电门的先后顺序写反了。这里按 <a href="https://www.gendan.co.uk/article_6.html">Gendan 的 2001 至 2007 年 A4 固定周期说明</a>重新整理。采用 LongLife 可变周期的车需要相应的诊断工具，先确认车型和保养设置。</p>
-<h2 id="固定周期的操作顺序"><a href="#固定周期的操作顺序" class="headerlink" title="固定周期的操作顺序"></a>固定周期的操作顺序</h2><ol>
-<li>车辆停妥，点火开关关闭，按住仪表的扳手键。</li>
-<li>保持按住，接通点火开关，不启动发动机。</li>
-<li>松开扳手键，等屏幕显示 SERVICE。</li>
-<li>按住 0.0 键，等保养间隔显示更新，再松开并关闭点火开关。</li>
-</ol>
-<p>当年的笔记里还记了几条横线。不同仪表显示会有差异，回头要再核对保养间隔，不能只看提醒有没有消失。制动、油压等故障警示也和这里的保养计时分开处理。</p>
-<h2 id="A-note-for-the-next-service"><a href="#A-note-for-the-next-service" class="headerlink" title="A note for the next service"></a>A note for the next service</h2><p>For a fixed interval cluster, hold the wrench button as you switch the ignition on. Release it when SERVICE appears. Hold the trip reset button until the interval updates, then release it and switch the ignition off. Keep the mileage with the service receipt.</p>
-<p>留给十万英里之后的自己，纸上那行字，比清零的动作重要。</p>
-]]></content>
-      <categories>
-        <category>汽车</category>
-      </categories>
-      <tags>
-        <tag>Audi</tag>
-        <tag>A4</tag>
-        <tag>保养</tag>
       </tags>
   </entry>
   <entry>
@@ -376,48 +402,6 @@
       </tags>
   </entry>
   <entry>
-    <title>以前写完一篇博客，还得打开两个窗口</title>
-    <url>/2016/11/22/Hexo-With-Cyberduck-Blog-Post/</url>
-    <content><![CDATA[<p>这篇发出去的时候，博客还住在自己的 Linux 服务器上。写完文章按下保存，读者那边可不会跟着多出一个字。中间还隔着两个窗口。</p>
-<h2 id="左边，把文件放上去"><a href="#左边，把文件放上去" class="headerlink" title="左边，把文件放上去"></a>左边，把文件放上去</h2><p>在本地生成一次 Hexo 站点，先从 public 里点开刚写的那篇。拿这篇自己做例子，它在日期目录下面，最后一层叫 Hexo-With-Cyberduck-Blog-Post，里面才是 index.html。</p>
-<p>打开 Cyberduck，用 SFTP 连上主机。第一次连接时，要用服务商控制台等可信渠道给出的<a href="https://docs.cyberduck.io/protocols/sftp/">主机指纹</a>核对弹窗。确认远端的站点根目录，再把 public <strong>里面的内容</strong>放进去。</p>
-<p>多套一层 public，最有趣的情况就来了。明明看着传输进度跑完了，刷新首页，还是昨天那一篇。</p>
-<h2 id="右边，看服务器收到了什么"><a href="#右边，看服务器收到了什么" class="headerlink" title="右边，看服务器收到了什么"></a>右边，看服务器收到了什么</h2><p>在 Windows 上用 PuTTY 建立 SSH 会话。先看自己在哪个目录，再确认文件更新时间。下面的相对路径以站点根目录为起点。</p>
-<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span> -l index.html</span><br><span class="line"><span class="built_in">ls</span> -l 2016/11/22/Hexo-With-Cyberduck-Blog-Post/</span><br></pre></td></tr></table></figure>
-
-<p>如果首页更新了，点进文章却找不到，先看右边那一串目录。文章打开了，只有图不见，再把图片地址和上传的文件名逐字对照。一个大写字母就够人来回切好几次窗口。</p>
-<h2 id="两年以后"><a href="#两年以后" class="headerlink" title="两年以后"></a>两年以后</h2><p>后来<a href="/2018/08/07/%E6%96%B0%E7%9A%84%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98/">转学那年搬到 GitHub Pages</a>，日常发文章用不着这两个窗口了。倒是最后那个小检查还值得留着。把新文章的地址直接贴进一个空白窗口，从站外走一遍，看看别人到底能读到什么。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>把 Chromebook 顶盖上的灯关掉</title>
-    <url>/2017/01/06/Chromebook-Pixel-2013-Lightbar-Switch/</url>
-    <content><![CDATA[<p>Chromebook Pixel 上有个很有意思的细节。机器最容易让人认出来的那一部分，偏偏朝着坐在你对面的人。屏幕背后那一横，Google 的几种颜色排得整整齐齐。</p>
-<p>最早这篇只有一个题目，Lightbar Switch。给它补一个开关，最好连怎么开回来也一起写下。</p>
-<h2 id="要找的是哪一盏灯"><a href="#要找的是哪一盏灯" class="headerlink" title="要找的是哪一盏灯"></a>要找的是哪一盏灯</h2><p>这里说的是 2013 款 Pixel 顶盖上的 lightbar。屏幕背光、键盘背光各有自己的控制，调暗屏幕的时候别盯着顶盖等。</p>
-<p>下面是旧版 ChromeOS 开发环境里的记录。只适合已经在自己机器上启用开发者模式、并且带有相应 ectool 的环境。切换模式会清除本地数据，还会改变启动保护，光为关一盏灯不值得这么折腾。</p>
-<h2 id="开和关，分开试"><a href="#开和关，分开试" class="headerlink" title="开和关，分开试"></a>开和关，分开试</h2><p>在那套环境里，Ctrl + Alt + T 打开 Crosh，进入 <code>shell</code> 后，先查看本机工具支持的命令。确认有 lightbar 这一项，再看这两行。</p>
-<p>关掉灯带用这一行。</p>
-<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> ectool lightbar off</span><br></pre></td></tr></table></figure>
-
-<p>需要重新点亮时用另一行。</p>
-<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> ectool lightbar on</span><br></pre></td></tr></table></figure>
-
-<p>这两条在 <a href="https://chromium.googlesource.com/chromiumos/platform/ec/%2B/refs/heads/firmware-brya-14505.534.B-main/util/ectool.cc">Chromium EC 工具的源码</a> 里分别有对应的开关命令。具体固件会不会在唤醒后接管灯带，还得看手上那台机器。</p>
-<p>有个很省事的观察办法，把电脑背面朝着一面镜子。这样敲下回车的那一刻，终于能从正面看见这台电脑最出名的那一横了。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>Pixel</tag>
-        <tag>ChromeOS</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>密码被改以后，服务器还在替谁工作</title>
     <url>/2016/11/26/HttpDoser-Python-%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD/</url>
     <content><![CDATA[<p>网站还没收拾妥当，先有人替我改了密码。更麻烦的是，这台主机还被拿去向别的网站发起了大量请求。</p>
@@ -437,6 +421,91 @@
       </categories>
       <tags>
         <tag>网络安全</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>以前写完一篇博客，还得打开两个窗口</title>
+    <url>/2016/11/22/Hexo-With-Cyberduck-Blog-Post/</url>
+    <content><![CDATA[<p>这篇发出去的时候，博客还住在自己的 Linux 服务器上。写完文章按下保存，读者那边可不会跟着多出一个字。中间还隔着两个窗口。</p>
+<h2 id="左边，把文件放上去"><a href="#左边，把文件放上去" class="headerlink" title="左边，把文件放上去"></a>左边，把文件放上去</h2><p>在本地生成一次 Hexo 站点，先从 public 里点开刚写的那篇。拿这篇自己做例子，它在日期目录下面，最后一层叫 Hexo-With-Cyberduck-Blog-Post，里面才是 index.html。</p>
+<p>打开 Cyberduck，用 SFTP 连上主机。第一次连接时，要用服务商控制台等可信渠道给出的<a href="https://docs.cyberduck.io/protocols/sftp/">主机指纹</a>核对弹窗。确认远端的站点根目录，再把 public <strong>里面的内容</strong>放进去。</p>
+<p>多套一层 public，最有趣的情况就来了。明明看着传输进度跑完了，刷新首页，还是昨天那一篇。</p>
+<h2 id="右边，看服务器收到了什么"><a href="#右边，看服务器收到了什么" class="headerlink" title="右边，看服务器收到了什么"></a>右边，看服务器收到了什么</h2><p>在 Windows 上用 PuTTY 建立 SSH 会话。先看自己在哪个目录，再确认文件更新时间。下面的相对路径以站点根目录为起点。</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span> -l index.html</span><br><span class="line"><span class="built_in">ls</span> -l 2016/11/22/Hexo-With-Cyberduck-Blog-Post/</span><br></pre></td></tr></table></figure>
+
+<p>如果首页更新了，点进文章却找不到，先看右边那一串目录。文章打开了，只有图不见，再把图片地址和上传的文件名逐字对照。一个大写字母就够人来回切好几次窗口。</p>
+<h2 id="两年以后"><a href="#两年以后" class="headerlink" title="两年以后"></a>两年以后</h2><p>后来<a href="/2018/08/07/%E6%96%B0%E7%9A%84%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98/">转学那年搬到 GitHub Pages</a>，日常发文章用不着这两个窗口了。倒是最后那个小检查还值得留着。把新文章的地址直接贴进一个空白窗口，从站外走一遍，看看别人到底能读到什么。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>住在洛杉矶，先算一星期的路</title>
+    <url>/2018/08/07/LA%E7%94%9F%E6%B4%BB%E6%8C%87%E5%8D%97/</url>
+    <content><![CDATA[<p>美国大城市好啊，我这个农村人终于进城了。</p>
+<p>在美国住了快四年，我对大城市的意见倒是一直很具体。贵，堵。偏偏要找个地方吃饭，口味各不相同的一桌人，在洛杉矶还真有机会都吃得高兴。麻烦通常出在约好以后。</p>
+<p>“你从哪儿过来？”</p>
+<h2 id="同一个地址有两个距离"><a href="#同一个地址有两个距离" class="headerlink" title="同一个地址有两个距离"></a>同一个地址有两个距离</h2><p>周末中午去看房，出门拐个弯就能上高速，心想离学校还挺近。把地图上的出发时间改成星期一早上，再看一眼 405 或者 10 号线，那套房子好像自己往后退了几英里。</p>
+<p>看房之前可以先画一张很偷懒的地图。只标三个地方，平时上课或上班的楼，愿意每周去一趟的超市，还有最常约人吃饭的那片街区。每条线旁边写的数，是一星期要走几个来回。</p>
+<table>
+<thead>
+<tr>
+<th>去哪儿</th>
+<th>一周几趟</th>
+<th>容易漏算的时间</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>上课</td>
+<td>5</td>
+<td>停车场走到教室</td>
+</tr>
+<tr>
+<td>买菜</td>
+<td>1</td>
+<td>下班以后绕路去超市</td>
+</tr>
+<tr>
+<td>吃饭</td>
+<td>1</td>
+<td>到了店门口再找车位</td>
+</tr>
+</tbody></table>
+<p>拿这张假设的课表算算。每天单程多走十五分钟，来回就是半小时，一周五天，两个半钟头。为了周六那一顿饭，星期一到星期五都得早起，有点划不来。</p>
+<h2 id="把停车位也算进房租"><a href="#把停车位也算进房租" class="headerlink" title="把停车位也算进房租"></a>把停车位也算进房租</h2><p>Santa Monica、Culver City 和往东边看的房子，光比月租很难比清楚。有没有固定车位？第二辆车停哪儿？朋友来了，街边那排小字到底让不让停？这些问题在签约以前问，比搬过去以后研究路牌要轻松。</p>
+<p>还有一件小事。白天看完房子，可以在平常回家的那个钟点，再从停车的位置走到门口。路灯、车声、要绕几个街角，照片上都看不出来。</p>
+<h2 id="机场的两张地图"><a href="#机场的两张地图" class="headerlink" title="机场的两张地图"></a>机场的两张地图</h2><p>最早写这篇生活指南的时候，写了天气，写了堵车，接着就贴了两张 LAX 的图。一张看得见整个机场，另一张细到只讲一条跑道。现在想想，挺符合我写博客写着写着就跑题的习惯。</p>
+<p><img src="/images/LAinfo/LAX_airport_map.png" alt="洛杉矶国际机场的四条跑道与中间的航站楼"><br><img src="/images/LAinfo/00237IL24L.jpg" alt="24L 跑道的进近图，旧稿存图，仅作历史资料"></p>
+<p>从空中看，24L、24R、25L、25R，两两排得整整齐齐。落回地面，要去接人，电话里最管用的一句还是“你从几号门出来？”</p>
+<p>洛杉矶太大，写一整座城的指南有点勉强。把自己会反复走的几条路先弄明白，差不多就有了第一周的生活指南。</p>
+]]></content>
+      <categories>
+        <category>生活</category>
+      </categories>
+      <tags>
+        <tag>洛杉矶</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>第一次把 Irvine32 链接起来</title>
+    <url>/2016/11/20/Kip-Irvine-Developing-Environment-Setup/</url>
+    <content><![CDATA[<p>刚开始学汇编，程序还没写几句，先得学会读一屏英文报错。我用的是 Kip Irvine 的 <em>Assembly Language for x86 Processors</em> 第七版，课堂环境是 Visual Studio 2015，这里只讲当时的 32 位练习。</p>
+<h2 id="把第一份能跑的工程留下"><a href="#把第一份能跑的工程留下" class="headerlink" title="把第一份能跑的工程留下"></a>把第一份能跑的工程留下</h2><p>当年教程把示例装在 <code>C:\Irvine</code>，工程里的不少路径跟着这个目录走。拿到配套文件，先打开老师给的 32 位示例工程，确认目标平台为 Win32 或 x86，原样构建一次。第一份能跑的工程，值得单独留一份。</p>
+<p>再复制一份做练习。下面这几行要放在已经配好 Irvine32 的工程里。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">INCLUDE Irvine32.inc</span><br><span class="line">.code</span><br><span class="line">main PROC</span><br><span class="line">    mov eax, 42</span><br><span class="line">    call WriteDec</span><br><span class="line">    call Crlf</span><br><span class="line">    exit</span><br><span class="line">main ENDP</span><br><span class="line">END main</span><br></pre></td></tr></table></figure>
+
+<p>让窗口里只出现一个 42。把数字改成 43，重新构建。如果输出跟着变了，就知道刚才打开的源文件和运行的程序是同一份。</p>
+<h2 id="看错误发生在哪一步"><a href="#看错误发生在哪一步" class="headerlink" title="看错误发生在哪一步"></a>看错误发生在哪一步</h2><p><strong>打不开 Irvine32.inc</strong>　汇编器连声明都还没读到。先检查文件在不在，再看包含目录是不是仍指向另一台机器上的路径。</p>
+<p><strong>找不到 Irvine32.lib</strong>　前面可能已经顺利生成了目标文件，接下来是链接器在找库。查库目录、附加依赖项和目标平台，这时反复改 mov 那一行没有用。</p>
+<h2 id="教材旁边的书签"><a href="#教材旁边的书签" class="headerlink" title="教材旁边的书签"></a>教材旁边的书签</h2><p>旧版教材的 ISBN 是 0133769402，还有一段<a href="https://www.youtube.com/watch?v=9e1ER2o83N0">当年的演示视频</a>。用不同版本的 Visual Studio 时，从 <a href="https://asmirvine.com/">Irvine 的配套资料</a>找对应的示例工程，别拿十年前的安装路径和新界面逐项对照。</p>
+]]></content>
+      <categories>
+        <category>技术</category>
+      </categories>
+      <tags>
+        <tag>Assembly</tag>
+        <tag>Environment</tag>
       </tags>
   </entry>
   <entry>
@@ -504,27 +573,6 @@
       </categories>
   </entry>
   <entry>
-    <title>第一次把 Irvine32 链接起来</title>
-    <url>/2016/11/20/Kip-Irvine-Developing-Environment-Setup/</url>
-    <content><![CDATA[<p>刚开始学汇编，程序还没写几句，先得学会读一屏英文报错。我用的是 Kip Irvine 的 <em>Assembly Language for x86 Processors</em> 第七版，课堂环境是 Visual Studio 2015，这里只讲当时的 32 位练习。</p>
-<h2 id="把第一份能跑的工程留下"><a href="#把第一份能跑的工程留下" class="headerlink" title="把第一份能跑的工程留下"></a>把第一份能跑的工程留下</h2><p>当年教程把示例装在 <code>C:\Irvine</code>，工程里的不少路径跟着这个目录走。拿到配套文件，先打开老师给的 32 位示例工程，确认目标平台为 Win32 或 x86，原样构建一次。第一份能跑的工程，值得单独留一份。</p>
-<p>再复制一份做练习。下面这几行要放在已经配好 Irvine32 的工程里。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">INCLUDE Irvine32.inc</span><br><span class="line">.code</span><br><span class="line">main PROC</span><br><span class="line">    mov eax, 42</span><br><span class="line">    call WriteDec</span><br><span class="line">    call Crlf</span><br><span class="line">    exit</span><br><span class="line">main ENDP</span><br><span class="line">END main</span><br></pre></td></tr></table></figure>
-
-<p>让窗口里只出现一个 42。把数字改成 43，重新构建。如果输出跟着变了，就知道刚才打开的源文件和运行的程序是同一份。</p>
-<h2 id="看错误发生在哪一步"><a href="#看错误发生在哪一步" class="headerlink" title="看错误发生在哪一步"></a>看错误发生在哪一步</h2><p><strong>打不开 Irvine32.inc</strong>　汇编器连声明都还没读到。先检查文件在不在，再看包含目录是不是仍指向另一台机器上的路径。</p>
-<p><strong>找不到 Irvine32.lib</strong>　前面可能已经顺利生成了目标文件，接下来是链接器在找库。查库目录、附加依赖项和目标平台，这时反复改 mov 那一行没有用。</p>
-<h2 id="教材旁边的书签"><a href="#教材旁边的书签" class="headerlink" title="教材旁边的书签"></a>教材旁边的书签</h2><p>旧版教材的 ISBN 是 0133769402，还有一段<a href="https://www.youtube.com/watch?v=9e1ER2o83N0">当年的演示视频</a>。用不同版本的 Visual Studio 时，从 <a href="https://asmirvine.com/">Irvine 的配套资料</a>找对应的示例工程，别拿十年前的安装路径和新界面逐项对照。</p>
-]]></content>
-      <categories>
-        <category>技术</category>
-      </categories>
-      <tags>
-        <tag>Assembly</tag>
-        <tag>Environment</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Windows 10 里，为什么只有这个软件是乱码</title>
     <url>/2016/11/22/Windows-10-Chinese-Display-Error-Fix/</url>
     <content><![CDATA[<p>浏览器里能读中文，复制到记事本里也能读。偏偏双击一个老软件，菜单、对话框、安装向导全变成了奇怪的符号。第一反应是去装中文语言包，点进去才发现，中文早就在列表里了。</p>
@@ -544,27 +592,6 @@
       <tags>
         <tag>Windows</tag>
         <tag>故障</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>湾区来信，四只饼干跑得快</title>
-    <url>/2016/10/17/%E4%B8%80%E4%B8%AA%E6%B9%BE%E5%8C%BABerkeley%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93/</url>
-    <content><![CDATA[<p>代码里有几个 bug，一时半会儿修不好。和 Ben 聊起 Telegram，才知道他居然还有个频道。名字念一遍就记住了。</p>
-<blockquote>
-<p>四只饼干跑得快</p>
-</blockquote>
-<p>英文名长得多，叫 San Francisco Bay Area Nichijou。那时候里面有 Berkeley 的中文校园新闻，有湾区的抗议和游行，也有 LGBTQ 话题的讨论。再往下翻，又是些很日常的事。</p>
-<h2 id="从一条校园新闻往下读"><a href="#从一条校园新闻往下读" class="headerlink" title="从一条校园新闻往下读"></a>从一条校园新闻往下读</h2><p>如果只想查某场活动的时间，学校的公告大概更直接。一个人挑出来的消息，意思在于上一条和下一条怎么挨在一起。前面还在说一场游行，后面已经换回了学生的日常。放在报纸上，它们得隔开好几个版面。</p>
-<p>对刚来湾区、想找点中文读物的人，这样的排列倒很亲切。认得一个地名以后，再读到跟它有关的事，那地方就慢慢从地图上走出来了。</p>
-<p>这里留着 <a href="https://telegram.me/bayareanichijou">2016 年记下的频道地址</a>。当年的消息有当年的上下文，频道后来有没有继续更新，就留给点进去的人看了。</p>
-<p>好了，该回去看看那几个 bug 了。</p>
-]]></content>
-      <categories>
-        <category>生活</category>
-      </categories>
-      <tags>
-        <tag>生活</tag>
-        <tag>Telegram</tag>
       </tags>
   </entry>
   <entry>
@@ -591,30 +618,24 @@
       </categories>
   </entry>
   <entry>
-    <title>树莓派上的 Chromium，旧安装单还能用吗</title>
-    <url>/2016/09/21/%E4%B8%BA%E6%A0%91%E8%8E%93%E6%B4%BE%E5%AE%89%E8%A3%85Chromeium/</url>
-    <content><![CDATA[<p>当年换浏览器的理由朴素得很。树莓派已经能开网页，偏偏想看的那几个页面用起来不顺手。于是想把 Chromium 装上去。</p>
-<p>旧文里最占地方的是三行下载地址。把开头那一大截删掉，剩下的文件名排在一起，反倒容易看清当年装了什么。</p>
-<h2 id="把文件名从右往左读"><a href="#把文件名从右往左读" class="headerlink" title="把文件名从右往左读"></a>把文件名从右往左读</h2><ul>
-<li><strong>chromium-browser</strong> 是浏览器本身，旧包末尾写着 armhf。</li>
-<li><strong>chromium-browser-l10n</strong> 放本地化资源，那一份的架构标的是 all。</li>
-<li><strong>chromium-codecs-ffmpeg-extra</strong> 是配套的媒体编解码包，后面又出现了 armhf。</li>
-</ul>
-<p>三份文件中间都夹着 45.0.2454.85。把这些名字记下来就够了。那套第三方下载里的版本太老，别再拿来当日常浏览器。</p>
-<h2 id="先问树莓派自己"><a href="#先问树莓派自己" class="headerlink" title="先问树莓派自己"></a>先问树莓派自己</h2><p>在使用 APT 的 Raspberry Pi OS 上，可以先看系统版本、架构和软件源里有什么。这三行只查询信息。</p>
-<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cat</span> /etc/os-release</span><br><span class="line">dpkg --print-architecture</span><br><span class="line">apt-cache search <span class="string">&#x27;^chromium&#x27;</span></span><br></pre></td></tr></table></figure>
-
-<p>在结果里挑出浏览器本体的包名，再用 <code>apt-cache policy 包名</code> 查看候选版本和来源。如果发行版仓库提供的包名就是 chromium，安装命令才是 <code>sudo apt install chromium</code>。找不到候选版本，先回去核对系统版本和软件源。</p>
-<h2 id="再打开原来那个网页"><a href="#再打开原来那个网页" class="headerlink" title="再打开原来那个网页"></a>再打开原来那个网页</h2><p>浏览器能启动，只过了第一关。当初是哪一页排版挤在一起，哪段视频播不了，就回到那一页再试一次。有声没画面和整页都卡，接下来要查的地方也不一样。</p>
-<p><a href="https://www.raspberrypi.com/documentation/computers/os.html">Raspberry Pi OS 的软件包管理说明</a>比一串固定的安装包地址耐用得多。</p>
+    <title>湾区来信，四只饼干跑得快</title>
+    <url>/2016/10/17/%E4%B8%80%E4%B8%AA%E6%B9%BE%E5%8C%BABerkeley%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93/</url>
+    <content><![CDATA[<p>代码里有几个 bug，一时半会儿修不好。和 Ben 聊起 Telegram，才知道他居然还有个频道。名字念一遍就记住了。</p>
+<blockquote>
+<p>四只饼干跑得快</p>
+</blockquote>
+<p>英文名长得多，叫 San Francisco Bay Area Nichijou。那时候里面有 Berkeley 的中文校园新闻，有湾区的抗议和游行，也有 LGBTQ 话题的讨论。再往下翻，又是些很日常的事。</p>
+<h2 id="从一条校园新闻往下读"><a href="#从一条校园新闻往下读" class="headerlink" title="从一条校园新闻往下读"></a>从一条校园新闻往下读</h2><p>如果只想查某场活动的时间，学校的公告大概更直接。一个人挑出来的消息，意思在于上一条和下一条怎么挨在一起。前面还在说一场游行，后面已经换回了学生的日常。放在报纸上，它们得隔开好几个版面。</p>
+<p>对刚来湾区、想找点中文读物的人，这样的排列倒很亲切。认得一个地名以后，再读到跟它有关的事，那地方就慢慢从地图上走出来了。</p>
+<p>这里留着 <a href="https://telegram.me/bayareanichijou">2016 年记下的频道地址</a>。当年的消息有当年的上下文，频道后来有没有继续更新，就留给点进去的人看了。</p>
+<p>好了，该回去看看那几个 bug 了。</p>
 ]]></content>
       <categories>
-        <category>技术</category>
+        <category>生活</category>
       </categories>
       <tags>
-        <tag>Linux</tag>
-        <tag>树莓派</tag>
-        <tag>教程</tag>
+        <tag>生活</tag>
+        <tag>Telegram</tag>
       </tags>
   </entry>
   <entry>
@@ -661,50 +682,30 @@
       </tags>
   </entry>
   <entry>
-    <title>住在洛杉矶，先算一星期的路</title>
-    <url>/2018/08/07/LA%E7%94%9F%E6%B4%BB%E6%8C%87%E5%8D%97/</url>
-    <content><![CDATA[<p>美国大城市好啊，我这个农村人终于进城了。</p>
-<p>在美国住了快四年，我对大城市的意见倒是一直很具体。贵，堵。偏偏要找个地方吃饭，口味各不相同的一桌人，在洛杉矶还真有机会都吃得高兴。麻烦通常出在约好以后。</p>
-<p>“你从哪儿过来？”</p>
-<h2 id="同一个地址有两个距离"><a href="#同一个地址有两个距离" class="headerlink" title="同一个地址有两个距离"></a>同一个地址有两个距离</h2><p>周末中午去看房，出门拐个弯就能上高速，心想离学校还挺近。把地图上的出发时间改成星期一早上，再看一眼 405 或者 10 号线，那套房子好像自己往后退了几英里。</p>
-<p>看房之前可以先画一张很偷懒的地图。只标三个地方，平时上课或上班的楼，愿意每周去一趟的超市，还有最常约人吃饭的那片街区。每条线旁边写的数，是一星期要走几个来回。</p>
-<table>
-<thead>
-<tr>
-<th>去哪儿</th>
-<th>一周几趟</th>
-<th>容易漏算的时间</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>上课</td>
-<td>5</td>
-<td>停车场走到教室</td>
-</tr>
-<tr>
-<td>买菜</td>
-<td>1</td>
-<td>下班以后绕路去超市</td>
-</tr>
-<tr>
-<td>吃饭</td>
-<td>1</td>
-<td>到了店门口再找车位</td>
-</tr>
-</tbody></table>
-<p>拿这张假设的课表算算。每天单程多走十五分钟，来回就是半小时，一周五天，两个半钟头。为了周六那一顿饭，星期一到星期五都得早起，有点划不来。</p>
-<h2 id="把停车位也算进房租"><a href="#把停车位也算进房租" class="headerlink" title="把停车位也算进房租"></a>把停车位也算进房租</h2><p>Santa Monica、Culver City 和往东边看的房子，光比月租很难比清楚。有没有固定车位？第二辆车停哪儿？朋友来了，街边那排小字到底让不让停？这些问题在签约以前问，比搬过去以后研究路牌要轻松。</p>
-<p>还有一件小事。白天看完房子，可以在平常回家的那个钟点，再从停车的位置走到门口。路灯、车声、要绕几个街角，照片上都看不出来。</p>
-<h2 id="机场的两张地图"><a href="#机场的两张地图" class="headerlink" title="机场的两张地图"></a>机场的两张地图</h2><p>最早写这篇生活指南的时候，写了天气，写了堵车，接着就贴了两张 LAX 的图。一张看得见整个机场，另一张细到只讲一条跑道。现在想想，挺符合我写博客写着写着就跑题的习惯。</p>
-<p><img src="/images/LAinfo/LAX_airport_map.png" alt="洛杉矶国际机场的四条跑道与中间的航站楼"><br><img src="/images/LAinfo/00237IL24L.jpg" alt="24L 跑道的进近图，旧稿存图，仅作历史资料"></p>
-<p>从空中看，24L、24R、25L、25R，两两排得整整齐齐。落回地面，要去接人，电话里最管用的一句还是“你从几号门出来？”</p>
-<p>洛杉矶太大，写一整座城的指南有点勉强。把自己会反复走的几条路先弄明白，差不多就有了第一周的生活指南。</p>
+    <title>树莓派上的 Chromium，旧安装单还能用吗</title>
+    <url>/2016/09/21/%E4%B8%BA%E6%A0%91%E8%8E%93%E6%B4%BE%E5%AE%89%E8%A3%85Chromeium/</url>
+    <content><![CDATA[<p>当年换浏览器的理由朴素得很。树莓派已经能开网页，偏偏想看的那几个页面用起来不顺手。于是想把 Chromium 装上去。</p>
+<p>旧文里最占地方的是三行下载地址。把开头那一大截删掉，剩下的文件名排在一起，反倒容易看清当年装了什么。</p>
+<h2 id="把文件名从右往左读"><a href="#把文件名从右往左读" class="headerlink" title="把文件名从右往左读"></a>把文件名从右往左读</h2><ul>
+<li><strong>chromium-browser</strong> 是浏览器本身，旧包末尾写着 armhf。</li>
+<li><strong>chromium-browser-l10n</strong> 放本地化资源，那一份的架构标的是 all。</li>
+<li><strong>chromium-codecs-ffmpeg-extra</strong> 是配套的媒体编解码包，后面又出现了 armhf。</li>
+</ul>
+<p>三份文件中间都夹着 45.0.2454.85。把这些名字记下来就够了。那套第三方下载里的版本太老，别再拿来当日常浏览器。</p>
+<h2 id="先问树莓派自己"><a href="#先问树莓派自己" class="headerlink" title="先问树莓派自己"></a>先问树莓派自己</h2><p>在使用 APT 的 Raspberry Pi OS 上，可以先看系统版本、架构和软件源里有什么。这三行只查询信息。</p>
+<figure class="highlight sh"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cat</span> /etc/os-release</span><br><span class="line">dpkg --print-architecture</span><br><span class="line">apt-cache search <span class="string">&#x27;^chromium&#x27;</span></span><br></pre></td></tr></table></figure>
+
+<p>在结果里挑出浏览器本体的包名，再用 <code>apt-cache policy 包名</code> 查看候选版本和来源。如果发行版仓库提供的包名就是 chromium，安装命令才是 <code>sudo apt install chromium</code>。找不到候选版本，先回去核对系统版本和软件源。</p>
+<h2 id="再打开原来那个网页"><a href="#再打开原来那个网页" class="headerlink" title="再打开原来那个网页"></a>再打开原来那个网页</h2><p>浏览器能启动，只过了第一关。当初是哪一页排版挤在一起，哪段视频播不了，就回到那一页再试一次。有声没画面和整页都卡，接下来要查的地方也不一样。</p>
+<p><a href="https://www.raspberrypi.com/documentation/computers/os.html">Raspberry Pi OS 的软件包管理说明</a>比一串固定的安装包地址耐用得多。</p>
 ]]></content>
       <categories>
-        <category>生活</category>
+        <category>技术</category>
       </categories>
       <tags>
-        <tag>洛杉矶</tag>
+        <tag>Linux</tag>
+        <tag>树莓派</tag>
+        <tag>教程</tag>
       </tags>
   </entry>
   <entry>

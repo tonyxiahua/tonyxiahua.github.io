@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story west console" data-edition="cpp" style="--tone:#bc3416">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E6%8A%80%E6%9C%AF/"><strong>技术</strong></a><i></i><time datetime="2016-10-28">2016.10.28</time></div>
     <h1 lang="zh-CN"><span>用四行命令</span><span>跑起 C++</span></h1>
-    <p>从一个空文件到终端里的一行输出。最后故意漏掉一个分号，看看为什么改了代码，跑出来的却还是昨天的程序。</p>
+    <p class="deck">从一个空文件到终端里的一行输出。最后故意漏掉一个分号，看看为什么改了代码，跑出来的却还是昨天的程序。</p>
+    <svg class="lettering ink lt-cpp" viewBox="0 0 530 420" aria-hidden="true" focusable="false"><g transform="translate(75 33) scale(.84)"><path d="M284 317a181 181 0 1 1 0-214" fill="none" stroke="#e64021" stroke-width="79" /></g><path d="M236 210h116m-58-58v116m81-58h116m-58-58v116" fill="none" stroke="#e64021" stroke-width="40" /></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,29 +51,29 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%89%8D%E4%B8%A4%E8%A1%8C%EF%BC%8C%E7%95%99%E4%B8%AA%E5%9C%B0%E6%96%B9%E5%86%99%E5%AD%97"><span class="toc-text">前两行，留个地方写字</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%90%8E%E4%B8%A4%E8%A1%8C%EF%BC%8C%E7%BC%96%E8%AF%91%E4%B8%80%E6%AC%A1%EF%BC%8C%E8%BF%90%E8%A1%8C%E4%B8%80%E6%AC%A1"><span class="toc-text">后两行，编译一次，运行一次</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%8E%B0%E5%9C%A8%EF%BC%8C%E6%95%85%E6%84%8F%E4%B8%A2%E4%B8%80%E4%B8%AA%E5%88%86%E5%8F%B7"><span class="toc-text">现在，故意丢一个分号</span></a></li></ol></nav>
       <span>原载于 2016.10.28<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="zh-CN"><p>临时给人演示十来行 C++，有时候新建工程比写程序还费事。打开 Mac 的 Terminal，挑个空文件夹，一屏就能放下整个过程。</p>
-<h2 id="前两行，留个地方写字"><a href="#前两行，留个地方写字" class="headerlink" title="前两行，留个地方写字"></a>前两行，留个地方写字</h2><figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line"><span class="built_in">touch</span> code.cpp</span><br><span class="line">nano code.cpp</span><br></pre></td></tr></tbody></table></figure>
+    <div class="reading">
+      <div class="body" lang="zh-CN">
 
-<p>第一行准备文件，第二行把它打开。其实 nano 也能新建文件，分开写的好处是能看清，从头到尾都在编辑同一个 code.cpp。</p>
-<figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span> <span class="string">&lt;iostream&gt;</span></span></span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">main</span><span class="params">()</span> </span>{</span><br><span class="line">    std::cout &lt;&lt; <span class="string">"Hello, De Anza!\n"</span>;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
 
-<p>在 nano 里按 Ctrl + O，回车确认文件名，再按 Ctrl + X 退出。下面两行需要电脑已经装好 C++ 命令行编译工具。</p>
-<h2 id="后两行，编译一次，运行一次"><a href="#后两行，编译一次，运行一次" class="headerlink" title="后两行，编译一次，运行一次"></a>后两行，编译一次，运行一次</h2><figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line">g++ -o code code.cpp</span><br><span class="line">./code</span><br></pre></td></tr></tbody></table></figure>
 
-<p>同一行出现两次 code，容易看反。带 .cpp 的是刚才写的源文件，跟在 -o 后面的是要生成的程序。下一行开头的点和斜杠告诉终端，就在当前目录找它。</p>
-<p>正常的话，屏幕上会多出一句 <strong>Hello, De Anza!</strong></p>
-<h2 id="现在，故意丢一个分号"><a href="#现在，故意丢一个分号" class="headerlink" title="现在，故意丢一个分号"></a>现在，故意丢一个分号</h2><p>回去把 Hello 改成 Goodbye，再把输出语句最后的分号删掉，保存，重新编译。屏幕上会出现报错。这时如果接着敲 ./code，居然还有机会看到刚才那句 Hello。</p>
-<p>前一次编译好的文件还在。源文件已经改了，新程序却没有生成。以后边写边试，可以把最后两行接起来。</p>
-<figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line">g++ -o code code.cpp &amp;&amp; ./code</span><br></pre></td></tr></tbody></table></figure>
 
-<p>左边成功才会跑右边。把分号补上，这次终于可以跟 De Anza 说再见了。</p>
-</div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="prelude"><p>临时给人演示十来行 C++，有时候新建工程比写程序还费事。打开 Mac 的 Terminal，挑个空文件夹，一屏就能放下整个过程。</p></div><section class="chapter chunk-1"><div class="sidenote">01  02</div><h2 id="前两行，留个地方写字"><a href="#前两行，留个地方写字" class="headerlink" title="前两行，留个地方写字"></a>前两行，留个地方写字</h2><figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line"><span class="built_in">touch</span> code.cpp</span><br><span class="line">nano code.cpp</span><br></pre></td></tr></tbody></table></figure><p>第一行准备文件，第二行把它打开。其实 nano 也能新建文件，分开写的好处是能看清，从头到尾都在编辑同一个 code.cpp。</p><figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span> <span class="string">&lt;iostream&gt;</span></span></span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">main</span><span class="params">()</span> </span>{</span><br><span class="line">    std::cout &lt;&lt; <span class="string">"Hello, De Anza!\n"</span>;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure><p>在 nano 里按 Ctrl + O，回车确认文件名，再按 Ctrl + X 退出。下面两行需要电脑已经装好 C++ 命令行编译工具。</p></section><section class="chapter chunk-2"><div class="sidenote">03  04</div><h2 id="后两行，编译一次，运行一次"><a href="#后两行，编译一次，运行一次" class="headerlink" title="后两行，编译一次，运行一次"></a>后两行，编译一次，运行一次</h2><figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line">g++ -o code code.cpp</span><br><span class="line">./code</span><br></pre></td></tr></tbody></table></figure><p>同一行出现两次 code，容易看反。带 .cpp 的是刚才写的源文件，跟在 -o 后面的是要生成的程序。下一行开头的点和斜杠告诉终端，就在当前目录找它。</p><p>正常的话，屏幕上会多出一句 <strong>Hello, De Anza!</strong></p><div class="inset stdout"><span>stdout</span><samp>Hello, De Anza!</samp></div></section><section class="chapter chunk-3"><div class="sidenote">&amp;&amp;</div><h2 id="现在，故意丢一个分号"><a href="#现在，故意丢一个分号" class="headerlink" title="现在，故意丢一个分号"></a>现在，故意丢一个分号</h2><p>回去把 Hello 改成 Goodbye，再把输出语句最后的分号删掉，保存，重新编译。屏幕上会出现报错。这时如果接着敲 ./code，居然还有机会看到刚才那句 Hello。</p><p>前一次编译好的文件还在。源文件已经改了，新程序却没有生成。以后边写边试，可以把最后两行接起来。</p><figure class="highlight sh"><table><tbody><tr><td class="code"><pre><span class="line">g++ -o code code.cpp &amp;&amp; ./code</span><br></pre></td></tr></tbody></table></figure><p>左边成功才会跑右边。把分号补上，这次终于可以跟 De Anza 说再见了。</p></section></div>
       <div class="end"><span>✳</span> Xia Hua <a href="/tags/C/">#C++</a><a href="/tags/MacOS/">#MacOS</a></div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2016/10/24/CIS-22C-Labs/"><span>继续阅读</span><b>五次数据结构作业，五种排队方法</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2016/10/24/CIS-22C-Labs/"><span>继续阅读</span><svg class="lettering preview lt-lab" viewBox="0 0 800 298" aria-hidden="true" focusable="false"><text class="lt-bold" x="17" y="218" font-size="208" textLength="135" lengthAdjust="spacingAndGlyphs" fill="#28255e">L</text><text class="lt-bold" x="172" y="218" font-size="208" textLength="135" lengthAdjust="spacingAndGlyphs" fill="#28255e">E</text><text class="lt-bold" x="327" y="218" font-size="208" textLength="135" lengthAdjust="spacingAndGlyphs" fill="#e64b20">V</text><text class="lt-bold" x="482" y="218" font-size="208" textLength="135" lengthAdjust="spacingAndGlyphs" fill="#28255e">E</text><text class="lt-bold" x="637" y="218" font-size="208" textLength="135" lengthAdjust="spacingAndGlyphs" fill="#28255e">L</text><path d="M790 32H15l21-20M12 260H785l-21 20" fill="none" stroke="#28255e" stroke-width="5" /><text class="lt-mono" x="685" y="25" font-size="18" textLength="82" lengthAdjust="spacingAndGlyphs" fill="#28255e">STACK</text><text class="lt-mono" x="19" y="290" font-size="18" textLength="82" lengthAdjust="spacingAndGlyphs" fill="#28255e">QUEUE</text></svg><b>五次数据结构作业，五种排队方法</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>

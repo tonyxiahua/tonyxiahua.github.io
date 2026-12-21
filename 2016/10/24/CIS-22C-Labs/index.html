@@ -18,6 +18,8 @@
 <link rel="icon" href="/folio/flower.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/folio/serif.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/folio/style.css">
+<link rel="stylesheet" href="/folio/editions.css">
+<script defer src="/folio/examples.js"></script>
 <script defer src="/folio/entries.js"></script>
 <script defer src="/folio/read.js"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
@@ -36,11 +38,12 @@
   <button class="toggle" aria-label="展开导航" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
 <main class="wrap" id="main">
-<article class="story">
+<article class="story middle notes" data-edition="lab" style="--tone:#292561">
   <header class="opening">
     <div class="eyebrow"><a href="/categories/%E6%8A%80%E6%9C%AF/"><strong>技术</strong></a><i></i><time datetime="2016-10-24">2016.10.24</time></div>
     <h1 lang="zh-CN"><span>五次数据结构作业，</span><span>五种排队方法</span></h1>
-    <p>从删除链表的第一个节点，到给超售航班补一个空位。把 De Anza 的五个 C++ Lab 缩成五道可以在纸上做的小题。</p>
+    <p class="deck">从删除链表的第一个节点，到给超售航班补一个空位。把 De Anza 的五个 C++ Lab 缩成五道可以在纸上做的小题。</p>
+    <svg class="lettering ink lt-lab" viewBox="0 0 800 298" aria-hidden="true" focusable="false"><text class="lt-bold" x="17" y="218" font-size="208" textLength="135" lengthAdjust="spacingAndGlyphs" fill="#28255e">L</text><text class="lt-bold" x="172" y="218" font-size="208" textLength="135" lengthAdjust="spacingAndGlyphs" fill="#28255e">E</text><text class="lt-bold" x="327" y="218" font-size="208" textLength="135" lengthAdjust="spacingAndGlyphs" fill="#e64b20">V</text><text class="lt-bold" x="482" y="218" font-size="208" textLength="135" lengthAdjust="spacingAndGlyphs" fill="#28255e">E</text><text class="lt-bold" x="637" y="218" font-size="208" textLength="135" lengthAdjust="spacingAndGlyphs" fill="#28255e">L</text><path d="M790 32H15l21-20M12 260H785l-21 20" fill="none" stroke="#28255e" stroke-width="5" /><text class="lt-mono" x="685" y="25" font-size="18" textLength="82" lengthAdjust="spacingAndGlyphs" fill="#28255e">STACK</text><text class="lt-mono" x="19" y="290" font-size="18" textLength="82" lengthAdjust="spacingAndGlyphs" fill="#28255e">QUEUE</text></svg>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -48,26 +51,26 @@
       <nav aria-label="本篇小节"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#01-%E6%8A%8A%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%9F%8E%E5%B8%82%E5%88%A0%E6%8E%89"><span class="toc-text">01　把第一个城市删掉</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#02-%E4%B8%A4%E9%97%A8%E8%AF%BE%E5%90%8C%E5%90%8D%E6%80%8E%E4%B9%88%E5%8A%9E"><span class="toc-text">02　两门课同名怎么办</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#03-%E4%BB%8E%E4%B8%A4%E5%A4%B4%E8%AF%BB%E4%B8%80%E4%B8%AA%E5%8D%95%E8%AF%8D"><span class="toc-text">03　从两头读一个单词</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#04-%E5%90%8D%E5%AD%97%E6%8E%92%E5%A5%BD%E5%BA%8F%E4%BA%86%EF%BC%8C%E6%A0%91%E9%95%BF%E4%BB%80%E4%B9%88%E6%A0%B7"><span class="toc-text">04　名字排好序了，树长什么样</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#05-%E9%A3%9E%E6%9C%BA%E4%B8%8A%E5%8F%AA%E5%89%A9%E4%B8%80%E4%B8%AA%E5%BA%A7%E4%BD%8D"><span class="toc-text">05　飞机上只剩一个座位</span></a></li></ol></nav>
       <span>原载于 2016.10.24<br>修订于 2026.12.20</span>
     </div></aside>
-    <div>
-      <div class="body" lang="zh-CN"><p>2016 年秋天，De Anza College，Delia 老师的 CIS 22C。最早这页把五次 Lab 的代码从头贴到了尾。想找一个函数，滚动条得小心翼翼地拖。</p>
-<p>把源文件收起来以后，倒可以换一种复习方法。拿张纸，画几个方框，先猜下一次操作做完，谁站在最前面。</p>
-<h2 id="01-把第一个城市删掉"><a href="#01-把第一个城市删掉" class="headerlink" title="01　把第一个城市删掉"></a>01　把第一个城市删掉</h2><p>CityList 里排着三个城市，A 指向 B，B 指向 C。删掉中间的 B，让 A 直接指到 C 就好。那要是删 A 呢？</p>
-<p>A 前面没有另一个城市。得改的是手里那根指向名单开头的指针。沿着这个问题再走一步，把只剩一个节点的名单也删空，看看头指针还指到哪里。</p>
-<h2 id="02-两门课同名怎么办"><a href="#02-两门课同名怎么办" class="headerlink" title="02　两门课同名怎么办"></a>02　两门课同名怎么办</h2><p>第二次把城市换成了课程，文件夹里多出 Class 和 ClassNode。一个存课程信息，另一个还得知道下一项在哪里。</p>
-<p>给自己加个小测试，同一门课开两个班，课程名相同，班号不同。按名字查应该找出几条？只退其中一个班呢？写到这里，才会认真想查找函数到底应该接收什么参数。</p>
-<h2 id="03-从两头读一个单词"><a href="#03-从两头读一个单词" class="headerlink" title="03　从两头读一个单词"></a>03　从两头读一个单词</h2><p>把 LEVEL 依次放进栈和队列。队列先交出第一个 L，栈先交出最后一个 L。接着是 E 和 E，再是 V 和 V。两个方向正好读出同一个词。</p>
-<p>光测 LEVEL 有个陷阱。假如误把两份容器都写成队列，它也会通过。再塞一个 LEVER 进去，第一轮就应该拿到 L 和 R。</p>
-<h2 id="04-名字排好序了，树长什么样"><a href="#04-名字排好序了，树长什么样" class="headerlink" title="04　名字排好序了，树长什么样"></a>04　名字排好序了，树长什么样</h2><p>这次是员工记录和二叉搜索树。先写下三个姓，Chen、Lee、Wong。让 Lee 先进树，再让另外两个人进。换张纸，照字母顺序插一次。</p>
-<p>两张纸中序遍历的结果相同，找 Wong 经过的节点数却不同。只留最后打印出来的员工名单，刚好看不出这道作业里最值得看的部分。</p>
-<h2 id="05-飞机上只剩一个座位"><a href="#05-飞机上只剩一个座位" class="headerlink" title="05　飞机上只剩一个座位"></a>05　飞机上只剩一个座位</h2><p>最后一次用堆实现优先队列，处理机票超售。好不容易空出一个座位，堆顶的旅客先走，末尾那个人暂时补上来，再一层一层调整。</p>
-<p>如果两个人优先级一样呢？希望先来的人先上，就得把到达顺序也纳入比较。只写一个优先级数字，不能指望堆替你记得谁先来的。</p>
-<p>从第一份作业看到最后，纸上都是那几个方框。变化最大的是每次伸手去拿一个元素之前，得先说清楚自己口中的“第一个”究竟是谁。</p>
-</div>
+    <div class="reading">
+      <div class="body" lang="zh-CN">
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="prelude"><p>2016 年秋天，De Anza College，Delia 老师的 CIS 22C。最早这页把五次 Lab 的代码从头贴到了尾。想找一个函数，滚动条得小心翼翼地拖。</p><p>把源文件收起来以后，倒可以换一种复习方法。拿张纸，画几个方框，先猜下一次操作做完，谁站在最前面。</p></div><section class="chapter chunk-1"><div class="sidenote"><b>A → B → C</b><small>B → C</small></div><h2 id="01-把第一个城市删掉"><a href="#01-把第一个城市删掉" class="headerlink" title="01　把第一个城市删掉"></a>把第一个城市删掉</h2><p>CityList 里排着三个城市，A 指向 B，B 指向 C。删掉中间的 B，让 A 直接指到 C 就好。那要是删 A 呢？</p><p>A 前面没有另一个城市。得改的是手里那根指向名单开头的指针。沿着这个问题再走一步，把只剩一个节点的名单也删空，看看头指针还指到哪里。</p></section><section class="chapter chunk-2"><div class="sidenote"><b>01 · 02</b><small>ClassNode</small></div><h2 id="02-两门课同名怎么办"><a href="#02-两门课同名怎么办" class="headerlink" title="02　两门课同名怎么办"></a>两门课同名怎么办</h2><p>第二次把城市换成了课程，文件夹里多出 Class 和 ClassNode。一个存课程信息，另一个还得知道下一项在哪里。</p><p>给自己加个小测试，同一门课开两个班，课程名相同，班号不同。按名字查应该找出几条？只退其中一个班呢？写到这里，才会认真想查找函数到底应该接收什么参数。</p></section><section class="chapter chunk-3"><div class="sidenote"><b>LEVEL</b><small>LEVER</small></div><h2 id="03-从两头读一个单词"><a href="#03-从两头读一个单词" class="headerlink" title="03　从两头读一个单词"></a>从两头读一个单词</h2><p>把 LEVEL 依次放进栈和队列。队列先交出第一个 L，栈先交出最后一个 L。接着是 E 和 E，再是 V 和 V。两个方向正好读出同一个词。</p><p>光测 LEVEL 有个陷阱。假如误把两份容器都写成队列，它也会通过。再塞一个 LEVER 进去，第一轮就应该拿到 L 和 R。</p><div class="inset order"><b>LEVEL</b><button type="button" data-word="" aria-label="切换回文示例">换成 LEVER</button><span>Queue →</span><output>LEVEL</output><span>Stack ←</span><output>LEVEL</output><strong aria-live="polite">两个方向相同</strong></div></section><section class="chapter chunk-4"><div class="sidenote"><b>Lee</b><small>Chen　　Wong</small></div><h2 id="04-名字排好序了，树长什么样"><a href="#04-名字排好序了，树长什么样" class="headerlink" title="04　名字排好序了，树长什么样"></a>名字排好序了，树长什么样</h2><p>这次是员工记录和二叉搜索树。先写下三个姓，Chen、Lee、Wong。让 Lee 先进树，再让另外两个人进。换张纸，照字母顺序插一次。</p><p>两张纸中序遍历的结果相同，找 Wong 经过的节点数却不同。只留最后打印出来的员工名单，刚好看不出这道作业里最值得看的部分。</p></section><section class="chapter chunk-5"><div class="sidenote"><b>1</b><small>Priority queue</small></div><h2 id="05-飞机上只剩一个座位"><a href="#05-飞机上只剩一个座位" class="headerlink" title="05　飞机上只剩一个座位"></a>飞机上只剩一个座位</h2><p>最后一次用堆实现优先队列，处理机票超售。好不容易空出一个座位，堆顶的旅客先走，末尾那个人暂时补上来，再一层一层调整。</p><p>如果两个人优先级一样呢？希望先来的人先上，就得把到达顺序也纳入比较。只写一个优先级数字，不能指望堆替你记得谁先来的。</p><p>从第一份作业看到最后，纸上都是那几个方框。变化最大的是每次伸手去拿一个元素之前，得先说清楚自己口中的“第一个”究竟是谁。</p></section></div>
       <div class="end"><span>✳</span> Xia Hua <a href="/tags/C/">#C++</a><a href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/">#数据结构</a></div>
     </div>
   </div>
 </article>
-<a class="continue" href="/2016/11/20/Kip-Irvine-Developing-Environment-Setup/"><span>继续阅读</span><b>第一次把 Irvine32 链接起来</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
+<a class="continue" href="/2016/11/20/Kip-Irvine-Developing-Environment-Setup/"><span>继续阅读</span><svg class="lettering preview lt-asm" viewBox="0 0 570 347" aria-hidden="true" focusable="false"><text class="lt-mono" x="13" y="269" font-size="345" textLength="522" lengthAdjust="spacingAndGlyphs" fill="#35339b">42</text><rect x="16" y="291" width="59" height="51" fill="#dfdef1"/><text class="lt-mono" x="37" y="328" font-size="30" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#302e94">0</text><rect x="83" y="291" width="59" height="51" fill="#dfdef1"/><text class="lt-mono" x="104" y="328" font-size="30" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#302e94">0</text><rect x="150" y="291" width="59" height="51" fill="#e64021"/><text class="lt-mono" x="171" y="328" font-size="30" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#f8f7f2">1</text><rect x="217" y="291" width="59" height="51" fill="#dfdef1"/><text class="lt-mono" x="238" y="328" font-size="30" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#302e94">0</text><rect x="284" y="291" width="59" height="51" fill="#e64021"/><text class="lt-mono" x="305" y="328" font-size="30" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#f8f7f2">1</text><rect x="351" y="291" width="59" height="51" fill="#dfdef1"/><text class="lt-mono" x="372" y="328" font-size="30" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#302e94">0</text><rect x="418" y="291" width="59" height="51" fill="#e64021"/><text class="lt-mono" x="439" y="328" font-size="30" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#f8f7f2">1</text><rect x="485" y="291" width="59" height="51" fill="#dfdef1"/><text class="lt-mono" x="506" y="328" font-size="30" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#302e94">0</text></svg><b>第一次把 Irvine32 链接起来</b><svg class="arrow" aria-hidden="true" viewBox="0 0 28 20"><path d="M1 10h25M17 1l9 9-9 9"/></svg>
 </a>
 </main>
 <footer class="wrap foot"><span>© Xia Hua</span><a href="/categories/">分类</a><a href="/friends/">友链</a><a target="_blank" rel="noopener" href="https://github.com/tonyxiahua">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>
