@@ -7,6 +7,7 @@ tags:
   - 保养
 categories:
   - 汽车
+design: miles
 read_next: "Audi-B6-A4-Fault-Code-故障代码待维修"
 headline: ["十万英里，", "A4 的保养提醒"]
 original_title: "Audi B6 A4 重置保养周期 Service Light Reset"

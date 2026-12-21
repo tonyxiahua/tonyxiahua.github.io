@@ -3,6 +3,7 @@ title: "以前写完一篇博客，还得打开两个窗口"
 date: 2016-11-22 23:02:47
 categories:
   - 技术
+design: windows
 read_next: "HttpDoser-Python-文件下载"
 headline: ["以前写完一篇博客，", "还得打开两个窗口"]
 original_title: "Hexo With Cyberduck Blog Post"

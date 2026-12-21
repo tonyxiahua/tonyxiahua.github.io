@@ -37,12 +37,14 @@ const showcases=entries.filter(p=>p.feature).sort((a,b)=>a.feature-b.feature)
 <% if(home){ %>
 <div class="directory">
   <h2>文章目录<sup aria-live="polite"><%=entries.length%></sup></h2>
+  <a class="view" href="/?view=type#entries" aria-label="切换到字形索引"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 0h7v7H0zm9 0h7v7H9zM0 9h7v7H0zm9 0h7v7H9z"/></svg><span>字形索引</span></a>
   <nav aria-label="筛选文章"><% ['全部',...cats].forEach(function(c,i){ %><a href="<%= i?url_for(site.categories.findOne({name:c}).path):'/#entries' %>" data-cat="<%=i?c:''%>" <%- i?'':'aria-current="true"' %>><%= c %></a><% }) %></nav>
 </div>
 <% } %>
 <% entries.forEach(function(p){const cat=p.categories.first()?.name||'' %>
 <a class="entry" href="<%=url_for(p.path)%>" data-topic="<%=cat%>">
   <time datetime="<%=date(p.date,'YYYY-MM-DD')%>"><%=date(p.date,'YYYY.MM.DD')%></time>
+  <%-letterpress(p.design,"preview")%>
   <div><h3><%=p.title%></h3><p><%=p.description%></p></div>
   <span><%=cat%></span><%-partial('arrow')%>
 </a>

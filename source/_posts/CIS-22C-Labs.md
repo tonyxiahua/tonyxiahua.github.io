@@ -6,6 +6,7 @@ tags:
   - 数据结构
 categories:
   - 技术
+design: lab
 read_next: "Kip-Irvine-Developing-Environment-Setup"
 headline: ["五次数据结构作业，", "五种排队方法"]
 original_title: "CIS 22C Labs"

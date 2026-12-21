@@ -7,6 +7,7 @@ tags:
   - Wi-Fi
 categories:
   - 技术
+design: relay
 read_next: "突破限制时长使用Wi-Fi"
 headline: ["一台 MacBook，", "两张网卡，", "三段连接"]
 original_title: "使用现有无线网络进行Wi-Fi二级中继方案"

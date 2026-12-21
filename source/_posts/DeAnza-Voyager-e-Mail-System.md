@@ -5,6 +5,7 @@ tags:
   - Linux
 categories:
   - 技术
+design: mail
 read_next: "MacOS-里面的一个简易C-编译器"
 headline: ["在 Voyager 上", "给隔壁同学写信"]
 original_title: "De Anza Voyager 系统：几个常用 Unix 命令"

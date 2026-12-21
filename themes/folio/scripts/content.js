@@ -1,8 +1,12 @@
 const { JSDOM } = require('jsdom')
 const { helper, generator } = hexo.extend
+const {print} = require('../lib/letters')
+const {edition,compose} = require('../lib/editions')
+helper.register('letterpress',print)
+helper.register('edition',edition)
 
 // Only group consecutive stand-alone images. A photograph inside prose stays there.
-helper.register('reading_copy', function (html) {
+helper.register('reading_copy', function (html, design) {
   const doc = new JSDOM('<body>' + html).window.document
   for (const p of doc.querySelectorAll('p')) {
     const images = [...p.querySelectorAll(':scope > img')]
@@ -30,6 +34,7 @@ helper.register('reading_copy', function (html) {
     table.replaceWith(wrap)
     wrap.append(table)
   }
+  if(design) compose(doc,design)
   return doc.body.innerHTML
 })
 

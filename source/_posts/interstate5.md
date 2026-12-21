@@ -3,6 +3,7 @@ title: "加州五号公路，从早到晚"
 date: 2018-08-14 02:43:03
 categories:
   - 生活
+design: route
 read_next: "LA生活指南"
 headline: ["加州五号公路，", "从早到晚"]
 original_title: "加州五号高速公路驾驶手册"

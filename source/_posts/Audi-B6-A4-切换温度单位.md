@@ -5,6 +5,7 @@ tags:
   - Audi
 categories:
   - 汽车
+design: temp
 read_next: "Audi-B6-A4-Spary-car-charger"
 headline: ["A4 空调面板上的", "摄氏和华氏"]
 original_title: "Audi B6 A4 切换温度单位"

@@ -1,9 +1,11 @@
-<% const cat = page.categories.first(), en=page.lang==='en', next = site.posts.findOne({slug: page.read_next}) || page.next || page.prev %>
-<article class="story">
+<% const cat = page.categories.first(), en=page.lang==='en', next = (page.read_next && site.posts.findOne({slug: page.read_next})) || page.next || page.prev %>
+<%const key=page.design||'plain',spec=edition(key) -%>
+<article class="story <%=spec.composition%>" data-edition="<%=key%>" style="--tone:<%=spec.ink%>">
   <header class="opening">
     <div class="eyebrow"><a href="<%=url_for(cat.path)%>"><strong><%=cat.name%></strong></a><i></i><time datetime="<%=date(page.date,'YYYY-MM-DD')%>"><%=date(page.date,'YYYY.MM.DD')%></time></div>
     <h1 lang="<%=en?'en':'zh-CN'%>"><% for(const line of (page.headline || [page.title])){ %><span><%=line%></span><% } %></h1>
-    <p><%=page.description%></p>
+    <p class="deck"><%=page.description%></p>
+    <%-letterpress(key)%>
   </header>
   <div class="spread">
     <aside><div class="margin">
@@ -11,10 +13,10 @@
       <nav aria-label="本篇小节"><%- toc(page.content,{list_number:false}) %></nav>
       <span>原载于 <%=date(page.date,'YYYY.MM.DD')%><br>修订于 <%=date(page.updated,'YYYY.MM.DD')%></span>
     </div></aside>
-    <div>
-      <div class="body" lang="<%=en?'en':'zh-CN'%>"><%-reading_copy(page.content)%></div>
+    <div class="reading">
+      <div class="body" lang="<%=en?'en':'zh-CN'%>"><%-reading_copy(page.content,key)%></div>
       <div class="end"><span>✳</span> Xia Hua <%page.tags.forEach(function(tag){ %><a href="<%=url_for(tag.path)%>">#<%=tag.name%></a><% }) %></div>
     </div>
   </div>
 </article>
-<% if(next){ %><a class="continue" href="<%=url_for(next.path)%>"><span>继续阅读</span><b><%=next.title%></b><%-partial('arrow')%></a><% } %>
+<% if(next){ %><a class="continue" href="<%=url_for(next.path)%>"><span>继续阅读</span><%-letterpress(next.design,"preview")%><b><%=next.title%></b><%-partial('arrow')%></a><% } %>

@@ -8,6 +8,7 @@ tags:
   - 科技
 categories:
   - 技术
+design: danmu
 read_next: "AuditionTakeVoice"
 original_title: "BiliBili live Danmu on Mac (OS X)"
 description: "A live video in one window, a stream of comments in the other. A small Python client made a surprisingly good companion to a Mac in 2016."

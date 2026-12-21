@@ -7,8 +7,9 @@ tags:
   - 公共网络
 categories:
   - 技术
+design: timer
 read_next: "ShadowSocks-on-Chromebook"
-headline: ["公共 Wi-Fi 到点了，", "为什么还显示", "已连接？"]
+headline: ["公共 Wi-Fi 到点了，", "为什么还显示已连接？"]
 original_title: "突破限制时长使用Wi-Fi"
 description: "信号满格，网页打不开。把无线连接、上网会话和使用时长拆开，读一读登录页给出的提示。"
 updated: 2026-12-20 12:00:00

@@ -7,6 +7,7 @@ tags:
   - B6
 categories:
   - 汽车
+design: mfa
 read_next: "Audi-B6-A4-切换温度单位"
 headline: ["给老 A4 换一块", "彩色仪表屏？"]
 original_title: "Audi B6 A4 彩色中控屏幕"

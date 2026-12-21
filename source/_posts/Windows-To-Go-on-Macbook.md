@@ -3,6 +3,7 @@ title: "把 Windows 装在 MacBook 外面"
 date: 2016-11-09 07:00:04
 categories:
   - 技术
+design: drive
 read_next: "使用现有无线网络进行Wi-Fi二级中继方案"
 headline: ["把 Windows 装在", " MacBook 外面"]
 original_title: "Windows To Go on Macbook"

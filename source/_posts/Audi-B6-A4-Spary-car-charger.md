@@ -7,6 +7,7 @@ tags:
   - 喷漆
 categories:
   - 汽车
+design: paint
 read_next: "Audi-B6-A4-DIY-教程网站"
 headline: ["给 A4 车里的充电器", "换个颜色"]
 original_title: "给塑料充电器喷漆"

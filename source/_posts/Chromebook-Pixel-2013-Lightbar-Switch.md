@@ -6,6 +6,7 @@ tags:
   - ChromeOS
 categories:
   - 技术
+design: pixel
 read_next: "HP-Veer-Project-Fi-枯木逢春"
 headline: ["把 Chromebook", " 顶盖上的灯关掉"]
 original_title: "Chromebook Pixel 2013 Lightbar Switch"

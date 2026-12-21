@@ -6,6 +6,7 @@ tags:
   - 单片机
 categories:
   - 技术
+design: abc
 read_next: "Audi-B6-A4-彩色中控屏幕"
 headline: ["Arduino 接线图，", "摊开来查"]
 original_title: "Arduino Basic Connections"

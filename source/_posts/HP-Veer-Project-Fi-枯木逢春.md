@@ -5,6 +5,7 @@ tags:
   - webOS
 categories:
   - 技术
+design: veer
 read_next: "为树莓派安装Chromeium"
 headline: ["给 HP Veer", " 一张新 SIM 卡，", "然后呢？"]
 original_title: "HP Veer + Project Fi?枯木逢春?"

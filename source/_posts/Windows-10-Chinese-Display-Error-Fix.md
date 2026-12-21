@@ -6,6 +6,7 @@ tags:
   - 故障
 categories:
   - 技术
+design: encoding
 read_next: "Windows-To-Go-on-Macbook"
 headline: ["Windows 10 里，", "为什么只有", "这个软件是乱码"]
 original_title: "Windows 10 Chinese Display Error Fix"

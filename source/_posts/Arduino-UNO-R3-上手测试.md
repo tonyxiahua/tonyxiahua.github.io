@@ -7,6 +7,7 @@ tags:
   - 技术
 categories:
   - 技术
+design: blink
 read_next: "Arduino-Basic-Connections"
 headline: ["打开 Arduino 套件，", "先让一盏灯闪起来"]
 original_title: "Arduino UNO R3 上手测试"

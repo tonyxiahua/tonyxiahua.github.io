@@ -7,8 +7,9 @@ tags:
   - 教程
 categories:
   - 技术
+design: deb
 read_next: "BiliBili-live-Danmu-on-Mac-OS-X"
-headline: ["树莓派上的 Chromium，", "旧安装单还能用吗"]
+headline: ["树莓派上的", " Chromium，", "旧安装单还能用吗"]
 original_title: "为树莓派安装Chromeium"
 description: "三只 deb 文件，一长串相同的版本号。几年以后再读，比下载地址更有用的是藏在文件名里的线索。"
 updated: 2026-12-20 12:00:00

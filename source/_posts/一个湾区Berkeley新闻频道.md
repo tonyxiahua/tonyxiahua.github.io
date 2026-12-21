@@ -6,6 +6,7 @@ tags:
   - Telegram
 categories:
   - 生活
+design: bay
 read_next: "国外的中国人"
 headline: ["湾区来信，", "四只饼干跑得快"]
 original_title: "一个湾区Berkeley新闻频道 （中文）"

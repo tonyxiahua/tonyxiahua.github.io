@@ -5,6 +5,7 @@ tags:
   - Audi
 categories:
   - 汽车
+design: diy
 read_next: "Audi-B6-A4-重置保养周期"
 headline: ["修一辆老 A4，", "先找十年前的帖子"]
 original_title: "Audi B6 A4 DIY 教程网站"

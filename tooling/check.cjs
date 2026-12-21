@@ -6,6 +6,8 @@ const {JSDOM} = require('jsdom')
 const root = path.resolve('public')
 const files = fs.readdirSync(root, {recursive:true}).filter(f=>f.endsWith('index.html'))
 const posts = new Set()
+const marks = new Map()
+const editions = new Set()
 let links = 0
 let photos = 0
 for (const f of files) {
@@ -23,8 +25,17 @@ for (const f of files) {
     if (target===f && url.hash) assert(doc.getElementById(decodeURIComponent(url.hash.slice(1))),href)
     links++
   }
-  if (doc.querySelector('.story')) {
-    posts.add('/'+f.slice(0,-10))
+  const story = doc.querySelector('.story')
+  if (story) {
+    const url = '/'+f.slice(0,-10)
+    posts.add(url)
+    const key = story.dataset.edition
+    assert(key && key !== 'plain' && !editions.has(key), 'Missing or reused design for '+f)
+    editions.add(key)
+    const mark = story.querySelector('.opening svg.ink')
+    assert(mark && mark.classList.contains('lt-'+key), 'Missing lettering for '+f)
+    marks.set(url,mark.innerHTML)
+    assert.equal(story.querySelectorAll('.chapter > .sidenote').length,story.querySelectorAll('.body h2').length,'Section labels for '+f)
     assert(doc.querySelector('.opening p').textContent.length>8,f)
     assert(doc.querySelector('.body').textContent.trim().length>120,f)
     assert.equal(doc.querySelectorAll('.body h2').length,doc.querySelectorAll('.toc-link').length,f)
@@ -36,6 +47,11 @@ for (const f of files) {
 }
 const home = JSDOM.fragment(fs.readFileSync('public/index.html','utf8'))
 assert.deepEqual(new Set([...home.querySelectorAll('.entry')].map(a=>decodeURIComponent(a.getAttribute('href')))),posts)
+assert.equal(new Set(marks.values()).size,posts.size,'Every article should have distinct lettering')
+for (const entry of home.querySelectorAll('.entry')) {
+  const url = decodeURIComponent(entry.getAttribute('href'))
+  assert.equal(entry.querySelector('.preview')?.innerHTML,marks.get(url),'Index lettering for '+url)
+}
 const search = JSON.parse(fs.readFileSync('public/folio/entries.js','utf8').slice('window.folioEntries='.length,-2))
 assert.deepEqual(new Set(search.map(p=>decodeURIComponent(p.url))),posts)
 assert.equal(posts.size,fs.readdirSync('source/_posts').filter(f=>f.endsWith('.md')).length)

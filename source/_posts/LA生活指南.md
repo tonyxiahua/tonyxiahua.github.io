@@ -5,6 +5,7 @@ tags:
   - 洛杉矶
 categories:
   - 生活
+design: la
 read_next: "一个湾区Berkeley新闻频道"
 headline: ["住在洛杉矶，", "先算一星期的路"]
 original_title: "洛杉矶生活指南"

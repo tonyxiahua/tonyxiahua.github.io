@@ -5,6 +5,7 @@ tags:
   - Audi
 categories:
   - 汽车
+design: scan
 read_next: "Audi-B6-A4-Break-Fluid-Warning-on-cold-days"
 headline: ["A4 扫描记录里的", "四组故障"]
 original_title: "Audi B6 A4 故障码扫描记录：待维修"

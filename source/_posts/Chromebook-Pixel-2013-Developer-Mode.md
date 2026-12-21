@@ -7,6 +7,7 @@ tags:
   - Pixel
 categories:
   - 技术
+design: keys
 read_next: "Chromebook-Pixel-2013-Lightbar-Switch"
 original_title: "Chromebook Pixel 2013 Developer Mode"
 description: "Two screens, one keyboard shortcut. What Ctrl + D meant at recovery, what it meant at the next boot, and why the distinction mattered."

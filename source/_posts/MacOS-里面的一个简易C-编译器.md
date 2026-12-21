@@ -6,6 +6,7 @@ tags:
   - C++
 categories:
   - 技术
+design: cpp
 read_next: "CIS-22C-Labs"
 headline: ["用四行命令", "跑起 C++"]
 original_title: "MacOS 里面的一个简易C++编译器"

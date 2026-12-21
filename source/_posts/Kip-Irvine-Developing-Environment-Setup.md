@@ -6,8 +6,9 @@ tags:
   - Environment
 categories:
   - 技术
+design: asm
 read_next: "Windows-10-Chinese-Display-Error-Fix"
-headline: ["第一次把 Irvine32", " 链接起来"]
+headline: ["第一次", "把 Irvine32 ", "链接起来"]
 original_title: "Kip Irvine Developing Environment Setup"
 description: "Visual Studio 2015 和第七版汇编教材。找不到 .inc 和找不到 .lib，看起来很像，出错的却是两道不同的工序。"
 updated: 2026-12-20 12:00:00

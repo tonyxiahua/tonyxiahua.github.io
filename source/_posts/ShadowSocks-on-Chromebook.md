@@ -6,6 +6,7 @@ tags:
   - ShadowSocks
 categories:
   - 技术
+design: proxy
 read_next: "Chromebook-Pixel-2013-Developer-Mode"
 headline: ["Chromebook 上的", "两种代理，", "差在哪一层？"]
 original_title: "ShadowSocks on Chromebook"

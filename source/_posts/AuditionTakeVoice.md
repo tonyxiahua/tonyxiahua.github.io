@@ -7,6 +7,7 @@ tags:
   - Adobe
 categories:
   - 技术
+design: stereo
 read_next: "Arduino-UNO-R3-上手测试"
 headline: ["在 Audition 里，", "听一听正中间"]
 original_title: "Audition 消除伴奏获取人声的办法"

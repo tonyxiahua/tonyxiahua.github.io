@@ -5,6 +5,7 @@ tags:
   - 网络安全
 categories:
   - 技术
+design: incident
 read_next: "DeAnza-Voyager-e-Mail-System"
 headline: ["密码被改以后，", "服务器还在替谁工作"]
 original_title: "被入侵之后：一次意外的DDoS脚本"
